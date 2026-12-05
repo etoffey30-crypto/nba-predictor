@@ -230,7 +230,7 @@ const analyticsData = {
       "adj_pace_10": 100.58998487004719,
       "sos_10": 5.017274364988298,
       "latent_strength": -13.547446377571957,
-      "form_state": 0,
+      "form_state": 2,
       "shooting_entropy": 3.321928094887362,
       "factors": {
         "efg": 0.518543216502516,
@@ -418,7 +418,7 @@ const analyticsData = {
       "adj_pace_10": 96.89706179312411,
       "sos_10": -1.1461543075564808,
       "latent_strength": 7.091850752870968,
-      "form_state": 0,
+      "form_state": 2,
       "shooting_entropy": 3.321928094887362,
       "factors": {
         "efg": 0.5555151899161151,
@@ -606,7 +606,7 @@ const analyticsData = {
       "adj_pace_10": 99.61504835270482,
       "sos_10": -0.5873290595574725,
       "latent_strength": 8.583838975026982,
-      "form_state": 0,
+      "form_state": 1,
       "shooting_entropy": 3.321928094887362,
       "factors": {
         "efg": 0.5501519471473828,
@@ -794,7 +794,7 @@ const analyticsData = {
       "adj_pace_10": 105.33777974184207,
       "sos_10": 0.12609118927576074,
       "latent_strength": -2.9535234490350355,
-      "form_state": 0,
+      "form_state": 1,
       "shooting_entropy": 3.321928094887362,
       "factors": {
         "efg": 0.551011335857835,
@@ -982,7 +982,7 @@ const analyticsData = {
       "adj_pace_10": 99.63426354257824,
       "sos_10": -1.5848900060583127,
       "latent_strength": 5.505910660887272,
-      "form_state": 2,
+      "form_state": 0,
       "shooting_entropy": 3.321928094887362,
       "factors": {
         "efg": 0.569235178964745,
@@ -1358,7 +1358,7 @@ const analyticsData = {
       "adj_pace_10": 104.27036480840103,
       "sos_10": 3.453082192613934,
       "latent_strength": 5.837411202872655,
-      "form_state": 2,
+      "form_state": 1,
       "shooting_entropy": 3.321928094887362,
       "factors": {
         "efg": 0.568796185515523,
@@ -1734,7 +1734,7 @@ const analyticsData = {
       "adj_pace_10": 100.78352333158567,
       "sos_10": -1.1071306320688743,
       "latent_strength": -2.8732842108687136,
-      "form_state": 1,
+      "form_state": 2,
       "shooting_entropy": 3.321928094887362,
       "factors": {
         "efg": 0.5309610017743458,
@@ -1922,7 +1922,7 @@ const analyticsData = {
       "adj_pace_10": 99.45042623199583,
       "sos_10": 1.6334978935257922,
       "latent_strength": -3.0522040387036955,
-      "form_state": 2,
+      "form_state": 0,
       "shooting_entropy": 3.321928094887362,
       "factors": {
         "efg": 0.5268050399579487,
@@ -2110,7 +2110,7 @@ const analyticsData = {
       "adj_pace_10": 101.4125420235909,
       "sos_10": 1.1798270763639958,
       "latent_strength": -13.733185111787689,
-      "form_state": 2,
+      "form_state": 0,
       "shooting_entropy": 3.321928094887362,
       "factors": {
         "efg": 0.5337413513020539,
@@ -2298,7 +2298,7 @@ const analyticsData = {
       "adj_pace_10": 101.63788230594464,
       "sos_10": -0.24137154569838107,
       "latent_strength": 4.390603830960883,
-      "form_state": 2,
+      "form_state": 0,
       "shooting_entropy": 3.321928094887362,
       "factors": {
         "efg": 0.5780380005774381,
@@ -2486,7 +2486,7 @@ const analyticsData = {
       "adj_pace_10": 101.75295922902154,
       "sos_10": -2.7034910652100628,
       "latent_strength": 6.870047814537148,
-      "form_state": 2,
+      "form_state": 0,
       "shooting_entropy": 3.321928094887362,
       "factors": {
         "efg": 0.5780753275432202,
@@ -3050,7 +3050,7 @@ const analyticsData = {
       "adj_pace_10": 99.74608743414977,
       "sos_10": 2.0991903859160606,
       "latent_strength": -9.425415769640134,
-      "form_state": 2,
+      "form_state": 0,
       "shooting_entropy": 3.321928094887362,
       "factors": {
         "efg": 0.5528536475022033,
@@ -3238,7 +3238,7 @@ const analyticsData = {
       "adj_pace_10": 100.97059265650229,
       "sos_10": 2.600767743972654,
       "latent_strength": -1.9556884864469732,
-      "form_state": 1,
+      "form_state": 0,
       "shooting_entropy": 3.321928094887362,
       "factors": {
         "efg": 0.5609039891841255,
@@ -3426,7 +3426,7 @@ const analyticsData = {
       "adj_pace_10": 103.81094708688204,
       "sos_10": -4.924666327714091,
       "latent_strength": 4.366050665867785,
-      "form_state": 0,
+      "form_state": 1,
       "shooting_entropy": 3.321928094887362,
       "factors": {
         "efg": 0.5433758776892872,
@@ -4178,7 +4178,7 @@ const analyticsData = {
       "adj_pace_10": 102.69821290966685,
       "sos_10": 1.7617539979661447,
       "latent_strength": -6.388660634860212,
-      "form_state": 1,
+      "form_state": 2,
       "shooting_entropy": 3.321928094887362,
       "factors": {
         "efg": 0.5010979297507788,
@@ -4366,7 +4366,7 @@ const analyticsData = {
       "adj_pace_10": 98.60013696029976,
       "sos_10": -3.7340221396635775,
       "latent_strength": -1.164924748401413,
-      "form_state": 0,
+      "form_state": 2,
       "shooting_entropy": 3.321928094887362,
       "factors": {
         "efg": 0.5551261814109806,
@@ -4554,7 +4554,7 @@ const analyticsData = {
       "adj_pace_10": 103.13666860586937,
       "sos_10": -2.63007257569559,
       "latent_strength": 1.2594966904526308,
-      "form_state": 0,
+      "form_state": 1,
       "shooting_entropy": 3.321928094887362,
       "factors": {
         "efg": 0.5278167610573037,
@@ -4742,7 +4742,7 @@ const analyticsData = {
       "adj_pace_10": 102.71943524829598,
       "sos_10": -0.7608895900382631,
       "latent_strength": -6.94613037736287,
-      "form_state": 0,
+      "form_state": 1,
       "shooting_entropy": 2.9219280948873623,
       "factors": {
         "efg": 0.5390983776725441,
@@ -5494,7 +5494,7 @@ const analyticsData = {
       "adj_pace_10": 104.29860025466257,
       "sos_10": 4.296150719322084,
       "latent_strength": -11.538579090957425,
-      "form_state": 0,
+      "form_state": 1,
       "shooting_entropy": 3.321928094887362,
       "factors": {
         "efg": 0.5667290749191511,
@@ -22849,11550 +22849,6 @@ const analyticsData = {
   ],
   "upcoming_matches": [
     {
-      "matchId": "odds_77258498",
-      "matchTime": 1796428800,
-      "gameStatus": "12:00 AM ET",
-      "homeTeam": "ATL",
-      "awayTeam": "PHI",
-      "homeName": "Atlanta Hawks",
-      "awayName": "Philadelphia 76ers",
-      "is_odds_fallback": true,
-      "prediction": {
-        "main": {
-          "ptsA": 121.8662300978889,
-          "ptsB": 108.62542594883546,
-          "total": 230.49165604672436,
-          "spread": -13.240804149053437,
-          "win_prob_A": 62.31475285861684,
-          "ml_prob_A": 0.6046093996842324,
-          "mc_win_A": 0.7738,
-          "base_win_prob_A": 0.8446850574301913,
-          "market_prob_A": 0.47573319491305477,
-          "market": {
-            "ml": {
-              "home": "2.020",
-              "away": "1.833"
-            },
-            "spread": {
-              "hdp": 1.5,
-              "home": "1.909",
-              "away": "1.909"
-            },
-            "total": {
-              "hdp": 226.5,
-              "over": "1.870",
-              "under": "1.952"
-            },
-            "props": [
-              {
-                "label": "Aaron Wiggins (3 Point FG)",
-                "hdp": 0.5,
-                "over": "1.098"
-              },
-              {
-                "label": "Aaron Wiggins (3 Point FG)",
-                "hdp": 1.5,
-                "over": "1.478"
-              },
-              {
-                "label": "Aaron Wiggins (3 Point FG)",
-                "hdp": 2.5,
-                "over": "2.340",
-                "under": "1.565"
-              },
-              {
-                "label": "Aaron Wiggins (3 Point FG)",
-                "hdp": 3.5,
-                "over": "4.250"
-              },
-              {
-                "label": "Aaron Wiggins (3 Point FG)",
-                "hdp": 4.5,
-                "over": "8.500"
-              },
-              {
-                "label": "Aaron Wiggins (3 Point FG)",
-                "hdp": 5.5,
-                "over": "16.200"
-              },
-              {
-                "label": "Aaron Wiggins (3 Point FG)",
-                "hdp": 6.5,
-                "over": "27.000"
-              },
-              {
-                "label": "Aaron Wiggins (Assists)",
-                "hdp": 1.5,
-                "over": "1.667",
-                "under": "2.130"
-              },
-              {
-                "label": "Aaron Wiggins (Assists)",
-                "hdp": 2.5,
-                "over": "2.910"
-              },
-              {
-                "label": "Aaron Wiggins (Assists)",
-                "hdp": 3.5,
-                "over": "5.840"
-              },
-              {
-                "label": "Aaron Wiggins (Assists)",
-                "hdp": 4.5,
-                "over": "12.200"
-              },
-              {
-                "label": "Aaron Wiggins (Assists)",
-                "hdp": 5.5,
-                "over": "23.000"
-              },
-              {
-                "label": "Aaron Wiggins (Double+Double)",
-                "hdp": 0.5,
-                "over": "64.000"
-              },
-              {
-                "label": "Aaron Wiggins (Points)",
-                "hdp": 5.5,
-                "over": "1.156"
-              },
-              {
-                "label": "Aaron Wiggins (Points)",
-                "hdp": 7.5,
-                "over": "1.323"
-              },
-              {
-                "label": "Aaron Wiggins (Points)",
-                "hdp": 9.5,
-                "over": "1.599"
-              },
-              {
-                "label": "Aaron Wiggins (Points)",
-                "hdp": 10.5,
-                "over": "1.787",
-                "under": "2.000"
-              },
-              {
-                "label": "Aaron Wiggins (Points)",
-                "hdp": 11.5,
-                "over": "2.030"
-              },
-              {
-                "label": "Aaron Wiggins (Points)",
-                "hdp": 14.5,
-                "over": "3.170"
-              },
-              {
-                "label": "Aaron Wiggins (Points)",
-                "hdp": 17.5,
-                "over": "5.360"
-              },
-              {
-                "label": "Aaron Wiggins (Points)",
-                "hdp": 19.5,
-                "over": "8.000"
-              },
-              {
-                "label": "Aaron Wiggins (Points)",
-                "hdp": 24.5,
-                "over": "20.200"
-              },
-              {
-                "label": "Aaron Wiggins (Pts+Asts)",
-                "hdp": 4.5,
-                "over": "1.033"
-              },
-              {
-                "label": "Aaron Wiggins (Pts+Asts)",
-                "hdp": 9.5,
-                "over": "1.346"
-              },
-              {
-                "label": "Aaron Wiggins (Pts+Asts)",
-                "hdp": 12.5,
-                "over": "1.787",
-                "under": "1.971"
-              },
-              {
-                "label": "Aaron Wiggins (Pts+Asts)",
-                "hdp": 14.5,
-                "over": "2.270"
-              },
-              {
-                "label": "Aaron Wiggins (Pts+Asts)",
-                "hdp": 19.5,
-                "over": "5.040"
-              },
-              {
-                "label": "Aaron Wiggins (Pts+Asts)",
-                "hdp": 24.5,
-                "over": "12.400"
-              },
-              {
-                "label": "Aaron Wiggins (Pts+Asts)",
-                "hdp": 29.5,
-                "over": "25.000"
-              },
-              {
-                "label": "Aaron Wiggins (Pts+Rebs)",
-                "hdp": 9.5,
-                "over": "1.254"
-              },
-              {
-                "label": "Aaron Wiggins (Pts+Rebs)",
-                "hdp": 13.5,
-                "over": "1.781",
-                "under": "1.980"
-              },
-              {
-                "label": "Aaron Wiggins (Pts+Rebs)",
-                "hdp": 14.5,
-                "over": "1.990"
-              },
-              {
-                "label": "Aaron Wiggins (Pts+Rebs)",
-                "hdp": 19.5,
-                "over": "3.960"
-              },
-              {
-                "label": "Aaron Wiggins (Pts+Rebs)",
-                "hdp": 24.5,
-                "over": "9.400"
-              },
-              {
-                "label": "Aaron Wiggins (Pts+Rebs)",
-                "hdp": 29.5,
-                "over": "20.400"
-              },
-              {
-                "label": "Aaron Wiggins (Pts+Rebs+Asts)",
-                "hdp": 9.5,
-                "over": "1.145"
-              },
-              {
-                "label": "Aaron Wiggins (Pts+Rebs+Asts)",
-                "hdp": 14.5,
-                "over": "1.621"
-              },
-              {
-                "label": "Aaron Wiggins (Pts+Rebs+Asts)",
-                "hdp": 15.5,
-                "over": "1.781",
-                "under": "1.971"
-              },
-              {
-                "label": "Aaron Wiggins (Pts+Rebs+Asts)",
-                "hdp": 19.5,
-                "over": "2.870"
-              },
-              {
-                "label": "Aaron Wiggins (Pts+Rebs+Asts)",
-                "hdp": 24.5,
-                "over": "6.220"
-              },
-              {
-                "label": "Aaron Wiggins (Pts+Rebs+Asts)",
-                "hdp": 29.5,
-                "over": "14.200"
-              },
-              {
-                "label": "Aaron Wiggins (Pts+Rebs+Asts)",
-                "hdp": 34.5,
-                "over": "26.000"
-              },
-              {
-                "label": "Aaron Wiggins (Rebounds)",
-                "hdp": 2.5,
-                "over": "1.658",
-                "under": "2.150"
-              },
-              {
-                "label": "Aaron Wiggins (Rebounds)",
-                "hdp": 3.5,
-                "over": "2.490"
-              },
-              {
-                "label": "Aaron Wiggins (Rebounds)",
-                "hdp": 4.5,
-                "over": "4.190"
-              },
-              {
-                "label": "Aaron Wiggins (Rebounds)",
-                "hdp": 5.5,
-                "over": "7.500"
-              },
-              {
-                "label": "Aaron Wiggins (Rebounds)",
-                "hdp": 6.5,
-                "over": "13.400"
-              },
-              {
-                "label": "Aaron Wiggins (Rebounds)",
-                "hdp": 7.5,
-                "over": "23.000"
-              },
-              {
-                "label": "Aaron Wiggins (Rebs+Asts)",
-                "hdp": 4.5,
-                "over": "1.741",
-                "under": "2.020"
-              },
-              {
-                "label": "Anfernee Simons (3 Point FG)",
-                "hdp": 0.5,
-                "over": "1.125"
-              },
-              {
-                "label": "Anfernee Simons (3 Point FG)",
-                "hdp": 1.5,
-                "over": "1.535",
-                "under": "2.410"
-              },
-              {
-                "label": "Anfernee Simons (3 Point FG)",
-                "hdp": 2.5,
-                "over": "2.440"
-              },
-              {
-                "label": "Anfernee Simons (3 Point FG)",
-                "hdp": 3.5,
-                "over": "4.420"
-              },
-              {
-                "label": "Anfernee Simons (3 Point FG)",
-                "hdp": 4.5,
-                "over": "8.400"
-              },
-              {
-                "label": "Anfernee Simons (3 Point FG)",
-                "hdp": 5.5,
-                "over": "16.000"
-              },
-              {
-                "label": "Anfernee Simons (3 Point FG)",
-                "hdp": 6.5,
-                "over": "27.000"
-              },
-              {
-                "label": "Anfernee Simons (Assists)",
-                "hdp": 1.5,
-                "over": "2.030"
-              },
-              {
-                "label": "Anfernee Simons (Assists)",
-                "hdp": 2.5,
-                "over": "4.000"
-              },
-              {
-                "label": "Anfernee Simons (Assists)",
-                "hdp": 3.5,
-                "over": "8.600"
-              },
-              {
-                "label": "Anfernee Simons (Assists)",
-                "hdp": 4.5,
-                "over": "17.400"
-              },
-              {
-                "label": "Anfernee Simons (Assists)",
-                "hdp": 5.5,
-                "over": "30.000"
-              },
-              {
-                "label": "Anfernee Simons (Points)",
-                "hdp": 5.5,
-                "over": "1.301"
-              },
-              {
-                "label": "Anfernee Simons (Points)",
-                "hdp": 7.5,
-                "over": "1.565"
-              },
-              {
-                "label": "Anfernee Simons (Points)",
-                "hdp": 8.5,
-                "over": "1.794",
-                "under": "1.990"
-              },
-              {
-                "label": "Anfernee Simons (Points)",
-                "hdp": 9.5,
-                "over": "2.050"
-              },
-              {
-                "label": "Anfernee Simons (Points)",
-                "hdp": 11.5,
-                "over": "2.740"
-              },
-              {
-                "label": "Anfernee Simons (Points)",
-                "hdp": 14.5,
-                "over": "4.590"
-              },
-              {
-                "label": "Anfernee Simons (Points)",
-                "hdp": 17.5,
-                "over": "8.000"
-              },
-              {
-                "label": "Anfernee Simons (Points)",
-                "hdp": 19.5,
-                "over": "11.800"
-              },
-              {
-                "label": "Anfernee Simons (Points)",
-                "hdp": 24.5,
-                "over": "27.000"
-              },
-              {
-                "label": "Anfernee Simons (Pts+Asts)",
-                "hdp": 4.5,
-                "over": "1.109"
-              },
-              {
-                "label": "Anfernee Simons (Pts+Asts)",
-                "hdp": 9.5,
-                "over": "1.662"
-              },
-              {
-                "label": "Anfernee Simons (Pts+Asts)",
-                "hdp": 10.5,
-                "over": "1.862",
-                "under": "1.877"
-              },
-              {
-                "label": "Anfernee Simons (Pts+Asts)",
-                "hdp": 14.5,
-                "over": "3.280"
-              },
-              {
-                "label": "Anfernee Simons (Pts+Asts)",
-                "hdp": 19.5,
-                "over": "8.000"
-              },
-              {
-                "label": "Anfernee Simons (Pts+Asts)",
-                "hdp": 24.5,
-                "over": "18.000"
-              },
-              {
-                "label": "Anfernee Simons (Pts+Rebs)",
-                "hdp": 4.5,
-                "over": "1.093"
-              },
-              {
-                "label": "Anfernee Simons (Pts+Rebs)",
-                "hdp": 9.5,
-                "over": "1.575"
-              },
-              {
-                "label": "Anfernee Simons (Pts+Rebs)",
-                "hdp": 11.5,
-                "over": "1.971",
-                "under": "1.781"
-              },
-              {
-                "label": "Anfernee Simons (Pts+Rebs)",
-                "hdp": 14.5,
-                "over": "2.950"
-              },
-              {
-                "label": "Anfernee Simons (Pts+Rebs)",
-                "hdp": 19.5,
-                "over": "6.660"
-              },
-              {
-                "label": "Anfernee Simons (Pts+Rebs)",
-                "hdp": 24.5,
-                "over": "15.400"
-              },
-              {
-                "label": "Anfernee Simons (Pts+Rebs+Asts)",
-                "hdp": 4.5,
-                "over": "1.048"
-              },
-              {
-                "label": "Anfernee Simons (Pts+Rebs+Asts)",
-                "hdp": 9.5,
-                "over": "1.376"
-              },
-              {
-                "label": "Anfernee Simons (Pts+Rebs+Asts)",
-                "hdp": 12.5,
-                "over": "1.840",
-                "under": "1.909"
-              },
-              {
-                "label": "Anfernee Simons (Pts+Rebs+Asts)",
-                "hdp": 14.5,
-                "over": "2.330"
-              },
-              {
-                "label": "Anfernee Simons (Pts+Rebs+Asts)",
-                "hdp": 19.5,
-                "over": "4.900"
-              },
-              {
-                "label": "Anfernee Simons (Pts+Rebs+Asts)",
-                "hdp": 24.5,
-                "over": "11.000"
-              },
-              {
-                "label": "Anfernee Simons (Pts+Rebs+Asts)",
-                "hdp": 29.5,
-                "over": "22.000"
-              },
-              {
-                "label": "Anfernee Simons (Rebounds)",
-                "hdp": 1.5,
-                "over": "1.571"
-              },
-              {
-                "label": "Anfernee Simons (Rebounds)",
-                "hdp": 2.5,
-                "over": "2.530"
-              },
-              {
-                "label": "Anfernee Simons (Rebounds)",
-                "hdp": 3.5,
-                "over": "4.590"
-              },
-              {
-                "label": "Anfernee Simons (Rebounds)",
-                "hdp": 4.5,
-                "over": "9.100"
-              },
-              {
-                "label": "Anfernee Simons (Rebounds)",
-                "hdp": 5.5,
-                "over": "16.800"
-              },
-              {
-                "label": "Anfernee Simons (Rebounds)",
-                "hdp": 6.5,
-                "over": "28.000"
-              },
-              {
-                "label": "Dominick Barlow (3 Point FG)",
-                "hdp": 0.5,
-                "over": "3.530"
-              },
-              {
-                "label": "Dominick Barlow (3 Point FG)",
-                "hdp": 1.5,
-                "over": "15.600"
-              },
-              {
-                "label": "Dominick Barlow (Double+Double)",
-                "hdp": 0.5,
-                "over": "8.200"
-              },
-              {
-                "label": "Dominick Barlow (Points)",
-                "hdp": 5.5,
-                "over": "1.231"
-              },
-              {
-                "label": "Dominick Barlow (Points)",
-                "hdp": 7.5,
-                "over": "1.526"
-              },
-              {
-                "label": "Dominick Barlow (Points)",
-                "hdp": 8.5,
-                "over": "1.794",
-                "under": "1.990"
-              },
-              {
-                "label": "Dominick Barlow (Points)",
-                "hdp": 9.5,
-                "over": "2.030"
-              },
-              {
-                "label": "Dominick Barlow (Points)",
-                "hdp": 11.5,
-                "over": "2.900"
-              },
-              {
-                "label": "Dominick Barlow (Points)",
-                "hdp": 14.5,
-                "over": "5.500"
-              },
-              {
-                "label": "Dominick Barlow (Points)",
-                "hdp": 17.5,
-                "over": "11.000"
-              },
-              {
-                "label": "Dominick Barlow (Points)",
-                "hdp": 19.5,
-                "over": "17.600"
-              },
-              {
-                "label": "Dominick Barlow (Points 1Q)",
-                "hdp": 1.5,
-                "over": "1.376"
-              },
-              {
-                "label": "Dominick Barlow (Points 1Q)",
-                "hdp": 2.5,
-                "over": "2.370"
-              },
-              {
-                "label": "Dominick Barlow (Points 1Q)",
-                "hdp": 3.5,
-                "over": "2.680"
-              },
-              {
-                "label": "Dominick Barlow (Points 1Q)",
-                "hdp": 4.5,
-                "over": "5.000"
-              },
-              {
-                "label": "Dominick Barlow (Points 1Q)",
-                "hdp": 5.5,
-                "over": "6.590"
-              },
-              {
-                "label": "Dominick Barlow (Pts+Rebs)",
-                "hdp": 9.5,
-                "over": "1.161"
-              },
-              {
-                "label": "Dominick Barlow (Pts+Rebs)",
-                "hdp": 14.5,
-                "over": "1.741"
-              },
-              {
-                "label": "Dominick Barlow (Pts+Rebs)",
-                "hdp": 15.5,
-                "over": "1.943",
-                "under": "1.806"
-              },
-              {
-                "label": "Dominick Barlow (Pts+Rebs)",
-                "hdp": 19.5,
-                "over": "3.370"
-              },
-              {
-                "label": "Dominick Barlow (Pts+Rebs)",
-                "hdp": 24.5,
-                "over": "8.100"
-              },
-              {
-                "label": "Dominick Barlow (Pts+Rebs)",
-                "hdp": 29.5,
-                "over": "19.000"
-              },
-              {
-                "label": "Dominick Barlow (Pts+Rebs+Asts)",
-                "hdp": 9.5,
-                "over": "1.105"
-              },
-              {
-                "label": "Dominick Barlow (Pts+Rebs+Asts)",
-                "hdp": 14.5,
-                "over": "1.524"
-              },
-              {
-                "label": "Dominick Barlow (Pts+Rebs+Asts)",
-                "hdp": 16.5,
-                "over": "1.862"
-              },
-              {
-                "label": "Dominick Barlow (Pts+Rebs+Asts)",
-                "hdp": 19.5,
-                "over": "2.700"
-              },
-              {
-                "label": "Dominick Barlow (Pts+Rebs+Asts)",
-                "hdp": 24.5,
-                "over": "5.960"
-              },
-              {
-                "label": "Dominick Barlow (Pts+Rebs+Asts)",
-                "hdp": 29.5,
-                "over": "14.000"
-              },
-              {
-                "label": "Dominick Barlow (Pts+Rebs+Asts)",
-                "hdp": 34.5,
-                "over": "27.000"
-              },
-              {
-                "label": "Dominick Barlow (Rebounds)",
-                "hdp": 2.5,
-                "over": "1.070"
-              },
-              {
-                "label": "Dominick Barlow (Rebounds)",
-                "hdp": 3.5,
-                "over": "1.177"
-              },
-              {
-                "label": "Dominick Barlow (Rebounds)",
-                "hdp": 4.5,
-                "over": "1.362"
-              },
-              {
-                "label": "Dominick Barlow (Rebounds)",
-                "hdp": 5.5,
-                "over": "1.658"
-              },
-              {
-                "label": "Dominick Barlow (Rebounds)",
-                "hdp": 6.5,
-                "over": "2.110",
-                "under": "1.680"
-              },
-              {
-                "label": "Dominick Barlow (Rebounds)",
-                "hdp": 7.5,
-                "over": "2.820"
-              },
-              {
-                "label": "Dominick Barlow (Rebounds)",
-                "hdp": 8.5,
-                "over": "3.910"
-              },
-              {
-                "label": "Dominick Barlow (Rebounds)",
-                "hdp": 9.5,
-                "over": "5.650"
-              },
-              {
-                "label": "Dominick Barlow (Rebounds)",
-                "hdp": 10.5,
-                "over": "8.100"
-              },
-              {
-                "label": "Dominick Barlow (Rebounds)",
-                "hdp": 11.5,
-                "over": "12.000"
-              },
-              {
-                "label": "Dominick Barlow (Rebounds)",
-                "hdp": 12.5,
-                "over": "17.400"
-              },
-              {
-                "label": "Dominick Barlow (Rebounds)",
-                "hdp": 13.5,
-                "over": "23.000"
-              },
-              {
-                "label": "Dominick Barlow (Rebounds)",
-                "hdp": 14.5,
-                "over": "30.000"
-              },
-              {
-                "label": "Dominick Barlow (Rebounds 1Q)",
-                "hdp": 1.5,
-                "over": "1.862"
-              },
-              {
-                "label": "Dominick Barlow (Rebounds 1Q)",
-                "hdp": 2.5,
-                "over": "3.420"
-              },
-              {
-                "label": "Dominick Barlow (Rebounds 1Q)",
-                "hdp": 3.5,
-                "over": "7.200"
-              },
-              {
-                "label": "Dyson Daniels (3 Point FG)",
-                "hdp": 0.5,
-                "over": "2.220",
-                "under": "1.617"
-              },
-              {
-                "label": "Dyson Daniels (3 Point FG)",
-                "hdp": 1.5,
-                "over": "5.720"
-              },
-              {
-                "label": "Dyson Daniels (3 Point FG)",
-                "hdp": 2.5,
-                "over": "14.200"
-              },
-              {
-                "label": "Dyson Daniels (3 Point FG)",
-                "hdp": 3.5,
-                "over": "28.000"
-              },
-              {
-                "label": "Dyson Daniels (Assists)",
-                "hdp": 2.5,
-                "over": "1.043"
-              },
-              {
-                "label": "Dyson Daniels (Assists)",
-                "hdp": 3.5,
-                "over": "1.145"
-              },
-              {
-                "label": "Dyson Daniels (Assists)",
-                "hdp": 4.5,
-                "over": "1.334"
-              },
-              {
-                "label": "Dyson Daniels (Assists)",
-                "hdp": 5.5,
-                "over": "1.680",
-                "under": "2.110"
-              },
-              {
-                "label": "Dyson Daniels (Assists)",
-                "hdp": 6.5,
-                "over": "2.280"
-              },
-              {
-                "label": "Dyson Daniels (Assists)",
-                "hdp": 7.5,
-                "over": "3.330"
-              },
-              {
-                "label": "Dyson Daniels (Assists)",
-                "hdp": 8.5,
-                "over": "5.190"
-              },
-              {
-                "label": "Dyson Daniels (Assists)",
-                "hdp": 9.5,
-                "over": "8.200"
-              },
-              {
-                "label": "Dyson Daniels (Assists)",
-                "hdp": 10.5,
-                "over": "13.000"
-              },
-              {
-                "label": "Dyson Daniels (Assists)",
-                "hdp": 11.5,
-                "over": "20.600"
-              },
-              {
-                "label": "Dyson Daniels (Assists)",
-                "hdp": 12.5,
-                "over": "29.000"
-              },
-              {
-                "label": "Dyson Daniels (Assists 1Q)",
-                "hdp": 1.5,
-                "over": "1.885"
-              },
-              {
-                "label": "Dyson Daniels (Assists 1Q)",
-                "hdp": 2.5,
-                "over": "3.800"
-              },
-              {
-                "label": "Dyson Daniels (Assists 1Q)",
-                "hdp": 3.5,
-                "over": "9.100"
-              },
-              {
-                "label": "Dyson Daniels (Double+Double)",
-                "hdp": 0.5,
-                "over": "3.310"
-              },
-              {
-                "label": "Dyson Daniels (Points)",
-                "hdp": 5.5,
-                "over": "1.127"
-              },
-              {
-                "label": "Dyson Daniels (Points)",
-                "hdp": 7.5,
-                "over": "1.313"
-              },
-              {
-                "label": "Dyson Daniels (Points)",
-                "hdp": 9.5,
-                "over": "1.641"
-              },
-              {
-                "label": "Dyson Daniels (Points)",
-                "hdp": 10.5,
-                "over": "1.926",
-                "under": "1.847"
-              },
-              {
-                "label": "Dyson Daniels (Points)",
-                "hdp": 11.5,
-                "over": "2.200"
-              },
-              {
-                "label": "Dyson Daniels (Points)",
-                "hdp": 14.5,
-                "over": "3.820"
-              },
-              {
-                "label": "Dyson Daniels (Points)",
-                "hdp": 17.5,
-                "over": "7.100"
-              },
-              {
-                "label": "Dyson Daniels (Points)",
-                "hdp": 19.5,
-                "over": "11.000"
-              },
-              {
-                "label": "Dyson Daniels (Points)",
-                "hdp": 24.5,
-                "over": "28.000"
-              },
-              {
-                "label": "Dyson Daniels (Points 1Q)",
-                "hdp": 1.5,
-                "over": "1.339"
-              },
-              {
-                "label": "Dyson Daniels (Points 1Q)",
-                "hdp": 2.5,
-                "over": "2.220"
-              },
-              {
-                "label": "Dyson Daniels (Points 1Q)",
-                "hdp": 3.5,
-                "over": "2.520"
-              },
-              {
-                "label": "Dyson Daniels (Points 1Q)",
-                "hdp": 4.5,
-                "over": "4.440"
-              },
-              {
-                "label": "Dyson Daniels (Points 1Q)",
-                "hdp": 5.5,
-                "over": "5.850"
-              },
-              {
-                "label": "Dyson Daniels (Points 1Q)",
-                "hdp": 6.5,
-                "over": "10.100"
-              },
-              {
-                "label": "Dyson Daniels (Pts+Asts)",
-                "hdp": 9.5,
-                "over": "1.069"
-              },
-              {
-                "label": "Dyson Daniels (Pts+Asts)",
-                "hdp": 14.5,
-                "over": "1.476"
-              },
-              {
-                "label": "Dyson Daniels (Pts+Asts)",
-                "hdp": 16.5,
-                "over": "1.826",
-                "under": "1.917"
-              },
-              {
-                "label": "Dyson Daniels (Pts+Asts)",
-                "hdp": 19.5,
-                "over": "2.860"
-              },
-              {
-                "label": "Dyson Daniels (Pts+Asts)",
-                "hdp": 24.5,
-                "over": "7.200"
-              },
-              {
-                "label": "Dyson Daniels (Pts+Asts)",
-                "hdp": 29.5,
-                "over": "18.800"
-              },
-              {
-                "label": "Dyson Daniels (Pts+Rebs)",
-                "hdp": 9.5,
-                "over": "1.028"
-              },
-              {
-                "label": "Dyson Daniels (Pts+Rebs)",
-                "hdp": 14.5,
-                "over": "1.267"
-              },
-              {
-                "label": "Dyson Daniels (Pts+Rebs)",
-                "hdp": 18.5,
-                "over": "1.820",
-                "under": "1.926"
-              },
-              {
-                "label": "Dyson Daniels (Pts+Rebs)",
-                "hdp": 19.5,
-                "over": "2.000"
-              },
-              {
-                "label": "Dyson Daniels (Pts+Rebs)",
-                "hdp": 24.5,
-                "over": "4.270"
-              },
-              {
-                "label": "Dyson Daniels (Pts+Rebs)",
-                "hdp": 29.5,
-                "over": "10.000"
-              },
-              {
-                "label": "Dyson Daniels (Pts+Rebs)",
-                "hdp": 34.5,
-                "over": "22.000"
-              },
-              {
-                "label": "Dyson Daniels (Pts+Rebs+Asts)",
-                "hdp": 14.5,
-                "over": "1.036"
-              },
-              {
-                "label": "Dyson Daniels (Pts+Rebs+Asts)",
-                "hdp": 19.5,
-                "over": "1.221"
-              },
-              {
-                "label": "Dyson Daniels (Pts+Rebs+Asts)",
-                "hdp": 24.5,
-                "over": "1.769"
-              },
-              {
-                "label": "Dyson Daniels (Pts+Rebs+Asts)",
-                "hdp": 25.5,
-                "over": "1.962",
-                "under": "1.794"
-              },
-              {
-                "label": "Dyson Daniels (Pts+Rebs+Asts)",
-                "hdp": 29.5,
-                "over": "3.290"
-              },
-              {
-                "label": "Dyson Daniels (Pts+Rebs+Asts)",
-                "hdp": 34.5,
-                "over": "7.300"
-              },
-              {
-                "label": "Dyson Daniels (Pts+Rebs+Asts)",
-                "hdp": 39.5,
-                "over": "16.600"
-              },
-              {
-                "label": "Dyson Daniels (Rebounds)",
-                "hdp": 3.5,
-                "over": "1.026"
-              },
-              {
-                "label": "Dyson Daniels (Rebounds)",
-                "hdp": 4.5,
-                "over": "1.085"
-              },
-              {
-                "label": "Dyson Daniels (Rebounds)",
-                "hdp": 5.5,
-                "over": "1.189"
-              },
-              {
-                "label": "Dyson Daniels (Rebounds)",
-                "hdp": 6.5,
-                "over": "1.362"
-              },
-              {
-                "label": "Dyson Daniels (Rebounds)",
-                "hdp": 7.5,
-                "over": "1.637"
-              },
-              {
-                "label": "Dyson Daniels (Rebounds)",
-                "hdp": 8.5,
-                "over": "2.060",
-                "under": "1.719"
-              },
-              {
-                "label": "Dyson Daniels (Rebounds)",
-                "hdp": 9.5,
-                "over": "2.730"
-              },
-              {
-                "label": "Dyson Daniels (Rebounds)",
-                "hdp": 10.5,
-                "over": "3.730"
-              },
-              {
-                "label": "Dyson Daniels (Rebounds)",
-                "hdp": 11.5,
-                "over": "5.300"
-              },
-              {
-                "label": "Dyson Daniels (Rebounds)",
-                "hdp": 12.5,
-                "over": "7.700"
-              },
-              {
-                "label": "Dyson Daniels (Rebounds)",
-                "hdp": 13.5,
-                "over": "11.200"
-              },
-              {
-                "label": "Dyson Daniels (Rebounds)",
-                "hdp": 14.5,
-                "over": "16.400"
-              },
-              {
-                "label": "Dyson Daniels (Rebounds)",
-                "hdp": 15.5,
-                "over": "22.000"
-              },
-              {
-                "label": "Dyson Daniels (Rebounds)",
-                "hdp": 16.5,
-                "over": "30.000"
-              },
-              {
-                "label": "Dyson Daniels (Rebounds 1Q)",
-                "hdp": 1.5,
-                "over": "1.526"
-              },
-              {
-                "label": "Dyson Daniels (Rebounds 1Q)",
-                "hdp": 2.5,
-                "over": "2.480"
-              },
-              {
-                "label": "Dyson Daniels (Rebounds 1Q)",
-                "hdp": 3.5,
-                "over": "4.680"
-              },
-              {
-                "label": "Dyson Daniels (Rebounds 1Q)",
-                "hdp": 4.5,
-                "over": "10.200"
-              },
-              {
-                "label": "Dyson Daniels (Rebs+Asts)",
-                "hdp": 7.5,
-                "over": "1.025"
-              },
-              {
-                "label": "Dyson Daniels (Rebs+Asts)",
-                "hdp": 9.5,
-                "over": "1.111"
-              },
-              {
-                "label": "Dyson Daniels (Rebs+Asts)",
-                "hdp": 11.5,
-                "over": "1.303"
-              },
-              {
-                "label": "Dyson Daniels (Rebs+Asts)",
-                "hdp": 14.5,
-                "over": "1.962",
-                "under": "1.794"
-              },
-              {
-                "label": "Dyson Daniels (Rebs+Asts)",
-                "hdp": 17.5,
-                "over": "3.700"
-              },
-              {
-                "label": "Dyson Daniels (Rebs+Asts)",
-                "hdp": 19.5,
-                "over": "6.000"
-              },
-              {
-                "label": "Dyson Daniels (Rebs+Asts)",
-                "hdp": 21.5,
-                "over": "11.000"
-              },
-              {
-                "label": "Dyson Daniels (Rebs+Asts)",
-                "hdp": 24.5,
-                "over": "23.000"
-              },
-              {
-                "label": "Dyson Daniels (Steals)",
-                "hdp": 0.5,
-                "over": "1.070"
-              },
-              {
-                "label": "Dyson Daniels (Steals)",
-                "hdp": 1.5,
-                "over": "1.386"
-              },
-              {
-                "label": "Dyson Daniels (Steals)",
-                "hdp": 2.5,
-                "over": "2.150",
-                "under": "1.658"
-              },
-              {
-                "label": "Dyson Daniels (Steals)",
-                "hdp": 3.5,
-                "over": "3.890"
-              },
-              {
-                "label": "Dyson Daniels (Steals)",
-                "hdp": 4.5,
-                "over": "7.700"
-              },
-              {
-                "label": "Dyson Daniels (Steals)",
-                "hdp": 5.5,
-                "over": "14.800"
-              },
-              {
-                "label": "Dyson Daniels (Steals)",
-                "hdp": 6.5,
-                "over": "25.000"
-              },
-              {
-                "label": "Dyson Daniels (Triple+Double)",
-                "hdp": 0.5,
-                "over": "22.000"
-              },
-              {
-                "label": "Jalen Johnson (3 Point FG)",
-                "hdp": 0.5,
-                "over": "1.307"
-              },
-              {
-                "label": "Jalen Johnson (3 Point FG)",
-                "hdp": 1.5,
-                "over": "2.350",
-                "under": "1.559"
-              },
-              {
-                "label": "Jalen Johnson (3 Point FG)",
-                "hdp": 2.5,
-                "over": "5.370"
-              },
-              {
-                "label": "Jalen Johnson (3 Point FG)",
-                "hdp": 3.5,
-                "over": "13.000"
-              },
-              {
-                "label": "Jalen Johnson (3 Point FG)",
-                "hdp": 4.5,
-                "over": "26.000"
-              },
-              {
-                "label": "Jalen Johnson (Assists)",
-                "hdp": 3.5,
-                "over": "1.068"
-              },
-              {
-                "label": "Jalen Johnson (Assists)",
-                "hdp": 4.5,
-                "over": "1.178"
-              },
-              {
-                "label": "Jalen Johnson (Assists)",
-                "hdp": 5.5,
-                "over": "1.362"
-              },
-              {
-                "label": "Jalen Johnson (Assists)",
-                "hdp": 6.5,
-                "over": "1.699",
-                "under": "2.080"
-              },
-              {
-                "label": "Jalen Johnson (Assists)",
-                "hdp": 7.5,
-                "over": "2.240"
-              },
-              {
-                "label": "Jalen Johnson (Assists)",
-                "hdp": 8.5,
-                "over": "3.160"
-              },
-              {
-                "label": "Jalen Johnson (Assists)",
-                "hdp": 9.5,
-                "over": "4.650"
-              },
-              {
-                "label": "Jalen Johnson (Assists)",
-                "hdp": 10.5,
-                "over": "7.300"
-              },
-              {
-                "label": "Jalen Johnson (Assists)",
-                "hdp": 11.5,
-                "over": "11.600"
-              },
-              {
-                "label": "Jalen Johnson (Assists)",
-                "hdp": 12.5,
-                "over": "18.400"
-              },
-              {
-                "label": "Jalen Johnson (Assists)",
-                "hdp": 13.5,
-                "over": "26.000"
-              },
-              {
-                "label": "Jalen Johnson (Assists 1Q)",
-                "hdp": 1.5,
-                "over": "1.602"
-              },
-              {
-                "label": "Jalen Johnson (Assists 1Q)",
-                "hdp": 2.5,
-                "over": "2.860"
-              },
-              {
-                "label": "Jalen Johnson (Assists 1Q)",
-                "hdp": 3.5,
-                "over": "6.150"
-              },
-              {
-                "label": "Jalen Johnson (Double+Double)",
-                "hdp": 0.5,
-                "over": "1.510"
-              },
-              {
-                "label": "Jalen Johnson (Points)",
-                "hdp": 14.5,
-                "over": "1.118"
-              },
-              {
-                "label": "Jalen Johnson (Points)",
-                "hdp": 17.5,
-                "over": "1.275"
-              },
-              {
-                "label": "Jalen Johnson (Points)",
-                "hdp": 19.5,
-                "over": "1.444"
-              },
-              {
-                "label": "Jalen Johnson (Points)",
-                "hdp": 22.5,
-                "over": "1.840",
-                "under": "1.935"
-              },
-              {
-                "label": "Jalen Johnson (Points)",
-                "hdp": 24.5,
-                "over": "2.280"
-              },
-              {
-                "label": "Jalen Johnson (Points)",
-                "hdp": 29.5,
-                "over": "4.450"
-              },
-              {
-                "label": "Jalen Johnson (Points)",
-                "hdp": 34.5,
-                "over": "10.000"
-              },
-              {
-                "label": "Jalen Johnson (Points)",
-                "hdp": 39.5,
-                "over": "22.000"
-              },
-              {
-                "label": "Jalen Johnson (Points 1Q)",
-                "hdp": 1.5,
-                "over": "1.057"
-              },
-              {
-                "label": "Jalen Johnson (Points 1Q)",
-                "hdp": 2.5,
-                "over": "1.196"
-              },
-              {
-                "label": "Jalen Johnson (Points 1Q)",
-                "hdp": 3.5,
-                "over": "1.280"
-              },
-              {
-                "label": "Jalen Johnson (Points 1Q)",
-                "hdp": 4.5,
-                "over": "1.549"
-              },
-              {
-                "label": "Jalen Johnson (Points 1Q)",
-                "hdp": 5.5,
-                "over": "1.787"
-              },
-              {
-                "label": "Jalen Johnson (Points 1Q)",
-                "hdp": 6.5,
-                "over": "2.260"
-              },
-              {
-                "label": "Jalen Johnson (Points 1Q)",
-                "hdp": 7.5,
-                "over": "2.820"
-              },
-              {
-                "label": "Jalen Johnson (Points 1Q)",
-                "hdp": 8.5,
-                "over": "3.720"
-              },
-              {
-                "label": "Jalen Johnson (Points 1Q)",
-                "hdp": 9.5,
-                "over": "5.030"
-              },
-              {
-                "label": "Jalen Johnson (Points 1Q)",
-                "hdp": 10.5,
-                "over": "6.990"
-              },
-              {
-                "label": "Jalen Johnson (Points 1Q)",
-                "hdp": 11.5,
-                "over": "9.900"
-              },
-              {
-                "label": "Jalen Johnson (Pts+Asts)",
-                "hdp": 19.5,
-                "over": "1.079"
-              },
-              {
-                "label": "Jalen Johnson (Pts+Asts)",
-                "hdp": 24.5,
-                "over": "1.289"
-              },
-              {
-                "label": "Jalen Johnson (Pts+Asts)",
-                "hdp": 29.5,
-                "over": "1.820",
-                "under": "1.926"
-              },
-              {
-                "label": "Jalen Johnson (Pts+Asts)",
-                "hdp": 34.5,
-                "over": "3.060"
-              },
-              {
-                "label": "Jalen Johnson (Pts+Asts)",
-                "hdp": 39.5,
-                "over": "6.080"
-              },
-              {
-                "label": "Jalen Johnson (Pts+Asts)",
-                "hdp": 44.5,
-                "over": "13.400"
-              },
-              {
-                "label": "Jalen Johnson (Pts+Asts)",
-                "hdp": 49.5,
-                "over": "24.000"
-              },
-              {
-                "label": "Jalen Johnson (Pts+Rebs)",
-                "hdp": 19.5,
-                "over": "1.033"
-              },
-              {
-                "label": "Jalen Johnson (Pts+Rebs)",
-                "hdp": 24.5,
-                "over": "1.154"
-              },
-              {
-                "label": "Jalen Johnson (Pts+Rebs)",
-                "hdp": 29.5,
-                "over": "1.444"
-              },
-              {
-                "label": "Jalen Johnson (Pts+Rebs)",
-                "hdp": 33.5,
-                "over": "1.901",
-                "under": "1.847"
-              },
-              {
-                "label": "Jalen Johnson (Pts+Rebs)",
-                "hdp": 34.5,
-                "over": "2.090"
-              },
-              {
-                "label": "Jalen Johnson (Pts+Rebs)",
-                "hdp": 39.5,
-                "over": "3.570"
-              },
-              {
-                "label": "Jalen Johnson (Pts+Rebs)",
-                "hdp": 44.5,
-                "over": "6.820"
-              },
-              {
-                "label": "Jalen Johnson (Pts+Rebs)",
-                "hdp": 49.5,
-                "over": "13.800"
-              },
-              {
-                "label": "Jalen Johnson (Pts+Rebs)",
-                "hdp": 54.5,
-                "over": "24.000"
-              },
-              {
-                "label": "Jalen Johnson (Pts+Rebs+Asts)",
-                "hdp": 24.5,
-                "over": "1.029"
-              },
-              {
-                "label": "Jalen Johnson (Pts+Rebs+Asts)",
-                "hdp": 29.5,
-                "over": "1.118"
-              },
-              {
-                "label": "Jalen Johnson (Pts+Rebs+Asts)",
-                "hdp": 34.5,
-                "over": "1.318"
-              },
-              {
-                "label": "Jalen Johnson (Pts+Rebs+Asts)",
-                "hdp": 39.5,
-                "over": "1.758"
-              },
-              {
-                "label": "Jalen Johnson (Pts+Rebs+Asts)",
-                "hdp": 40.5,
-                "over": "1.862",
-                "under": "1.877"
-              },
-              {
-                "label": "Jalen Johnson (Pts+Rebs+Asts)",
-                "hdp": 44.5,
-                "over": "2.680"
-              },
-              {
-                "label": "Jalen Johnson (Pts+Rebs+Asts)",
-                "hdp": 49.5,
-                "over": "4.660"
-              },
-              {
-                "label": "Jalen Johnson (Pts+Rebs+Asts)",
-                "hdp": 54.5,
-                "over": "9.200"
-              },
-              {
-                "label": "Jalen Johnson (Pts+Rebs+Asts)",
-                "hdp": 59.5,
-                "over": "18.000"
-              },
-              {
-                "label": "Jalen Johnson (Rebounds)",
-                "hdp": 5.5,
-                "over": "1.056"
-              },
-              {
-                "label": "Jalen Johnson (Rebounds)",
-                "hdp": 6.5,
-                "over": "1.125"
-              },
-              {
-                "label": "Jalen Johnson (Rebounds)",
-                "hdp": 7.5,
-                "over": "1.231"
-              },
-              {
-                "label": "Jalen Johnson (Rebounds)",
-                "hdp": 8.5,
-                "over": "1.388"
-              },
-              {
-                "label": "Jalen Johnson (Rebounds)",
-                "hdp": 9.5,
-                "over": "1.641"
-              },
-              {
-                "label": "Jalen Johnson (Rebounds)",
-                "hdp": 10.5,
-                "over": "1.990",
-                "under": "1.763"
-              },
-              {
-                "label": "Jalen Johnson (Rebounds)",
-                "hdp": 11.5,
-                "over": "2.560"
-              },
-              {
-                "label": "Jalen Johnson (Rebounds)",
-                "hdp": 12.5,
-                "over": "3.390"
-              },
-              {
-                "label": "Jalen Johnson (Rebounds)",
-                "hdp": 13.5,
-                "over": "4.670"
-              },
-              {
-                "label": "Jalen Johnson (Rebounds)",
-                "hdp": 14.5,
-                "over": "6.580"
-              },
-              {
-                "label": "Jalen Johnson (Rebounds)",
-                "hdp": 15.5,
-                "over": "9.600"
-              },
-              {
-                "label": "Jalen Johnson (Rebounds)",
-                "hdp": 16.5,
-                "over": "13.600"
-              },
-              {
-                "label": "Jalen Johnson (Rebounds)",
-                "hdp": 17.5,
-                "over": "19.000"
-              },
-              {
-                "label": "Jalen Johnson (Rebounds)",
-                "hdp": 18.5,
-                "over": "25.000"
-              },
-              {
-                "label": "Jalen Johnson (Rebounds 1Q)",
-                "hdp": 1.5,
-                "over": "1.246"
-              },
-              {
-                "label": "Jalen Johnson (Rebounds 1Q)",
-                "hdp": 2.5,
-                "over": "1.725"
-              },
-              {
-                "label": "Jalen Johnson (Rebounds 1Q)",
-                "hdp": 3.5,
-                "over": "2.730"
-              },
-              {
-                "label": "Jalen Johnson (Rebounds 1Q)",
-                "hdp": 4.5,
-                "over": "4.970"
-              },
-              {
-                "label": "Jalen Johnson (Rebounds 1Q)",
-                "hdp": 5.5,
-                "over": "9.900"
-              },
-              {
-                "label": "Jalen Johnson (Rebs+Asts)",
-                "hdp": 9.5,
-                "over": "1.020"
-              },
-              {
-                "label": "Jalen Johnson (Rebs+Asts)",
-                "hdp": 11.5,
-                "over": "1.091"
-              },
-              {
-                "label": "Jalen Johnson (Rebs+Asts)",
-                "hdp": 14.5,
-                "over": "1.323"
-              },
-              {
-                "label": "Jalen Johnson (Rebs+Asts)",
-                "hdp": 17.5,
-                "over": "1.917",
-                "under": "1.826"
-              },
-              {
-                "label": "Jalen Johnson (Rebs+Asts)",
-                "hdp": 19.5,
-                "over": "2.800"
-              },
-              {
-                "label": "Jalen Johnson (Rebs+Asts)",
-                "hdp": 21.5,
-                "over": "4.300"
-              },
-              {
-                "label": "Jalen Johnson (Rebs+Asts)",
-                "hdp": 24.5,
-                "over": "9.500"
-              },
-              {
-                "label": "Jalen Johnson (Rebs+Asts)",
-                "hdp": 27.5,
-                "over": "20.000"
-              },
-              {
-                "label": "Jalen Johnson (Steals)",
-                "hdp": 0.5,
-                "over": "1.498"
-              },
-              {
-                "label": "Jalen Johnson (Steals)",
-                "hdp": 1.5,
-                "over": "3.370"
-              },
-              {
-                "label": "Jalen Johnson (Steals)",
-                "hdp": 2.5,
-                "over": "9.000"
-              },
-              {
-                "label": "Jalen Johnson (Steals)",
-                "hdp": 3.5,
-                "over": "22.000"
-              },
-              {
-                "label": "Jalen Johnson (Triple+Double)",
-                "hdp": 0.5,
-                "over": "6.550"
-              },
-              {
-                "label": "Joel Embiid (3 Point FG)",
-                "hdp": 0.5,
-                "over": "1.541",
-                "under": "2.390"
-              },
-              {
-                "label": "Joel Embiid (3 Point FG)",
-                "hdp": 1.5,
-                "over": "3.500"
-              },
-              {
-                "label": "Joel Embiid (3 Point FG)",
-                "hdp": 2.5,
-                "over": "9.400"
-              },
-              {
-                "label": "Joel Embiid (3 Point FG)",
-                "hdp": 3.5,
-                "over": "23.000"
-              },
-              {
-                "label": "Joel Embiid (Assists)",
-                "hdp": 2.5,
-                "over": "1.183"
-              },
-              {
-                "label": "Joel Embiid (Assists)",
-                "hdp": 3.5,
-                "over": "1.442"
-              },
-              {
-                "label": "Joel Embiid (Assists)",
-                "hdp": 4.5,
-                "over": "1.901",
-                "under": "1.847"
-              },
-              {
-                "label": "Joel Embiid (Assists)",
-                "hdp": 5.5,
-                "over": "2.750"
-              },
-              {
-                "label": "Joel Embiid (Assists)",
-                "hdp": 6.5,
-                "over": "4.220"
-              },
-              {
-                "label": "Joel Embiid (Assists)",
-                "hdp": 7.5,
-                "over": "6.710"
-              },
-              {
-                "label": "Joel Embiid (Assists)",
-                "hdp": 8.5,
-                "over": "11.000"
-              },
-              {
-                "label": "Joel Embiid (Assists)",
-                "hdp": 9.5,
-                "over": "17.600"
-              },
-              {
-                "label": "Joel Embiid (Assists)",
-                "hdp": 10.5,
-                "over": "27.000"
-              },
-              {
-                "label": "Joel Embiid (Assists 1Q)",
-                "hdp": 1.5,
-                "over": "2.200"
-              },
-              {
-                "label": "Joel Embiid (Assists 1Q)",
-                "hdp": 2.5,
-                "over": "4.670"
-              },
-              {
-                "label": "Joel Embiid (Assists 1Q)",
-                "hdp": 3.5,
-                "over": "11.400"
-              },
-              {
-                "label": "Joel Embiid (Blocks)",
-                "hdp": 0.5,
-                "over": "1.439",
-                "under": "2.690"
-              },
-              {
-                "label": "Joel Embiid (Blocks)",
-                "hdp": 1.5,
-                "over": "2.980"
-              },
-              {
-                "label": "Joel Embiid (Blocks)",
-                "hdp": 2.5,
-                "over": "7.400"
-              },
-              {
-                "label": "Joel Embiid (Blocks)",
-                "hdp": 3.5,
-                "over": "18.000"
-              },
-              {
-                "label": "Joel Embiid (Double+Double)",
-                "hdp": 0.5,
-                "over": "1.800"
-              },
-              {
-                "label": "Joel Embiid (Points)",
-                "hdp": 14.5,
-                "over": "1.105"
-              },
-              {
-                "label": "Joel Embiid (Points)",
-                "hdp": 17.5,
-                "over": "1.254"
-              },
-              {
-                "label": "Joel Embiid (Points)",
-                "hdp": 19.5,
-                "over": "1.418"
-              },
-              {
-                "label": "Joel Embiid (Points)",
-                "hdp": 22.5,
-                "over": "1.840",
-                "under": "1.935"
-              },
-              {
-                "label": "Joel Embiid (Points)",
-                "hdp": 24.5,
-                "over": "2.270"
-              },
-              {
-                "label": "Joel Embiid (Points)",
-                "hdp": 29.5,
-                "over": "4.500"
-              },
-              {
-                "label": "Joel Embiid (Points)",
-                "hdp": 34.5,
-                "over": "10.500"
-              },
-              {
-                "label": "Joel Embiid (Points)",
-                "hdp": 39.5,
-                "over": "22.000"
-              },
-              {
-                "label": "Joel Embiid (Points 1Q)",
-                "hdp": 2.5,
-                "over": "1.112"
-              },
-              {
-                "label": "Joel Embiid (Points 1Q)",
-                "hdp": 3.5,
-                "over": "1.156"
-              },
-              {
-                "label": "Joel Embiid (Points 1Q)",
-                "hdp": 4.5,
-                "over": "1.350"
-              },
-              {
-                "label": "Joel Embiid (Points 1Q)",
-                "hdp": 5.5,
-                "over": "1.503"
-              },
-              {
-                "label": "Joel Embiid (Points 1Q)",
-                "hdp": 6.5,
-                "over": "1.885"
-              },
-              {
-                "label": "Joel Embiid (Points 1Q)",
-                "hdp": 7.5,
-                "over": "2.270"
-              },
-              {
-                "label": "Joel Embiid (Points 1Q)",
-                "hdp": 8.5,
-                "over": "3.010"
-              },
-              {
-                "label": "Joel Embiid (Points 1Q)",
-                "hdp": 9.5,
-                "over": "3.990"
-              },
-              {
-                "label": "Joel Embiid (Points 1Q)",
-                "hdp": 10.5,
-                "over": "5.660"
-              },
-              {
-                "label": "Joel Embiid (Points 1Q)",
-                "hdp": 11.5,
-                "over": "7.800"
-              },
-              {
-                "label": "Joel Embiid (Pts+Asts)",
-                "hdp": 19.5,
-                "over": "1.132"
-              },
-              {
-                "label": "Joel Embiid (Pts+Asts)",
-                "hdp": 24.5,
-                "over": "1.461"
-              },
-              {
-                "label": "Joel Embiid (Pts+Asts)",
-                "hdp": 27.5,
-                "over": "1.870",
-                "under": "1.870"
-              },
-              {
-                "label": "Joel Embiid (Pts+Asts)",
-                "hdp": 29.5,
-                "over": "2.290"
-              },
-              {
-                "label": "Joel Embiid (Pts+Asts)",
-                "hdp": 34.5,
-                "over": "4.400"
-              },
-              {
-                "label": "Joel Embiid (Pts+Asts)",
-                "hdp": 39.5,
-                "over": "9.600"
-              },
-              {
-                "label": "Joel Embiid (Pts+Asts)",
-                "hdp": 44.5,
-                "over": "20.000"
-              },
-              {
-                "label": "Joel Embiid (Pts+Rebs)",
-                "hdp": 19.5,
-                "over": "1.037"
-              },
-              {
-                "label": "Joel Embiid (Pts+Rebs)",
-                "hdp": 24.5,
-                "over": "1.164"
-              },
-              {
-                "label": "Joel Embiid (Pts+Rebs)",
-                "hdp": 29.5,
-                "over": "1.476"
-              },
-              {
-                "label": "Joel Embiid (Pts+Rebs)",
-                "hdp": 32.5,
-                "over": "1.847",
-                "under": "1.901"
-              },
-              {
-                "label": "Joel Embiid (Pts+Rebs)",
-                "hdp": 34.5,
-                "over": "2.190"
-              },
-              {
-                "label": "Joel Embiid (Pts+Rebs)",
-                "hdp": 39.5,
-                "over": "3.840"
-              },
-              {
-                "label": "Joel Embiid (Pts+Rebs)",
-                "hdp": 44.5,
-                "over": "7.700"
-              },
-              {
-                "label": "Joel Embiid (Pts+Rebs)",
-                "hdp": 49.5,
-                "over": "15.400"
-              },
-              {
-                "label": "Joel Embiid (Pts+Rebs)",
-                "hdp": 54.5,
-                "over": "27.000"
-              },
-              {
-                "label": "Joel Embiid (Pts+Rebs+Asts)",
-                "hdp": 24.5,
-                "over": "1.056"
-              },
-              {
-                "label": "Joel Embiid (Pts+Rebs+Asts)",
-                "hdp": 29.5,
-                "over": "1.194"
-              },
-              {
-                "label": "Joel Embiid (Pts+Rebs+Asts)",
-                "hdp": 34.5,
-                "over": "1.518"
-              },
-              {
-                "label": "Joel Embiid (Pts+Rebs+Asts)",
-                "hdp": 37.5,
-                "over": "1.870",
-                "under": "1.870"
-              },
-              {
-                "label": "Joel Embiid (Pts+Rebs+Asts)",
-                "hdp": 39.5,
-                "over": "2.240"
-              },
-              {
-                "label": "Joel Embiid (Pts+Rebs+Asts)",
-                "hdp": 44.5,
-                "over": "3.850"
-              },
-              {
-                "label": "Joel Embiid (Pts+Rebs+Asts)",
-                "hdp": 49.5,
-                "over": "7.500"
-              },
-              {
-                "label": "Joel Embiid (Pts+Rebs+Asts)",
-                "hdp": 54.5,
-                "over": "15.200"
-              },
-              {
-                "label": "Joel Embiid (Pts+Rebs+Asts)",
-                "hdp": 59.5,
-                "over": "26.000"
-              },
-              {
-                "label": "Joel Embiid (Rebounds)",
-                "hdp": 4.5,
-                "over": "1.026"
-              },
-              {
-                "label": "Joel Embiid (Rebounds)",
-                "hdp": 5.5,
-                "over": "1.078"
-              },
-              {
-                "label": "Joel Embiid (Rebounds)",
-                "hdp": 6.5,
-                "over": "1.164"
-              },
-              {
-                "label": "Joel Embiid (Rebounds)",
-                "hdp": 7.5,
-                "over": "1.299"
-              },
-              {
-                "label": "Joel Embiid (Rebounds)",
-                "hdp": 8.5,
-                "over": "1.510"
-              },
-              {
-                "label": "Joel Embiid (Rebounds)",
-                "hdp": 9.5,
-                "over": "1.870",
-                "under": "1.877"
-              },
-              {
-                "label": "Joel Embiid (Rebounds)",
-                "hdp": 10.5,
-                "over": "2.350"
-              },
-              {
-                "label": "Joel Embiid (Rebounds)",
-                "hdp": 11.5,
-                "over": "3.110"
-              },
-              {
-                "label": "Joel Embiid (Rebounds)",
-                "hdp": 12.5,
-                "over": "4.320"
-              },
-              {
-                "label": "Joel Embiid (Rebounds)",
-                "hdp": 13.5,
-                "over": "6.100"
-              },
-              {
-                "label": "Joel Embiid (Rebounds)",
-                "hdp": 14.5,
-                "over": "8.800"
-              },
-              {
-                "label": "Joel Embiid (Rebounds)",
-                "hdp": 15.5,
-                "over": "12.800"
-              },
-              {
-                "label": "Joel Embiid (Rebounds)",
-                "hdp": 16.5,
-                "over": "18.000"
-              },
-              {
-                "label": "Joel Embiid (Rebounds)",
-                "hdp": 17.5,
-                "over": "24.000"
-              },
-              {
-                "label": "Joel Embiid (Rebounds 1Q)",
-                "hdp": 1.5,
-                "over": "1.230"
-              },
-              {
-                "label": "Joel Embiid (Rebounds 1Q)",
-                "hdp": 2.5,
-                "over": "1.709"
-              },
-              {
-                "label": "Joel Embiid (Rebounds 1Q)",
-                "hdp": 3.5,
-                "over": "2.810"
-              },
-              {
-                "label": "Joel Embiid (Rebounds 1Q)",
-                "hdp": 4.5,
-                "over": "5.360"
-              },
-              {
-                "label": "Joel Embiid (Rebounds 1Q)",
-                "hdp": 5.5,
-                "over": "11.400"
-              },
-              {
-                "label": "Joel Embiid (Rebs+Asts)",
-                "hdp": 7.5,
-                "over": "1.025"
-              },
-              {
-                "label": "Joel Embiid (Rebs+Asts)",
-                "hdp": 9.5,
-                "over": "1.111"
-              },
-              {
-                "label": "Joel Embiid (Rebs+Asts)",
-                "hdp": 11.5,
-                "over": "1.294"
-              },
-              {
-                "label": "Joel Embiid (Rebs+Asts)",
-                "hdp": 14.5,
-                "over": "1.962",
-                "under": "1.787"
-              },
-              {
-                "label": "Joel Embiid (Rebs+Asts)",
-                "hdp": 17.5,
-                "over": "3.800"
-              },
-              {
-                "label": "Joel Embiid (Rebs+Asts)",
-                "hdp": 19.5,
-                "over": "6.500"
-              },
-              {
-                "label": "Joel Embiid (Rebs+Asts)",
-                "hdp": 21.5,
-                "over": "11.000"
-              },
-              {
-                "label": "Joel Embiid (Rebs+Asts)",
-                "hdp": 24.5,
-                "over": "23.000"
-              },
-              {
-                "label": "Joel Embiid (Steals)",
-                "hdp": 0.5,
-                "over": "1.538",
-                "under": "2.390"
-              },
-              {
-                "label": "Joel Embiid (Steals)",
-                "hdp": 1.5,
-                "over": "3.460"
-              },
-              {
-                "label": "Joel Embiid (Steals)",
-                "hdp": 2.5,
-                "over": "9.200"
-              },
-              {
-                "label": "Joel Embiid (Steals)",
-                "hdp": 3.5,
-                "over": "21.000"
-              },
-              {
-                "label": "Joel Embiid (Steals+Blocks)",
-                "hdp": 1.5,
-                "over": "1.556"
-              },
-              {
-                "label": "Joel Embiid (Steals+Blocks)",
-                "hdp": 2.5,
-                "over": "2.650"
-              },
-              {
-                "label": "Joel Embiid (Steals+Blocks)",
-                "hdp": 3.5,
-                "over": "5.000"
-              },
-              {
-                "label": "Joel Embiid (Steals+Blocks)",
-                "hdp": 4.5,
-                "over": "10.500"
-              },
-              {
-                "label": "Joel Embiid (Triple+Double)",
-                "hdp": 0.5,
-                "over": "26.000"
-              },
-              {
-                "label": "Kentavious Caldwell-Pope (3 Point FG)",
-                "hdp": 0.5,
-                "over": "1.402"
-              },
-              {
-                "label": "Kentavious Caldwell-Pope (3 Point FG)",
-                "hdp": 1.5,
-                "over": "2.660",
-                "under": "1.452"
-              },
-              {
-                "label": "Kentavious Caldwell-Pope (3 Point FG)",
-                "hdp": 2.5,
-                "over": "6.000"
-              },
-              {
-                "label": "Kentavious Caldwell-Pope (3 Point FG)",
-                "hdp": 3.5,
-                "over": "13.600"
-              },
-              {
-                "label": "Kentavious Caldwell-Pope (3 Point FG)",
-                "hdp": 4.5,
-                "over": "27.000"
-              },
-              {
-                "label": "Kentavious Caldwell-Pope (Points)",
-                "hdp": 4.5,
-                "over": "1.794",
-                "under": "1.990"
-              },
-              {
-                "label": "Kentavious Caldwell-Pope (Points)",
-                "hdp": 5.5,
-                "over": "2.210"
-              },
-              {
-                "label": "Kentavious Caldwell-Pope (Points)",
-                "hdp": 7.5,
-                "over": "3.420"
-              },
-              {
-                "label": "Kentavious Caldwell-Pope (Points)",
-                "hdp": 9.5,
-                "over": "5.930"
-              },
-              {
-                "label": "Kentavious Caldwell-Pope (Points)",
-                "hdp": 11.5,
-                "over": "9.500"
-              },
-              {
-                "label": "Kentavious Caldwell-Pope (Points)",
-                "hdp": 14.5,
-                "over": "20.000"
-              },
-              {
-                "label": "Kentavious Caldwell-Pope (Pts+Rebs)",
-                "hdp": 4.5,
-                "over": "1.299"
-              },
-              {
-                "label": "Kentavious Caldwell-Pope (Pts+Rebs)",
-                "hdp": 7.5,
-                "over": "1.952",
-                "under": "1.800"
-              },
-              {
-                "label": "Kentavious Caldwell-Pope (Pts+Rebs)",
-                "hdp": 9.5,
-                "over": "2.810"
-              },
-              {
-                "label": "Kentavious Caldwell-Pope (Pts+Rebs)",
-                "hdp": 14.5,
-                "over": "8.200"
-              },
-              {
-                "label": "Kentavious Caldwell-Pope (Pts+Rebs)",
-                "hdp": 19.5,
-                "over": "21.000"
-              },
-              {
-                "label": "Kentavious Caldwell-Pope (Pts+Rebs+Asts)",
-                "hdp": 4.5,
-                "over": "1.152"
-              },
-              {
-                "label": "Kentavious Caldwell-Pope (Pts+Rebs+Asts)",
-                "hdp": 8.5,
-                "over": "1.741"
-              },
-              {
-                "label": "Kentavious Caldwell-Pope (Pts+Rebs+Asts)",
-                "hdp": 9.5,
-                "over": "2.030"
-              },
-              {
-                "label": "Kentavious Caldwell-Pope (Pts+Rebs+Asts)",
-                "hdp": 14.5,
-                "over": "5.140"
-              },
-              {
-                "label": "Kentavious Caldwell-Pope (Pts+Rebs+Asts)",
-                "hdp": 19.5,
-                "over": "14.200"
-              },
-              {
-                "label": "Kentavious Caldwell-Pope (Rebounds)",
-                "hdp": 2.5,
-                "over": "1.971",
-                "under": "1.781"
-              },
-              {
-                "label": "Kentavious Caldwell-Pope (Rebounds)",
-                "hdp": 3.5,
-                "over": "3.220"
-              },
-              {
-                "label": "Kentavious Caldwell-Pope (Rebounds)",
-                "hdp": 4.5,
-                "over": "5.670"
-              },
-              {
-                "label": "Kentavious Caldwell-Pope (Rebounds)",
-                "hdp": 5.5,
-                "over": "10.500"
-              },
-              {
-                "label": "Kentavious Caldwell-Pope (Rebounds)",
-                "hdp": 6.5,
-                "over": "18.200"
-              },
-              {
-                "label": "Kentavious Caldwell-Pope (Rebounds)",
-                "hdp": 7.5,
-                "over": "28.000"
-              },
-              {
-                "label": "Kingston Flemings (3 Point FG)",
-                "hdp": 0.5,
-                "over": "1.909",
-                "under": "1.833"
-              },
-              {
-                "label": "Kingston Flemings (3 Point FG)",
-                "hdp": 1.5,
-                "over": "5.420"
-              },
-              {
-                "label": "Kingston Flemings (3 Point FG)",
-                "hdp": 2.5,
-                "over": "16.200"
-              },
-              {
-                "label": "Kingston Flemings (Assists)",
-                "hdp": 2.5,
-                "over": "1.229"
-              },
-              {
-                "label": "Kingston Flemings (Assists)",
-                "hdp": 3.5,
-                "over": "1.549"
-              },
-              {
-                "label": "Kingston Flemings (Assists)",
-                "hdp": 4.5,
-                "over": "2.110",
-                "under": "1.680"
-              },
-              {
-                "label": "Kingston Flemings (Assists)",
-                "hdp": 5.5,
-                "over": "3.210"
-              },
-              {
-                "label": "Kingston Flemings (Assists)",
-                "hdp": 6.5,
-                "over": "5.200"
-              },
-              {
-                "label": "Kingston Flemings (Assists)",
-                "hdp": 7.5,
-                "over": "8.600"
-              },
-              {
-                "label": "Kingston Flemings (Assists)",
-                "hdp": 8.5,
-                "over": "14.200"
-              },
-              {
-                "label": "Kingston Flemings (Assists)",
-                "hdp": 9.5,
-                "over": "23.000"
-              },
-              {
-                "label": "Kingston Flemings (Assists 1Q)",
-                "hdp": 1.5,
-                "over": "2.520"
-              },
-              {
-                "label": "Kingston Flemings (Assists 1Q)",
-                "hdp": 2.5,
-                "over": "5.980"
-              },
-              {
-                "label": "Kingston Flemings (Double+Double)",
-                "hdp": 0.5,
-                "over": "37.000"
-              },
-              {
-                "label": "Kingston Flemings (Points)",
-                "hdp": 5.5,
-                "over": "1.351"
-              },
-              {
-                "label": "Kingston Flemings (Points)",
-                "hdp": 7.5,
-                "over": "1.746",
-                "under": "2.050"
-              },
-              {
-                "label": "Kingston Flemings (Points)",
-                "hdp": 9.5,
-                "over": "2.510"
-              },
-              {
-                "label": "Kingston Flemings (Points)",
-                "hdp": 11.5,
-                "over": "3.820"
-              },
-              {
-                "label": "Kingston Flemings (Points)",
-                "hdp": 14.5,
-                "over": "7.700"
-              },
-              {
-                "label": "Kingston Flemings (Points)",
-                "hdp": 17.5,
-                "over": "15.800"
-              },
-              {
-                "label": "Kingston Flemings (Points)",
-                "hdp": 19.5,
-                "over": "24.000"
-              },
-              {
-                "label": "Kingston Flemings (Points 1Q)",
-                "hdp": 1.5,
-                "over": "1.339"
-              },
-              {
-                "label": "Kingston Flemings (Points 1Q)",
-                "hdp": 2.5,
-                "over": "2.020"
-              },
-              {
-                "label": "Kingston Flemings (Points 1Q)",
-                "hdp": 3.5,
-                "over": "2.500"
-              },
-              {
-                "label": "Kingston Flemings (Points 1Q)",
-                "hdp": 4.5,
-                "over": "3.670"
-              },
-              {
-                "label": "Kingston Flemings (Points 1Q)",
-                "hdp": 5.5,
-                "over": "5.330"
-              },
-              {
-                "label": "Kingston Flemings (Points 1Q)",
-                "hdp": 6.5,
-                "over": "8.000"
-              },
-              {
-                "label": "Kingston Flemings (Pts+Asts)",
-                "hdp": 9.5,
-                "over": "1.361"
-              },
-              {
-                "label": "Kingston Flemings (Pts+Asts)",
-                "hdp": 12.5,
-                "over": "1.935",
-                "under": "1.813"
-              },
-              {
-                "label": "Kingston Flemings (Pts+Asts)",
-                "hdp": 14.5,
-                "over": "2.650"
-              },
-              {
-                "label": "Kingston Flemings (Pts+Asts)",
-                "hdp": 19.5,
-                "over": "7.000"
-              },
-              {
-                "label": "Kingston Flemings (Pts+Asts)",
-                "hdp": 24.5,
-                "over": "19.800"
-              },
-              {
-                "label": "Kingston Flemings (Pts+Rebs)",
-                "hdp": 4.5,
-                "over": "1.054"
-              },
-              {
-                "label": "Kingston Flemings (Pts+Rebs)",
-                "hdp": 9.5,
-                "over": "1.543"
-              },
-              {
-                "label": "Kingston Flemings (Pts+Rebs)",
-                "hdp": 10.5,
-                "over": "1.758",
-                "under": "2.010"
-              },
-              {
-                "label": "Kingston Flemings (Pts+Rebs)",
-                "hdp": 14.5,
-                "over": "3.350"
-              },
-              {
-                "label": "Kingston Flemings (Pts+Rebs)",
-                "hdp": 19.5,
-                "over": "9.200"
-              },
-              {
-                "label": "Kingston Flemings (Pts+Rebs)",
-                "hdp": 24.5,
-                "over": "22.000"
-              },
-              {
-                "label": "Kingston Flemings (Pts+Rebs+Asts)",
-                "hdp": 9.5,
-                "over": "1.139"
-              },
-              {
-                "label": "Kingston Flemings (Pts+Rebs+Asts)",
-                "hdp": 14.5,
-                "over": "1.704"
-              },
-              {
-                "label": "Kingston Flemings (Pts+Rebs+Asts)",
-                "hdp": 15.5,
-                "over": "1.909",
-                "under": "1.833"
-              },
-              {
-                "label": "Kingston Flemings (Pts+Rebs+Asts)",
-                "hdp": 19.5,
-                "over": "3.450"
-              },
-              {
-                "label": "Kingston Flemings (Pts+Rebs+Asts)",
-                "hdp": 24.5,
-                "over": "8.400"
-              },
-              {
-                "label": "Kingston Flemings (Pts+Rebs+Asts)",
-                "hdp": 29.5,
-                "over": "20.200"
-              },
-              {
-                "label": "Kingston Flemings (Rebounds)",
-                "hdp": 2.5,
-                "over": "1.654",
-                "under": "2.160"
-              },
-              {
-                "label": "Kingston Flemings (Rebounds)",
-                "hdp": 3.5,
-                "over": "2.440"
-              },
-              {
-                "label": "Kingston Flemings (Rebounds)",
-                "hdp": 4.5,
-                "over": "4.040"
-              },
-              {
-                "label": "Kingston Flemings (Rebounds)",
-                "hdp": 5.5,
-                "over": "6.950"
-              },
-              {
-                "label": "Kingston Flemings (Rebounds)",
-                "hdp": 6.5,
-                "over": "12.000"
-              },
-              {
-                "label": "Kingston Flemings (Rebounds)",
-                "hdp": 7.5,
-                "over": "19.800"
-              },
-              {
-                "label": "Kingston Flemings (Rebounds)",
-                "hdp": 8.5,
-                "over": "30.000"
-              },
-              {
-                "label": "Kingston Flemings (Rebs+Asts)",
-                "hdp": 4.5,
-                "over": "1.182"
-              },
-              {
-                "label": "Kingston Flemings (Rebs+Asts)",
-                "hdp": 7.5,
-                "over": "2.040",
-                "under": "1.730"
-              },
-              {
-                "label": "Kingston Flemings (Rebs+Asts)",
-                "hdp": 9.5,
-                "over": "3.550"
-              },
-              {
-                "label": "Kingston Flemings (Rebs+Asts)",
-                "hdp": 11.5,
-                "over": "7.000"
-              },
-              {
-                "label": "Kingston Flemings (Rebs+Asts)",
-                "hdp": 14.5,
-                "over": "19.000"
-              },
-              {
-                "label": "Kingston Flemings (Steals)",
-                "hdp": 0.5,
-                "over": "1.602"
-              },
-              {
-                "label": "Kingston Flemings (Steals)",
-                "hdp": 1.5,
-                "over": "3.790"
-              },
-              {
-                "label": "Kingston Flemings (Steals)",
-                "hdp": 2.5,
-                "over": "10.200"
-              },
-              {
-                "label": "Kingston Flemings (Steals)",
-                "hdp": 3.5,
-                "over": "24.000"
-              },
-              {
-                "label": "LeBron James (3 Point FG)",
-                "hdp": 0.5,
-                "over": "1.227"
-              },
-              {
-                "label": "LeBron James (3 Point FG)",
-                "hdp": 1.5,
-                "over": "2.010",
-                "under": "1.752"
-              },
-              {
-                "label": "LeBron James (3 Point FG)",
-                "hdp": 2.5,
-                "over": "4.010"
-              },
-              {
-                "label": "LeBron James (3 Point FG)",
-                "hdp": 3.5,
-                "over": "9.100"
-              },
-              {
-                "label": "LeBron James (3 Point FG)",
-                "hdp": 4.5,
-                "over": "20.800"
-              },
-              {
-                "label": "LeBron James (Assists)",
-                "hdp": 3.5,
-                "over": "1.048"
-              },
-              {
-                "label": "LeBron James (Assists)",
-                "hdp": 4.5,
-                "over": "1.133"
-              },
-              {
-                "label": "LeBron James (Assists)",
-                "hdp": 5.5,
-                "over": "1.281"
-              },
-              {
-                "label": "LeBron James (Assists)",
-                "hdp": 6.5,
-                "over": "1.529"
-              },
-              {
-                "label": "LeBron James (Assists)",
-                "hdp": 7.5,
-                "over": "1.909",
-                "under": "1.840"
-              },
-              {
-                "label": "LeBron James (Assists)",
-                "hdp": 8.5,
-                "over": "2.510"
-              },
-              {
-                "label": "LeBron James (Assists)",
-                "hdp": 9.5,
-                "over": "3.470"
-              },
-              {
-                "label": "LeBron James (Assists)",
-                "hdp": 10.5,
-                "over": "5.100"
-              },
-              {
-                "label": "LeBron James (Assists)",
-                "hdp": 11.5,
-                "over": "7.600"
-              },
-              {
-                "label": "LeBron James (Assists)",
-                "hdp": 12.5,
-                "over": "11.600"
-              },
-              {
-                "label": "LeBron James (Assists)",
-                "hdp": 13.5,
-                "over": "17.000"
-              },
-              {
-                "label": "LeBron James (Assists)",
-                "hdp": 14.5,
-                "over": "24.000"
-              },
-              {
-                "label": "LeBron James (Assists 1Q)",
-                "hdp": 1.5,
-                "over": "1.641"
-              },
-              {
-                "label": "LeBron James (Assists 1Q)",
-                "hdp": 2.5,
-                "over": "2.780"
-              },
-              {
-                "label": "LeBron James (Assists 1Q)",
-                "hdp": 3.5,
-                "over": "5.520"
-              },
-              {
-                "label": "LeBron James (Assists 1Q)",
-                "hdp": 4.5,
-                "over": "12.400"
-              },
-              {
-                "label": "LeBron James (Double+Double)",
-                "hdp": 0.5,
-                "over": "2.200"
-              },
-              {
-                "label": "LeBron James (Points)",
-                "hdp": 11.5,
-                "over": "1.125"
-              },
-              {
-                "label": "LeBron James (Points)",
-                "hdp": 14.5,
-                "over": "1.327"
-              },
-              {
-                "label": "LeBron James (Points)",
-                "hdp": 17.5,
-                "over": "1.694"
-              },
-              {
-                "label": "LeBron James (Points)",
-                "hdp": 18.5,
-                "over": "1.893",
-                "under": "1.877"
-              },
-              {
-                "label": "LeBron James (Points)",
-                "hdp": 19.5,
-                "over": "2.130"
-              },
-              {
-                "label": "LeBron James (Points)",
-                "hdp": 24.5,
-                "over": "4.460"
-              },
-              {
-                "label": "LeBron James (Points)",
-                "hdp": 29.5,
-                "over": "10.800"
-              },
-              {
-                "label": "LeBron James (Points)",
-                "hdp": 34.5,
-                "over": "25.000"
-              },
-              {
-                "label": "LeBron James (Points 1Q)",
-                "hdp": 1.5,
-                "over": "1.137"
-              },
-              {
-                "label": "LeBron James (Points 1Q)",
-                "hdp": 2.5,
-                "over": "1.429"
-              },
-              {
-                "label": "LeBron James (Points 1Q)",
-                "hdp": 3.5,
-                "over": "1.621"
-              },
-              {
-                "label": "LeBron James (Points 1Q)",
-                "hdp": 4.5,
-                "over": "2.110"
-              },
-              {
-                "label": "LeBron James (Points 1Q)",
-                "hdp": 5.5,
-                "over": "2.720"
-              },
-              {
-                "label": "LeBron James (Points 1Q)",
-                "hdp": 6.5,
-                "over": "3.660"
-              },
-              {
-                "label": "LeBron James (Points 1Q)",
-                "hdp": 7.5,
-                "over": "5.040"
-              },
-              {
-                "label": "LeBron James (Points 1Q)",
-                "hdp": 8.5,
-                "over": "7.200"
-              },
-              {
-                "label": "LeBron James (Points 1Q)",
-                "hdp": 9.5,
-                "over": "10.300"
-              },
-              {
-                "label": "LeBron James (Pts+Asts)",
-                "hdp": 19.5,
-                "over": "1.170"
-              },
-              {
-                "label": "LeBron James (Pts+Asts)",
-                "hdp": 24.5,
-                "over": "1.592"
-              },
-              {
-                "label": "LeBron James (Pts+Asts)",
-                "hdp": 26.5,
-                "over": "1.935",
-                "under": "1.813"
-              },
-              {
-                "label": "LeBron James (Pts+Asts)",
-                "hdp": 29.5,
-                "over": "2.740"
-              },
-              {
-                "label": "LeBron James (Pts+Asts)",
-                "hdp": 34.5,
-                "over": "5.850"
-              },
-              {
-                "label": "LeBron James (Pts+Asts)",
-                "hdp": 39.5,
-                "over": "13.800"
-              },
-              {
-                "label": "LeBron James (Pts+Asts)",
-                "hdp": 44.5,
-                "over": "26.000"
-              },
-              {
-                "label": "LeBron James (Pts+Rebs)",
-                "hdp": 14.5,
-                "over": "1.029"
-              },
-              {
-                "label": "LeBron James (Pts+Rebs)",
-                "hdp": 19.5,
-                "over": "1.192"
-              },
-              {
-                "label": "LeBron James (Pts+Rebs)",
-                "hdp": 24.5,
-                "over": "1.621"
-              },
-              {
-                "label": "LeBron James (Pts+Rebs)",
-                "hdp": 26.5,
-                "over": "1.943",
-                "under": "1.806"
-              },
-              {
-                "label": "LeBron James (Pts+Rebs)",
-                "hdp": 29.5,
-                "over": "2.710"
-              },
-              {
-                "label": "LeBron James (Pts+Rebs)",
-                "hdp": 34.5,
-                "over": "5.560"
-              },
-              {
-                "label": "LeBron James (Pts+Rebs)",
-                "hdp": 39.5,
-                "over": "11.800"
-              },
-              {
-                "label": "LeBron James (Pts+Rebs)",
-                "hdp": 44.5,
-                "over": "24.000"
-              },
-              {
-                "label": "LeBron James (Pts+Rebs+Asts)",
-                "hdp": 24.5,
-                "over": "1.115"
-              },
-              {
-                "label": "LeBron James (Pts+Rebs+Asts)",
-                "hdp": 29.5,
-                "over": "1.370"
-              },
-              {
-                "label": "LeBron James (Pts+Rebs+Asts)",
-                "hdp": 33.5,
-                "over": "1.813",
-                "under": "1.935"
-              },
-              {
-                "label": "LeBron James (Pts+Rebs+Asts)",
-                "hdp": 34.5,
-                "over": "1.980"
-              },
-              {
-                "label": "LeBron James (Pts+Rebs+Asts)",
-                "hdp": 39.5,
-                "over": "3.460"
-              },
-              {
-                "label": "LeBron James (Pts+Rebs+Asts)",
-                "hdp": 44.5,
-                "over": "7.100"
-              },
-              {
-                "label": "LeBron James (Pts+Rebs+Asts)",
-                "hdp": 49.5,
-                "over": "14.600"
-              },
-              {
-                "label": "LeBron James (Pts+Rebs+Asts)",
-                "hdp": 54.5,
-                "over": "26.000"
-              },
-              {
-                "label": "LeBron James (Rebounds)",
-                "hdp": 3.5,
-                "over": "1.062"
-              },
-              {
-                "label": "LeBron James (Rebounds)",
-                "hdp": 4.5,
-                "over": "1.156"
-              },
-              {
-                "label": "LeBron James (Rebounds)",
-                "hdp": 5.5,
-                "over": "1.311"
-              },
-              {
-                "label": "LeBron James (Rebounds)",
-                "hdp": 6.5,
-                "over": "1.556"
-              },
-              {
-                "label": "LeBron James (Rebounds)",
-                "hdp": 7.5,
-                "over": "1.952",
-                "under": "1.800"
-              },
-              {
-                "label": "LeBron James (Rebounds)",
-                "hdp": 8.5,
-                "over": "2.520"
-              },
-              {
-                "label": "LeBron James (Rebounds)",
-                "hdp": 9.5,
-                "over": "3.430"
-              },
-              {
-                "label": "LeBron James (Rebounds)",
-                "hdp": 10.5,
-                "over": "4.820"
-              },
-              {
-                "label": "LeBron James (Rebounds)",
-                "hdp": 11.5,
-                "over": "7.000"
-              },
-              {
-                "label": "LeBron James (Rebounds)",
-                "hdp": 12.5,
-                "over": "10.500"
-              },
-              {
-                "label": "LeBron James (Rebounds)",
-                "hdp": 13.5,
-                "over": "15.200"
-              },
-              {
-                "label": "LeBron James (Rebounds)",
-                "hdp": 14.5,
-                "over": "22.000"
-              },
-              {
-                "label": "LeBron James (Rebounds)",
-                "hdp": 15.5,
-                "over": "30.000"
-              },
-              {
-                "label": "LeBron James (Rebounds 1Q)",
-                "hdp": 1.5,
-                "over": "1.752"
-              },
-              {
-                "label": "LeBron James (Rebounds 1Q)",
-                "hdp": 2.5,
-                "over": "2.970"
-              },
-              {
-                "label": "LeBron James (Rebounds 1Q)",
-                "hdp": 3.5,
-                "over": "5.940"
-              },
-              {
-                "label": "LeBron James (Rebounds 1Q)",
-                "hdp": 4.5,
-                "over": "13.000"
-              },
-              {
-                "label": "LeBron James (Rebs+Asts)",
-                "hdp": 9.5,
-                "over": "1.083"
-              },
-              {
-                "label": "LeBron James (Rebs+Asts)",
-                "hdp": 11.5,
-                "over": "1.222"
-              },
-              {
-                "label": "LeBron James (Rebs+Asts)",
-                "hdp": 14.5,
-                "over": "1.741",
-                "under": "2.030"
-              },
-              {
-                "label": "LeBron James (Rebs+Asts)",
-                "hdp": 17.5,
-                "over": "3.000"
-              },
-              {
-                "label": "LeBron James (Rebs+Asts)",
-                "hdp": 19.5,
-                "over": "4.800"
-              },
-              {
-                "label": "LeBron James (Rebs+Asts)",
-                "hdp": 21.5,
-                "over": "8.000"
-              },
-              {
-                "label": "LeBron James (Rebs+Asts)",
-                "hdp": 24.5,
-                "over": "17.000"
-              },
-              {
-                "label": "LeBron James (Steals)",
-                "hdp": 0.5,
-                "over": "1.315"
-              },
-              {
-                "label": "LeBron James (Steals)",
-                "hdp": 1.5,
-                "over": "2.450",
-                "under": "1.515"
-              },
-              {
-                "label": "LeBron James (Steals)",
-                "hdp": 2.5,
-                "over": "5.570"
-              },
-              {
-                "label": "LeBron James (Steals)",
-                "hdp": 3.5,
-                "over": "13.400"
-              },
-              {
-                "label": "LeBron James (Steals)",
-                "hdp": 4.5,
-                "over": "26.000"
-              },
-              {
-                "label": "LeBron James (Triple+Double)",
-                "hdp": 0.5,
-                "over": "9.400"
-              },
-              {
-                "label": "Luguentz Dort (3 Point FG)",
-                "hdp": 0.5,
-                "over": "1.207"
-              },
-              {
-                "label": "Luguentz Dort (3 Point FG)",
-                "hdp": 1.5,
-                "over": "1.893",
-                "under": "1.855"
-              },
-              {
-                "label": "Luguentz Dort (3 Point FG)",
-                "hdp": 2.5,
-                "over": "3.640"
-              },
-              {
-                "label": "Luguentz Dort (3 Point FG)",
-                "hdp": 3.5,
-                "over": "7.800"
-              },
-              {
-                "label": "Luguentz Dort (3 Point FG)",
-                "hdp": 4.5,
-                "over": "16.400"
-              },
-              {
-                "label": "Luguentz Dort (3 Point FG)",
-                "hdp": 5.5,
-                "over": "29.000"
-              },
-              {
-                "label": "Luguentz Dort (Double+Double)",
-                "hdp": 0.5,
-                "over": "55.000"
-              },
-              {
-                "label": "Luguentz Dort (Points)",
-                "hdp": 5.5,
-                "over": "1.219"
-              },
-              {
-                "label": "Luguentz Dort (Points)",
-                "hdp": 7.5,
-                "over": "1.448"
-              },
-              {
-                "label": "Luguentz Dort (Points)",
-                "hdp": 9.5,
-                "over": "1.855",
-                "under": "1.917"
-              },
-              {
-                "label": "Luguentz Dort (Points)",
-                "hdp": 11.5,
-                "over": "2.490"
-              },
-              {
-                "label": "Luguentz Dort (Points)",
-                "hdp": 14.5,
-                "over": "4.200"
-              },
-              {
-                "label": "Luguentz Dort (Points)",
-                "hdp": 17.5,
-                "over": "8.000"
-              },
-              {
-                "label": "Luguentz Dort (Points)",
-                "hdp": 19.5,
-                "over": "12.200"
-              },
-              {
-                "label": "Luguentz Dort (Points)",
-                "hdp": 24.5,
-                "over": "30.000"
-              },
-              {
-                "label": "Luguentz Dort (Pts+Rebs)",
-                "hdp": 4.5,
-                "over": "1.024"
-              },
-              {
-                "label": "Luguentz Dort (Pts+Rebs)",
-                "hdp": 9.5,
-                "over": "1.318"
-              },
-              {
-                "label": "Luguentz Dort (Pts+Rebs)",
-                "hdp": 13.5,
-                "over": "1.980",
-                "under": "1.769"
-              },
-              {
-                "label": "Luguentz Dort (Pts+Rebs)",
-                "hdp": 14.5,
-                "over": "2.260"
-              },
-              {
-                "label": "Luguentz Dort (Pts+Rebs)",
-                "hdp": 19.5,
-                "over": "4.980"
-              },
-              {
-                "label": "Luguentz Dort (Pts+Rebs)",
-                "hdp": 24.5,
-                "over": "12.600"
-              },
-              {
-                "label": "Luguentz Dort (Pts+Rebs)",
-                "hdp": 29.5,
-                "over": "25.000"
-              },
-              {
-                "label": "Luguentz Dort (Pts+Rebs+Asts)",
-                "hdp": 9.5,
-                "over": "1.211"
-              },
-              {
-                "label": "Luguentz Dort (Pts+Rebs+Asts)",
-                "hdp": 14.5,
-                "over": "1.877"
-              },
-              {
-                "label": "Luguentz Dort (Pts+Rebs+Asts)",
-                "hdp": 19.5,
-                "over": "3.880"
-              },
-              {
-                "label": "Luguentz Dort (Pts+Rebs+Asts)",
-                "hdp": 24.5,
-                "over": "9.100"
-              },
-              {
-                "label": "Luguentz Dort (Pts+Rebs+Asts)",
-                "hdp": 29.5,
-                "over": "21.000"
-              },
-              {
-                "label": "Luguentz Dort (Rebounds)",
-                "hdp": 2.5,
-                "over": "1.524"
-              },
-              {
-                "label": "Luguentz Dort (Rebounds)",
-                "hdp": 3.5,
-                "over": "2.170",
-                "under": "1.649"
-              },
-              {
-                "label": "Luguentz Dort (Rebounds)",
-                "hdp": 4.5,
-                "over": "3.440"
-              },
-              {
-                "label": "Luguentz Dort (Rebounds)",
-                "hdp": 5.5,
-                "over": "5.850"
-              },
-              {
-                "label": "Luguentz Dort (Rebounds)",
-                "hdp": 6.5,
-                "over": "10.300"
-              },
-              {
-                "label": "Luguentz Dort (Rebounds)",
-                "hdp": 7.5,
-                "over": "17.200"
-              },
-              {
-                "label": "Luguentz Dort (Rebounds)",
-                "hdp": 8.5,
-                "over": "27.000"
-              },
-              {
-                "label": "Luguentz Dort (Steals)",
-                "hdp": 0.5,
-                "over": "1.524"
-              },
-              {
-                "label": "Luguentz Dort (Steals)",
-                "hdp": 1.5,
-                "over": "3.320"
-              },
-              {
-                "label": "Luguentz Dort (Steals)",
-                "hdp": 2.5,
-                "over": "8.600"
-              },
-              {
-                "label": "Luguentz Dort (Steals)",
-                "hdp": 3.5,
-                "over": "20.400"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (3 Point FG)",
-                "hdp": 1.5,
-                "over": "1.167"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (3 Point FG)",
-                "hdp": 2.5,
-                "over": "1.505"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (3 Point FG)",
-                "hdp": 3.5,
-                "over": "2.210",
-                "under": "1.625"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (3 Point FG)",
-                "hdp": 4.5,
-                "over": "3.620"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (3 Point FG)",
-                "hdp": 5.5,
-                "over": "6.390"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (3 Point FG)",
-                "hdp": 6.5,
-                "over": "11.600"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (3 Point FG)",
-                "hdp": 7.5,
-                "over": "20.800"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Assists)",
-                "hdp": 2.5,
-                "over": "1.709",
-                "under": "2.070"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Assists)",
-                "hdp": 3.5,
-                "over": "2.750"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Assists)",
-                "hdp": 4.5,
-                "over": "4.950"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Assists)",
-                "hdp": 5.5,
-                "over": "9.500"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Assists)",
-                "hdp": 6.5,
-                "over": "17.400"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Assists)",
-                "hdp": 7.5,
-                "over": "29.000"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Double+Double)",
-                "hdp": 0.5,
-                "over": "48.000"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Points)",
-                "hdp": 11.5,
-                "over": "1.085"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Points)",
-                "hdp": 14.5,
-                "over": "1.221"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Points)",
-                "hdp": 17.5,
-                "over": "1.448"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Points)",
-                "hdp": 19.5,
-                "over": "1.680"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Points)",
-                "hdp": 20.5,
-                "over": "1.826",
-                "under": "1.952"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Points)",
-                "hdp": 24.5,
-                "over": "2.810"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Points)",
-                "hdp": 29.5,
-                "over": "5.610"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Points)",
-                "hdp": 34.5,
-                "over": "12.200"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Points)",
-                "hdp": 39.5,
-                "over": "24.000"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Points 1Q)",
-                "hdp": 1.5,
-                "over": "1.091"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Points 1Q)",
-                "hdp": 2.5,
-                "over": "1.238"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Points 1Q)",
-                "hdp": 3.5,
-                "over": "1.417"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Points 1Q)",
-                "hdp": 4.5,
-                "over": "1.602"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Points 1Q)",
-                "hdp": 5.5,
-                "over": "2.000"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Points 1Q)",
-                "hdp": 6.5,
-                "over": "2.450"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Points 1Q)",
-                "hdp": 7.5,
-                "over": "3.090"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Points 1Q)",
-                "hdp": 8.5,
-                "over": "4.100"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Points 1Q)",
-                "hdp": 9.5,
-                "over": "5.560"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Points 1Q)",
-                "hdp": 10.5,
-                "over": "7.500"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Points 1Q)",
-                "hdp": 11.5,
-                "over": "10.700"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Pts+Asts)",
-                "hdp": 14.5,
-                "over": "1.096"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Pts+Asts)",
-                "hdp": 19.5,
-                "over": "1.360"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Pts+Asts)",
-                "hdp": 23.5,
-                "over": "1.833",
-                "under": "1.917"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Pts+Asts)",
-                "hdp": 24.5,
-                "over": "2.010"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Pts+Asts)",
-                "hdp": 29.5,
-                "over": "3.500"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Pts+Asts)",
-                "hdp": 34.5,
-                "over": "7.200"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Pts+Asts)",
-                "hdp": 39.5,
-                "over": "15.200"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Pts+Asts)",
-                "hdp": 44.5,
-                "over": "27.000"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Pts+Rebs)",
-                "hdp": 14.5,
-                "over": "1.089"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Pts+Rebs)",
-                "hdp": 19.5,
-                "over": "1.336"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Pts+Rebs)",
-                "hdp": 24.5,
-                "over": "1.901",
-                "under": "1.847"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Pts+Rebs)",
-                "hdp": 29.5,
-                "over": "3.250"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Pts+Rebs)",
-                "hdp": 34.5,
-                "over": "6.370"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Pts+Rebs)",
-                "hdp": 39.5,
-                "over": "13.200"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Pts+Rebs)",
-                "hdp": 44.5,
-                "over": "24.000"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Pts+Rebs+Asts)",
-                "hdp": 14.5,
-                "over": "1.034"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Pts+Rebs+Asts)",
-                "hdp": 19.5,
-                "over": "1.181"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Pts+Rebs+Asts)",
-                "hdp": 24.5,
-                "over": "1.521"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Pts+Rebs+Asts)",
-                "hdp": 27.5,
-                "over": "1.901",
-                "under": "1.840"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Pts+Rebs+Asts)",
-                "hdp": 29.5,
-                "over": "2.320"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Pts+Rebs+Asts)",
-                "hdp": 34.5,
-                "over": "4.100"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Pts+Rebs+Asts)",
-                "hdp": 39.5,
-                "over": "8.200"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Pts+Rebs+Asts)",
-                "hdp": 44.5,
-                "over": "16.800"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Rebounds)",
-                "hdp": 2.5,
-                "over": "1.465"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Rebounds)",
-                "hdp": 3.5,
-                "over": "2.070",
-                "under": "1.704"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Rebounds)",
-                "hdp": 4.5,
-                "over": "3.300"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Rebounds)",
-                "hdp": 5.5,
-                "over": "5.650"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Rebounds)",
-                "hdp": 6.5,
-                "over": "10.000"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Rebounds)",
-                "hdp": 7.5,
-                "over": "17.400"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Rebounds)",
-                "hdp": 8.5,
-                "over": "28.000"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Rebs+Asts)",
-                "hdp": 4.5,
-                "over": "1.313"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Rebs+Asts)",
-                "hdp": 6.5,
-                "over": "2.110",
-                "under": "1.685"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Rebs+Asts)",
-                "hdp": 7.5,
-                "over": "2.850"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Rebs+Asts)",
-                "hdp": 9.5,
-                "over": "6.000"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Rebs+Asts)",
-                "hdp": 11.5,
-                "over": "14.000"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Steals)",
-                "hdp": 0.5,
-                "over": "1.503"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Steals)",
-                "hdp": 1.5,
-                "over": "3.310"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Steals)",
-                "hdp": 2.5,
-                "over": "9.100"
-              },
-              {
-                "label": "Nickeil Alexander-Walker (Steals)",
-                "hdp": 3.5,
-                "over": "20.600"
-              },
-              {
-                "label": "Onyeka Okongwu (3 Point FG)",
-                "hdp": 0.5,
-                "over": "1.164"
-              },
-              {
-                "label": "Onyeka Okongwu (3 Point FG)",
-                "hdp": 1.5,
-                "over": "1.741",
-                "under": "2.030"
-              },
-              {
-                "label": "Onyeka Okongwu (3 Point FG)",
-                "hdp": 2.5,
-                "over": "3.260"
-              },
-              {
-                "label": "Onyeka Okongwu (3 Point FG)",
-                "hdp": 3.5,
-                "over": "6.950"
-              },
-              {
-                "label": "Onyeka Okongwu (3 Point FG)",
-                "hdp": 4.5,
-                "over": "15.000"
-              },
-              {
-                "label": "Onyeka Okongwu (3 Point FG)",
-                "hdp": 5.5,
-                "over": "28.000"
-              },
-              {
-                "label": "Onyeka Okongwu (Assists)",
-                "hdp": 2.5,
-                "over": "1.800",
-                "under": "1.952"
-              },
-              {
-                "label": "Onyeka Okongwu (Assists)",
-                "hdp": 3.5,
-                "over": "2.870"
-              },
-              {
-                "label": "Onyeka Okongwu (Assists)",
-                "hdp": 4.5,
-                "over": "5.210"
-              },
-              {
-                "label": "Onyeka Okongwu (Assists)",
-                "hdp": 5.5,
-                "over": "10.000"
-              },
-              {
-                "label": "Onyeka Okongwu (Assists)",
-                "hdp": 6.5,
-                "over": "19.000"
-              },
-              {
-                "label": "Onyeka Okongwu (Blocks)",
-                "hdp": 0.5,
-                "over": "1.463"
-              },
-              {
-                "label": "Onyeka Okongwu (Blocks)",
-                "hdp": 1.5,
-                "over": "3.080"
-              },
-              {
-                "label": "Onyeka Okongwu (Blocks)",
-                "hdp": 2.5,
-                "over": "7.800"
-              },
-              {
-                "label": "Onyeka Okongwu (Blocks)",
-                "hdp": 3.5,
-                "over": "18.800"
-              },
-              {
-                "label": "Onyeka Okongwu (Double+Double)",
-                "hdp": 0.5,
-                "over": "2.790"
-              },
-              {
-                "label": "Onyeka Okongwu (Points)",
-                "hdp": 7.5,
-                "over": "1.100"
-              },
-              {
-                "label": "Onyeka Okongwu (Points)",
-                "hdp": 9.5,
-                "over": "1.220"
-              },
-              {
-                "label": "Onyeka Okongwu (Points)",
-                "hdp": 11.5,
-                "over": "1.405"
-              },
-              {
-                "label": "Onyeka Okongwu (Points)",
-                "hdp": 14.5,
-                "over": "1.909",
-                "under": "1.862"
-              },
-              {
-                "label": "Onyeka Okongwu (Points)",
-                "hdp": 17.5,
-                "over": "2.920"
-              },
-              {
-                "label": "Onyeka Okongwu (Points)",
-                "hdp": 19.5,
-                "over": "4.040"
-              },
-              {
-                "label": "Onyeka Okongwu (Points)",
-                "hdp": 24.5,
-                "over": "10.200"
-              },
-              {
-                "label": "Onyeka Okongwu (Points)",
-                "hdp": 29.5,
-                "over": "25.000"
-              },
-              {
-                "label": "Onyeka Okongwu (Points 1Q)",
-                "hdp": 1.5,
-                "over": "1.159"
-              },
-              {
-                "label": "Onyeka Okongwu (Points 1Q)",
-                "hdp": 2.5,
-                "over": "1.426"
-              },
-              {
-                "label": "Onyeka Okongwu (Points 1Q)",
-                "hdp": 3.5,
-                "over": "1.730"
-              },
-              {
-                "label": "Onyeka Okongwu (Points 1Q)",
-                "hdp": 4.5,
-                "over": "2.090"
-              },
-              {
-                "label": "Onyeka Okongwu (Points 1Q)",
-                "hdp": 5.5,
-                "over": "2.820"
-              },
-              {
-                "label": "Onyeka Okongwu (Points 1Q)",
-                "hdp": 6.5,
-                "over": "3.650"
-              },
-              {
-                "label": "Onyeka Okongwu (Points 1Q)",
-                "hdp": 7.5,
-                "over": "5.050"
-              },
-              {
-                "label": "Onyeka Okongwu (Points 1Q)",
-                "hdp": 8.5,
-                "over": "7.300"
-              },
-              {
-                "label": "Onyeka Okongwu (Points 1Q)",
-                "hdp": 9.5,
-                "over": "10.400"
-              },
-              {
-                "label": "Onyeka Okongwu (Pts+Asts)",
-                "hdp": 9.5,
-                "over": "1.079"
-              },
-              {
-                "label": "Onyeka Okongwu (Pts+Asts)",
-                "hdp": 14.5,
-                "over": "1.431"
-              },
-              {
-                "label": "Onyeka Okongwu (Pts+Asts)",
-                "hdp": 17.5,
-                "over": "1.909",
-                "under": "1.833"
-              },
-              {
-                "label": "Onyeka Okongwu (Pts+Asts)",
-                "hdp": 19.5,
-                "over": "2.500"
-              },
-              {
-                "label": "Onyeka Okongwu (Pts+Asts)",
-                "hdp": 24.5,
-                "over": "5.460"
-              },
-              {
-                "label": "Onyeka Okongwu (Pts+Asts)",
-                "hdp": 29.5,
-                "over": "13.600"
-              },
-              {
-                "label": "Onyeka Okongwu (Pts+Rebs)",
-                "hdp": 14.5,
-                "over": "1.100"
-              },
-              {
-                "label": "Onyeka Okongwu (Pts+Rebs)",
-                "hdp": 19.5,
-                "over": "1.403"
-              },
-              {
-                "label": "Onyeka Okongwu (Pts+Rebs)",
-                "hdp": 23.5,
-                "over": "1.943",
-                "under": "1.806"
-              },
-              {
-                "label": "Onyeka Okongwu (Pts+Rebs)",
-                "hdp": 24.5,
-                "over": "2.160"
-              },
-              {
-                "label": "Onyeka Okongwu (Pts+Rebs)",
-                "hdp": 29.5,
-                "over": "4.100"
-              },
-              {
-                "label": "Onyeka Okongwu (Pts+Rebs)",
-                "hdp": 34.5,
-                "over": "9.000"
-              },
-              {
-                "label": "Onyeka Okongwu (Pts+Rebs)",
-                "hdp": 39.5,
-                "over": "19.400"
-              },
-              {
-                "label": "Onyeka Okongwu (Pts+Rebs+Asts)",
-                "hdp": 14.5,
-                "over": "1.042"
-              },
-              {
-                "label": "Onyeka Okongwu (Pts+Rebs+Asts)",
-                "hdp": 19.5,
-                "over": "1.216"
-              },
-              {
-                "label": "Onyeka Okongwu (Pts+Rebs+Asts)",
-                "hdp": 24.5,
-                "over": "1.658"
-              },
-              {
-                "label": "Onyeka Okongwu (Pts+Rebs+Asts)",
-                "hdp": 25.5,
-                "over": "1.794",
-                "under": "1.962"
-              },
-              {
-                "label": "Onyeka Okongwu (Pts+Rebs+Asts)",
-                "hdp": 29.5,
-                "over": "2.720"
-              },
-              {
-                "label": "Onyeka Okongwu (Pts+Rebs+Asts)",
-                "hdp": 34.5,
-                "over": "5.390"
-              },
-              {
-                "label": "Onyeka Okongwu (Pts+Rebs+Asts)",
-                "hdp": 39.5,
-                "over": "11.800"
-              },
-              {
-                "label": "Onyeka Okongwu (Pts+Rebs+Asts)",
-                "hdp": 44.5,
-                "over": "24.000"
-              },
-              {
-                "label": "Onyeka Okongwu (Rebounds)",
-                "hdp": 3.5,
-                "over": "1.026"
-              },
-              {
-                "label": "Onyeka Okongwu (Rebounds)",
-                "hdp": 4.5,
-                "over": "1.082"
-              },
-              {
-                "label": "Onyeka Okongwu (Rebounds)",
-                "hdp": 5.5,
-                "over": "1.171"
-              },
-              {
-                "label": "Onyeka Okongwu (Rebounds)",
-                "hdp": 6.5,
-                "over": "1.316"
-              },
-              {
-                "label": "Onyeka Okongwu (Rebounds)",
-                "hdp": 7.5,
-                "over": "1.559"
-              },
-              {
-                "label": "Onyeka Okongwu (Rebounds)",
-                "hdp": 8.5,
-                "over": "1.909",
-                "under": "1.840"
-              },
-              {
-                "label": "Onyeka Okongwu (Rebounds)",
-                "hdp": 9.5,
-                "over": "2.460"
-              },
-              {
-                "label": "Onyeka Okongwu (Rebounds)",
-                "hdp": 10.5,
-                "over": "3.330"
-              },
-              {
-                "label": "Onyeka Okongwu (Rebounds)",
-                "hdp": 11.5,
-                "over": "4.640"
-              },
-              {
-                "label": "Onyeka Okongwu (Rebounds)",
-                "hdp": 12.5,
-                "over": "6.630"
-              },
-              {
-                "label": "Onyeka Okongwu (Rebounds)",
-                "hdp": 13.5,
-                "over": "9.700"
-              },
-              {
-                "label": "Onyeka Okongwu (Rebounds)",
-                "hdp": 14.5,
-                "over": "14.600"
-              },
-              {
-                "label": "Onyeka Okongwu (Rebounds)",
-                "hdp": 15.5,
-                "over": "20.800"
-              },
-              {
-                "label": "Onyeka Okongwu (Rebounds)",
-                "hdp": 16.5,
-                "over": "28.000"
-              },
-              {
-                "label": "Onyeka Okongwu (Rebounds 1Q)",
-                "hdp": 1.5,
-                "over": "1.407"
-              },
-              {
-                "label": "Onyeka Okongwu (Rebounds 1Q)",
-                "hdp": 2.5,
-                "over": "2.200"
-              },
-              {
-                "label": "Onyeka Okongwu (Rebounds 1Q)",
-                "hdp": 3.5,
-                "over": "4.050"
-              },
-              {
-                "label": "Onyeka Okongwu (Rebounds 1Q)",
-                "hdp": 4.5,
-                "over": "8.600"
-              },
-              {
-                "label": "Onyeka Okongwu (Rebs+Asts)",
-                "hdp": 7.5,
-                "over": "1.154"
-              },
-              {
-                "label": "Onyeka Okongwu (Rebs+Asts)",
-                "hdp": 9.5,
-                "over": "1.426"
-              },
-              {
-                "label": "Onyeka Okongwu (Rebs+Asts)",
-                "hdp": 11.5,
-                "over": "1.980",
-                "under": "1.781"
-              },
-              {
-                "label": "Onyeka Okongwu (Rebs+Asts)",
-                "hdp": 14.5,
-                "over": "4.100"
-              },
-              {
-                "label": "Onyeka Okongwu (Rebs+Asts)",
-                "hdp": 17.5,
-                "over": "10.000"
-              },
-              {
-                "label": "Onyeka Okongwu (Rebs+Asts)",
-                "hdp": 19.5,
-                "over": "18.000"
-              },
-              {
-                "label": "Onyeka Okongwu (Steals)",
-                "hdp": 0.5,
-                "over": "1.538"
-              },
-              {
-                "label": "Onyeka Okongwu (Steals)",
-                "hdp": 1.5,
-                "over": "3.480"
-              },
-              {
-                "label": "Onyeka Okongwu (Steals)",
-                "hdp": 2.5,
-                "over": "9.400"
-              },
-              {
-                "label": "Onyeka Okongwu (Steals)",
-                "hdp": 3.5,
-                "over": "22.000"
-              },
-              {
-                "label": "Onyeka Okongwu (Steals+Blocks)",
-                "hdp": 1.5,
-                "over": "1.588"
-              },
-              {
-                "label": "Onyeka Okongwu (Steals+Blocks)",
-                "hdp": 2.5,
-                "over": "2.700"
-              },
-              {
-                "label": "Onyeka Okongwu (Steals+Blocks)",
-                "hdp": 3.5,
-                "over": "5.250"
-              },
-              {
-                "label": "Onyeka Okongwu (Steals+Blocks)",
-                "hdp": 4.5,
-                "over": "11.000"
-              },
-              {
-                "label": "Tyrese Maxey (3 Point FG)",
-                "hdp": 0.5,
-                "over": "1.062"
-              },
-              {
-                "label": "Tyrese Maxey (3 Point FG)",
-                "hdp": 1.5,
-                "over": "1.362"
-              },
-              {
-                "label": "Tyrese Maxey (3 Point FG)",
-                "hdp": 2.5,
-                "over": "2.050",
-                "under": "1.725"
-              },
-              {
-                "label": "Tyrese Maxey (3 Point FG)",
-                "hdp": 3.5,
-                "over": "3.570"
-              },
-              {
-                "label": "Tyrese Maxey (3 Point FG)",
-                "hdp": 4.5,
-                "over": "7.100"
-              },
-              {
-                "label": "Tyrese Maxey (3 Point FG)",
-                "hdp": 5.5,
-                "over": "13.600"
-              },
-              {
-                "label": "Tyrese Maxey (3 Point FG)",
-                "hdp": 6.5,
-                "over": "25.000"
-              },
-              {
-                "label": "Tyrese Maxey (Assists)",
-                "hdp": 2.5,
-                "over": "1.045"
-              },
-              {
-                "label": "Tyrese Maxey (Assists)",
-                "hdp": 3.5,
-                "over": "1.152"
-              },
-              {
-                "label": "Tyrese Maxey (Assists)",
-                "hdp": 4.5,
-                "over": "1.355"
-              },
-              {
-                "label": "Tyrese Maxey (Assists)",
-                "hdp": 5.5,
-                "over": "1.719",
-                "under": "2.060"
-              },
-              {
-                "label": "Tyrese Maxey (Assists)",
-                "hdp": 6.5,
-                "over": "2.350"
-              },
-              {
-                "label": "Tyrese Maxey (Assists)",
-                "hdp": 7.5,
-                "over": "3.450"
-              },
-              {
-                "label": "Tyrese Maxey (Assists)",
-                "hdp": 8.5,
-                "over": "5.420"
-              },
-              {
-                "label": "Tyrese Maxey (Assists)",
-                "hdp": 9.5,
-                "over": "8.700"
-              },
-              {
-                "label": "Tyrese Maxey (Assists)",
-                "hdp": 10.5,
-                "over": "13.800"
-              },
-              {
-                "label": "Tyrese Maxey (Assists)",
-                "hdp": 11.5,
-                "over": "22.000"
-              },
-              {
-                "label": "Tyrese Maxey (Assists)",
-                "hdp": 12.5,
-                "over": "30.000"
-              },
-              {
-                "label": "Tyrese Maxey (Assists 1Q)",
-                "hdp": 1.5,
-                "over": "1.730"
-              },
-              {
-                "label": "Tyrese Maxey (Assists 1Q)",
-                "hdp": 2.5,
-                "over": "3.310"
-              },
-              {
-                "label": "Tyrese Maxey (Assists 1Q)",
-                "hdp": 3.5,
-                "over": "7.900"
-              },
-              {
-                "label": "Tyrese Maxey (Double+Double)",
-                "hdp": 0.5,
-                "over": "8.300"
-              },
-              {
-                "label": "Tyrese Maxey (Points)",
-                "hdp": 17.5,
-                "over": "1.143"
-              },
-              {
-                "label": "Tyrese Maxey (Points)",
-                "hdp": 19.5,
-                "over": "1.253"
-              },
-              {
-                "label": "Tyrese Maxey (Points)",
-                "hdp": 24.5,
-                "over": "1.840",
-                "under": "1.935"
-              },
-              {
-                "label": "Tyrese Maxey (Points)",
-                "hdp": 29.5,
-                "over": "3.460"
-              },
-              {
-                "label": "Tyrese Maxey (Points)",
-                "hdp": 34.5,
-                "over": "7.800"
-              },
-              {
-                "label": "Tyrese Maxey (Points)",
-                "hdp": 39.5,
-                "over": "18.600"
-              },
-              {
-                "label": "Tyrese Maxey (Points 1Q)",
-                "hdp": 2.5,
-                "over": "1.082"
-              },
-              {
-                "label": "Tyrese Maxey (Points 1Q)",
-                "hdp": 3.5,
-                "over": "1.116"
-              },
-              {
-                "label": "Tyrese Maxey (Points 1Q)",
-                "hdp": 4.5,
-                "over": "1.254"
-              },
-              {
-                "label": "Tyrese Maxey (Points 1Q)",
-                "hdp": 5.5,
-                "over": "1.426"
-              },
-              {
-                "label": "Tyrese Maxey (Points 1Q)",
-                "hdp": 6.5,
-                "over": "1.676"
-              },
-              {
-                "label": "Tyrese Maxey (Points 1Q)",
-                "hdp": 7.5,
-                "over": "2.080"
-              },
-              {
-                "label": "Tyrese Maxey (Points 1Q)",
-                "hdp": 8.5,
-                "over": "2.590"
-              },
-              {
-                "label": "Tyrese Maxey (Points 1Q)",
-                "hdp": 9.5,
-                "over": "3.390"
-              },
-              {
-                "label": "Tyrese Maxey (Points 1Q)",
-                "hdp": 10.5,
-                "over": "4.580"
-              },
-              {
-                "label": "Tyrese Maxey (Points 1Q)",
-                "hdp": 11.5,
-                "over": "6.400"
-              },
-              {
-                "label": "Tyrese Maxey (Points 1Q)",
-                "hdp": 12.5,
-                "over": "9.000"
-              },
-              {
-                "label": "Tyrese Maxey (Pts+Asts)",
-                "hdp": 19.5,
-                "over": "1.043"
-              },
-              {
-                "label": "Tyrese Maxey (Pts+Asts)",
-                "hdp": 24.5,
-                "over": "1.209"
-              },
-              {
-                "label": "Tyrese Maxey (Pts+Asts)",
-                "hdp": 29.5,
-                "over": "1.667"
-              },
-              {
-                "label": "Tyrese Maxey (Pts+Asts)",
-                "hdp": 30.5,
-                "over": "1.820",
-                "under": "1.926"
-              },
-              {
-                "label": "Tyrese Maxey (Pts+Asts)",
-                "hdp": 34.5,
-                "over": "2.840"
-              },
-              {
-                "label": "Tyrese Maxey (Pts+Asts)",
-                "hdp": 39.5,
-                "over": "5.830"
-              },
-              {
-                "label": "Tyrese Maxey (Pts+Asts)",
-                "hdp": 44.5,
-                "over": "12.800"
-              },
-              {
-                "label": "Tyrese Maxey (Pts+Asts)",
-                "hdp": 49.5,
-                "over": "25.000"
-              },
-              {
-                "label": "Tyrese Maxey (Pts+Rebs)",
-                "hdp": 19.5,
-                "over": "1.093"
-              },
-              {
-                "label": "Tyrese Maxey (Pts+Rebs)",
-                "hdp": 24.5,
-                "over": "1.364"
-              },
-              {
-                "label": "Tyrese Maxey (Pts+Rebs)",
-                "hdp": 28.5,
-                "over": "1.840",
-                "under": "1.901"
-              },
-              {
-                "label": "Tyrese Maxey (Pts+Rebs)",
-                "hdp": 29.5,
-                "over": "2.060"
-              },
-              {
-                "label": "Tyrese Maxey (Pts+Rebs)",
-                "hdp": 34.5,
-                "over": "3.820"
-              },
-              {
-                "label": "Tyrese Maxey (Pts+Rebs)",
-                "hdp": 39.5,
-                "over": "8.200"
-              },
-              {
-                "label": "Tyrese Maxey (Pts+Rebs)",
-                "hdp": 44.5,
-                "over": "18.000"
-              },
-              {
-                "label": "Tyrese Maxey (Pts+Rebs+Asts)",
-                "hdp": 24.5,
-                "over": "1.086"
-              },
-              {
-                "label": "Tyrese Maxey (Pts+Rebs+Asts)",
-                "hdp": 29.5,
-                "over": "1.307"
-              },
-              {
-                "label": "Tyrese Maxey (Pts+Rebs+Asts)",
-                "hdp": 34.5,
-                "over": "1.826",
-                "under": "1.917"
-              },
-              {
-                "label": "Tyrese Maxey (Pts+Rebs+Asts)",
-                "hdp": 39.5,
-                "over": "3.180"
-              },
-              {
-                "label": "Tyrese Maxey (Pts+Rebs+Asts)",
-                "hdp": 44.5,
-                "over": "6.450"
-              },
-              {
-                "label": "Tyrese Maxey (Pts+Rebs+Asts)",
-                "hdp": 49.5,
-                "over": "13.800"
-              },
-              {
-                "label": "Tyrese Maxey (Pts+Rebs+Asts)",
-                "hdp": 54.5,
-                "over": "26.000"
-              },
-              {
-                "label": "Tyrese Maxey (Rebounds)",
-                "hdp": 2.5,
-                "over": "1.328"
-              },
-              {
-                "label": "Tyrese Maxey (Rebounds)",
-                "hdp": 3.5,
-                "over": "1.820",
-                "under": "1.935"
-              },
-              {
-                "label": "Tyrese Maxey (Rebounds)",
-                "hdp": 4.5,
-                "over": "2.700"
-              },
-              {
-                "label": "Tyrese Maxey (Rebounds)",
-                "hdp": 5.5,
-                "over": "4.530"
-              },
-              {
-                "label": "Tyrese Maxey (Rebounds)",
-                "hdp": 6.5,
-                "over": "8.100"
-              },
-              {
-                "label": "Tyrese Maxey (Rebounds)",
-                "hdp": 7.5,
-                "over": "14.600"
-              },
-              {
-                "label": "Tyrese Maxey (Rebounds)",
-                "hdp": 8.5,
-                "over": "24.000"
-              },
-              {
-                "label": "Tyrese Maxey (Rebs+Asts)",
-                "hdp": 7.5,
-                "over": "1.286"
-              },
-              {
-                "label": "Tyrese Maxey (Rebs+Asts)",
-                "hdp": 9.5,
-                "over": "1.833",
-                "under": "1.909"
-              },
-              {
-                "label": "Tyrese Maxey (Rebs+Asts)",
-                "hdp": 11.5,
-                "over": "3.100"
-              },
-              {
-                "label": "Tyrese Maxey (Rebs+Asts)",
-                "hdp": 14.5,
-                "over": "8.500"
-              },
-              {
-                "label": "Tyrese Maxey (Rebs+Asts)",
-                "hdp": 17.5,
-                "over": "23.000"
-              },
-              {
-                "label": "Tyrese Maxey (Steals)",
-                "hdp": 0.5,
-                "over": "1.224"
-              },
-              {
-                "label": "Tyrese Maxey (Steals)",
-                "hdp": 1.5,
-                "over": "2.050",
-                "under": "1.719"
-              },
-              {
-                "label": "Tyrese Maxey (Steals)",
-                "hdp": 2.5,
-                "over": "4.270"
-              },
-              {
-                "label": "Tyrese Maxey (Steals)",
-                "hdp": 3.5,
-                "over": "9.800"
-              },
-              {
-                "label": "Tyrese Maxey (Steals)",
-                "hdp": 4.5,
-                "over": "20.800"
-              },
-              {
-                "label": "Tyrese Maxey (Triple+Double)",
-                "hdp": 0.5,
-                "over": "80.000"
-              },
-              {
-                "label": "VJ Edgecombe (3 Point FG)",
-                "hdp": 0.5,
-                "over": "1.183"
-              },
-              {
-                "label": "VJ Edgecombe (3 Point FG)",
-                "hdp": 1.5,
-                "over": "1.826",
-                "under": "1.917"
-              },
-              {
-                "label": "VJ Edgecombe (3 Point FG)",
-                "hdp": 2.5,
-                "over": "3.490"
-              },
-              {
-                "label": "VJ Edgecombe (3 Point FG)",
-                "hdp": 3.5,
-                "over": "7.700"
-              },
-              {
-                "label": "VJ Edgecombe (3 Point FG)",
-                "hdp": 4.5,
-                "over": "17.200"
-              },
-              {
-                "label": "VJ Edgecombe (3 Point FG)",
-                "hdp": 5.5,
-                "over": "30.000"
-              },
-              {
-                "label": "VJ Edgecombe (Assists)",
-                "hdp": 2.5,
-                "over": "1.164"
-              },
-              {
-                "label": "VJ Edgecombe (Assists)",
-                "hdp": 3.5,
-                "over": "1.410"
-              },
-              {
-                "label": "VJ Edgecombe (Assists)",
-                "hdp": 4.5,
-                "over": "1.893",
-                "under": "1.847"
-              },
-              {
-                "label": "VJ Edgecombe (Assists)",
-                "hdp": 5.5,
-                "over": "2.730"
-              },
-              {
-                "label": "VJ Edgecombe (Assists)",
-                "hdp": 6.5,
-                "over": "4.350"
-              },
-              {
-                "label": "VJ Edgecombe (Assists)",
-                "hdp": 7.5,
-                "over": "7.300"
-              },
-              {
-                "label": "VJ Edgecombe (Assists)",
-                "hdp": 8.5,
-                "over": "12.200"
-              },
-              {
-                "label": "VJ Edgecombe (Assists)",
-                "hdp": 9.5,
-                "over": "20.200"
-              },
-              {
-                "label": "VJ Edgecombe (Double+Double)",
-                "hdp": 0.5,
-                "over": "6.080"
-              },
-              {
-                "label": "VJ Edgecombe (Points)",
-                "hdp": 7.5,
-                "over": "1.112"
-              },
-              {
-                "label": "VJ Edgecombe (Points)",
-                "hdp": 9.5,
-                "over": "1.237"
-              },
-              {
-                "label": "VJ Edgecombe (Points)",
-                "hdp": 11.5,
-                "over": "1.450"
-              },
-              {
-                "label": "VJ Edgecombe (Points)",
-                "hdp": 13.5,
-                "over": "1.806",
-                "under": "1.971"
-              },
-              {
-                "label": "VJ Edgecombe (Points)",
-                "hdp": 14.5,
-                "over": "2.030"
-              },
-              {
-                "label": "VJ Edgecombe (Points)",
-                "hdp": 17.5,
-                "over": "3.140"
-              },
-              {
-                "label": "VJ Edgecombe (Points)",
-                "hdp": 19.5,
-                "over": "4.460"
-              },
-              {
-                "label": "VJ Edgecombe (Points)",
-                "hdp": 24.5,
-                "over": "12.000"
-              },
-              {
-                "label": "VJ Edgecombe (Points)",
-                "hdp": 29.5,
-                "over": "29.000"
-              },
-              {
-                "label": "VJ Edgecombe (Points 1Q)",
-                "hdp": 1.5,
-                "over": "1.183"
-              },
-              {
-                "label": "VJ Edgecombe (Points 1Q)",
-                "hdp": 2.5,
-                "over": "1.510"
-              },
-              {
-                "label": "VJ Edgecombe (Points 1Q)",
-                "hdp": 3.5,
-                "over": "1.806"
-              },
-              {
-                "label": "VJ Edgecombe (Points 1Q)",
-                "hdp": 4.5,
-                "over": "2.280"
-              },
-              {
-                "label": "VJ Edgecombe (Points 1Q)",
-                "hdp": 5.5,
-                "over": "3.140"
-              },
-              {
-                "label": "VJ Edgecombe (Points 1Q)",
-                "hdp": 6.5,
-                "over": "4.220"
-              },
-              {
-                "label": "VJ Edgecombe (Points 1Q)",
-                "hdp": 7.5,
-                "over": "5.950"
-              },
-              {
-                "label": "VJ Edgecombe (Points 1Q)",
-                "hdp": 8.5,
-                "over": "8.700"
-              },
-              {
-                "label": "VJ Edgecombe (Pts+Asts)",
-                "hdp": 9.5,
-                "over": "1.040"
-              },
-              {
-                "label": "VJ Edgecombe (Pts+Asts)",
-                "hdp": 14.5,
-                "over": "1.284"
-              },
-              {
-                "label": "VJ Edgecombe (Pts+Asts)",
-                "hdp": 18.5,
-                "over": "1.847",
-                "under": "1.901"
-              },
-              {
-                "label": "VJ Edgecombe (Pts+Asts)",
-                "hdp": 19.5,
-                "over": "2.060"
-              },
-              {
-                "label": "VJ Edgecombe (Pts+Asts)",
-                "hdp": 24.5,
-                "over": "4.260"
-              },
-              {
-                "label": "VJ Edgecombe (Pts+Asts)",
-                "hdp": 29.5,
-                "over": "10.900"
-              },
-              {
-                "label": "VJ Edgecombe (Pts+Asts)",
-                "hdp": 34.5,
-                "over": "24.000"
-              },
-              {
-                "label": "VJ Edgecombe (Pts+Rebs)",
-                "hdp": 14.5,
-                "over": "1.192"
-              },
-              {
-                "label": "VJ Edgecombe (Pts+Rebs)",
-                "hdp": 19.5,
-                "over": "1.699"
-              },
-              {
-                "label": "VJ Edgecombe (Pts+Rebs)",
-                "hdp": 20.5,
-                "over": "1.893",
-                "under": "1.855"
-              },
-              {
-                "label": "VJ Edgecombe (Pts+Rebs)",
-                "hdp": 24.5,
-                "over": "3.110"
-              },
-              {
-                "label": "VJ Edgecombe (Pts+Rebs)",
-                "hdp": 29.5,
-                "over": "6.840"
-              },
-              {
-                "label": "VJ Edgecombe (Pts+Rebs)",
-                "hdp": 34.5,
-                "over": "15.800"
-              },
-              {
-                "label": "VJ Edgecombe (Pts+Rebs+Asts)",
-                "hdp": 14.5,
-                "over": "1.045"
-              },
-              {
-                "label": "VJ Edgecombe (Pts+Rebs+Asts)",
-                "hdp": 19.5,
-                "over": "1.238"
-              },
-              {
-                "label": "VJ Edgecombe (Pts+Rebs+Asts)",
-                "hdp": 24.5,
-                "over": "1.752"
-              },
-              {
-                "label": "VJ Edgecombe (Pts+Rebs+Asts)",
-                "hdp": 25.5,
-                "over": "1.926",
-                "under": "1.826"
-              },
-              {
-                "label": "VJ Edgecombe (Pts+Rebs+Asts)",
-                "hdp": 29.5,
-                "over": "3.120"
-              },
-              {
-                "label": "VJ Edgecombe (Pts+Rebs+Asts)",
-                "hdp": 34.5,
-                "over": "6.730"
-              },
-              {
-                "label": "VJ Edgecombe (Pts+Rebs+Asts)",
-                "hdp": 39.5,
-                "over": "15.000"
-              },
-              {
-                "label": "VJ Edgecombe (Rebounds)",
-                "hdp": 2.5,
-                "over": "1.042"
-              },
-              {
-                "label": "VJ Edgecombe (Rebounds)",
-                "hdp": 3.5,
-                "over": "1.135"
-              },
-              {
-                "label": "VJ Edgecombe (Rebounds)",
-                "hdp": 4.5,
-                "over": "1.298"
-              },
-              {
-                "label": "VJ Edgecombe (Rebounds)",
-                "hdp": 5.5,
-                "over": "1.578"
-              },
-              {
-                "label": "VJ Edgecombe (Rebounds)",
-                "hdp": 6.5,
-                "over": "2.030",
-                "under": "1.741"
-              },
-              {
-                "label": "VJ Edgecombe (Rebounds)",
-                "hdp": 7.5,
-                "over": "2.820"
-              },
-              {
-                "label": "VJ Edgecombe (Rebounds)",
-                "hdp": 8.5,
-                "over": "4.100"
-              },
-              {
-                "label": "VJ Edgecombe (Rebounds)",
-                "hdp": 9.5,
-                "over": "6.070"
-              },
-              {
-                "label": "VJ Edgecombe (Rebounds)",
-                "hdp": 10.5,
-                "over": "9.200"
-              },
-              {
-                "label": "VJ Edgecombe (Rebounds)",
-                "hdp": 11.5,
-                "over": "14.000"
-              },
-              {
-                "label": "VJ Edgecombe (Rebounds)",
-                "hdp": 12.5,
-                "over": "21.000"
-              },
-              {
-                "label": "VJ Edgecombe (Rebounds)",
-                "hdp": 13.5,
-                "over": "28.000"
-              },
-              {
-                "label": "VJ Edgecombe (Rebounds 1Q)",
-                "hdp": 1.5,
-                "over": "1.862"
-              },
-              {
-                "label": "VJ Edgecombe (Rebounds 1Q)",
-                "hdp": 2.5,
-                "over": "3.510"
-              },
-              {
-                "label": "VJ Edgecombe (Rebounds 1Q)",
-                "hdp": 3.5,
-                "over": "7.800"
-              },
-              {
-                "label": "VJ Edgecombe (Rebs+Asts)",
-                "hdp": 7.5,
-                "over": "1.167"
-              },
-              {
-                "label": "VJ Edgecombe (Rebs+Asts)",
-                "hdp": 9.5,
-                "over": "1.476"
-              },
-              {
-                "label": "VJ Edgecombe (Rebs+Asts)",
-                "hdp": 10.5,
-                "over": "1.746",
-                "under": "2.020"
-              },
-              {
-                "label": "VJ Edgecombe (Rebs+Asts)",
-                "hdp": 11.5,
-                "over": "2.100"
-              },
-              {
-                "label": "VJ Edgecombe (Rebs+Asts)",
-                "hdp": 14.5,
-                "over": "4.700"
-              },
-              {
-                "label": "VJ Edgecombe (Rebs+Asts)",
-                "hdp": 17.5,
-                "over": "12.000"
-              },
-              {
-                "label": "VJ Edgecombe (Rebs+Asts)",
-                "hdp": 19.5,
-                "over": "21.000"
-              },
-              {
-                "label": "VJ Edgecombe (Steals)",
-                "hdp": 0.5,
-                "over": "1.192"
-              },
-              {
-                "label": "VJ Edgecombe (Steals)",
-                "hdp": 1.5,
-                "over": "1.885",
-                "under": "1.847"
-              },
-              {
-                "label": "VJ Edgecombe (Steals)",
-                "hdp": 2.5,
-                "over": "3.650"
-              },
-              {
-                "label": "VJ Edgecombe (Steals)",
-                "hdp": 3.5,
-                "over": "8.100"
-              },
-              {
-                "label": "VJ Edgecombe (Steals)",
-                "hdp": 4.5,
-                "over": "17.400"
-              },
-              {
-                "label": "VJ Edgecombe (Triple+Double)",
-                "hdp": 0.5,
-                "over": "63.000"
-              }
-            ]
-          }
-        },
-        "advanced": {
-          "blowout_risk": 0.11853559847642359,
-          "recommended_bet": 63.421080329426516,
-          "market_edge": 0.14741433367311363,
-          "latent_strength_A": 11.188497712009733,
-          "latent_strength_B": -6.388660634860212,
-          "form_state_A": 1,
-          "form_state_B": 1,
-          "entropy_A": 3.321928094887362
-        },
-        "halves": {
-          "h1_ptsA": 60.48361391670437,
-          "h1_ptsB": 54.361171112498354,
-          "h2_ptsA": 60.48361391670437,
-          "h2_ptsB": 54.361171112498354
-        },
-        "quarters": [
-          {
-            "q": 1,
-            "ptsA": 30.241806958352186,
-            "ptsB": 27.180585556249177
-          },
-          {
-            "q": 2,
-            "ptsA": 30.241806958352186,
-            "ptsB": 27.180585556249177
-          },
-          {
-            "q": 3,
-            "ptsA": 30.241806958352186,
-            "ptsB": 27.180585556249177
-          },
-          {
-            "q": 4,
-            "ptsA": 30.241806958352186,
-            "ptsB": 27.180585556249177
-          }
-        ],
-        "players": [
-          {
-            "player": "Asa Newell",
-            "team": "ATL",
-            "proj_pts": 4.646742103238621,
-            "proj_reb": 2.0988626566192106,
-            "proj_ast": 0.39978336316556395,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Buddy Hield",
-            "team": "ATL",
-            "proj_pts": 10.084419032560412,
-            "proj_reb": 2.2987543382019924,
-            "proj_ast": 1.7990251342450376,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "CJ McCollum",
-            "team": "ATL",
-            "proj_pts": 16.708498201006954,
-            "proj_reb": 4.09777947244703,
-            "proj_ast": 3.9978336316556393,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Caleb Houstan",
-            "team": "ATL",
-            "proj_pts": 2.273937624989112,
-            "proj_reb": 0.5996750447483459,
-            "proj_ast": 0.19989168158278198,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Christian Koloko",
-            "team": "ATL",
-            "proj_pts": 3.262606157593074,
-            "proj_reb": 2.5985918605761658,
-            "proj_ast": 0.39978336316556395,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Corey Kispert",
-            "team": "ATL",
-            "proj_pts": 9.985552179300015,
-            "proj_reb": 2.0988626566192106,
-            "proj_ast": 1.4991876118708647,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Dyson Daniels",
-            "team": "ATL",
-            "proj_pts": 10.67762015212279,
-            "proj_reb": 7.995667263311279,
-            "proj_ast": 5.996750447483459,
-            "status": "Active",
-            "injury": "",
-            "market_line": null,
-            "market_ast": 12.5,
-            "market_pts": 24.5,
-            "market_reb": 16.5
-          },
-          {
-            "player": "Gabe Vincent",
-            "team": "ATL",
-            "proj_pts": 3.8558072771554515,
-            "proj_reb": 0.8995125671225188,
-            "proj_ast": 1.4991876118708647,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Jacob Toppin",
-            "team": "ATL",
-            "proj_pts": 1.5818696521663391,
-            "proj_reb": 0.19989168158278198,
-            "proj_ast": 0.19989168158278198,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Jalen Johnson",
-            "team": "ATL",
-            "proj_pts": 20.26770491838122,
-            "proj_reb": 9.494854875182144,
-            "proj_ast": 8.09561310410267,
-            "status": "Active",
-            "injury": "",
-            "market_line": null,
-            "market_ast": 13.5,
-            "market_pts": 39.5,
-            "market_reb": 18.5
-          },
-          {
-            "player": "Jock Landale",
-            "team": "ATL",
-            "proj_pts": 8.205948820612885,
-            "proj_reb": 3.0983210645331205,
-            "proj_ast": 1.2992959302880829,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Jonathan Kuminga",
-            "team": "ATL",
-            "proj_pts": 11.666288684726752,
-            "proj_reb": 6.296587969857632,
-            "proj_ast": 2.2987543382019924,
-            "status": "Out",
-            "injury": "Knee",
-            "market_line": null
-          },
-          {
-            "player": "Keaton Wallace",
-            "team": "ATL",
-            "proj_pts": 1.1864022391247542,
-            "proj_reb": 0.39978336316556395,
-            "proj_ast": 0.39978336316556395,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Kristaps Porzi\u0146\u0123is",
-            "team": "ATL",
-            "proj_pts": 16.60963134774656,
-            "proj_reb": 4.297671154029812,
-            "proj_ast": 2.2987543382019924,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Luke Kennard",
-            "team": "ATL",
-            "proj_pts": 8.008215114092092,
-            "proj_reb": 3.0983210645331205,
-            "proj_ast": 1.2992959302880829,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Mouhamed Gueye",
-            "team": "ATL",
-            "proj_pts": 3.262606157593074,
-            "proj_reb": 3.3981585869072934,
-            "proj_ast": 0.29983752237417294,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "N'Faly Dante",
-            "team": "ATL",
-            "proj_pts": 0.7415013994529714,
-            "proj_reb": 1.7490522138493423,
-            "proj_ast": 0.0,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Nickeil Alexander-Walker",
-            "team": "ATL",
-            "proj_pts": 22.047308277068353,
-            "proj_reb": 2.8984293829503383,
-            "proj_ast": 3.6979961092814664,
-            "status": "Active",
-            "injury": "",
-            "market_line": null,
-            "market_ast": 7.5,
-            "market_pts": 39.5,
-            "market_reb": 8.5
-          },
-          {
-            "player": "Onyeka Okongwu",
-            "team": "ATL",
-            "proj_pts": 13.742492603195071,
-            "proj_reb": 8.495396467268234,
-            "proj_ast": 3.2982127461159023,
-            "status": "Active",
-            "injury": "",
-            "market_line": null,
-            "market_ast": 6.5,
-            "market_pts": 29.5,
-            "market_reb": 16.5
-          },
-          {
-            "player": "RayJ Dennis",
-            "team": "ATL",
-            "proj_pts": 1.4830027989059429,
-            "proj_reb": 0.7995667263311279,
-            "proj_ast": 0.6996208855397369,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Trae Young",
-            "team": "ATL",
-            "proj_pts": 19.081302679256467,
-            "proj_reb": 1.4991876118708647,
-            "proj_ast": 8.895179830433797,
-            "status": "Questionable",
-            "injury": "Quadriceps",
-            "market_line": null
-          },
-          {
-            "player": "V\u00edt Krej\u010d\u00ed",
-            "team": "ATL",
-            "proj_pts": 4.745608956499017,
-            "proj_reb": 1.5991334526622558,
-            "proj_ast": 0.9994584079139098,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Zaccharie Risacher",
-            "team": "ATL",
-            "proj_pts": 8.008215114092092,
-            "proj_reb": 5.0972378803609395,
-            "proj_ast": 0.9994584079139098,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Adem Bona",
-            "team": "PHI",
-            "proj_pts": 5.394770950894859,
-            "proj_reb": 5.397075402735114,
-            "proj_ast": 0.8995125671225188,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Andre Drummond",
-            "team": "PHI",
-            "proj_pts": 4.3158167607158875,
-            "proj_reb": 8.295504785685452,
-            "proj_ast": 1.7990251342450376,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Cameron Payne",
-            "team": "PHI",
-            "proj_pts": 8.721546370613355,
-            "proj_reb": 2.0988626566192106,
-            "proj_ast": 2.9983752237417294,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Charles Bassey",
-            "team": "PHI",
-            "proj_pts": 2.6973854754474296,
-            "proj_reb": 4.997292039569549,
-            "proj_ast": 0.6663056052759398,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Dalen Terry",
-            "team": "PHI",
-            "proj_pts": 4.3158167607158875,
-            "proj_reb": 1.7990251342450376,
-            "proj_ast": 1.9989168158278197,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Dominick Barlow",
-            "team": "PHI",
-            "proj_pts": 7.552679331252803,
-            "proj_reb": 4.397616994821203,
-            "proj_ast": 1.2992959302880829,
-            "status": "Active",
-            "injury": "",
-            "market_line": null,
-            "market_pts": 19.5,
-            "market_reb": 14.5
-          },
-          {
-            "player": "Eric Gordon",
-            "team": "PHI",
-            "proj_pts": 4.945206704986955,
-            "proj_reb": 0.3331528026379699,
-            "proj_ast": 0.4997292039569549,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Hunter Sallis",
-            "team": "PHI",
-            "proj_pts": 0.8991284918158099,
-            "proj_reb": 0.14277977255912996,
-            "proj_ast": 0.5711190902365199,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Jabari Walker",
-            "team": "PHI",
-            "proj_pts": 7.462766482071223,
-            "proj_reb": 3.4981044276986846,
-            "proj_ast": 0.5996750447483459,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Jared McCain",
-            "team": "PHI",
-            "proj_pts": 6.1140737443475075,
-            "proj_reb": 0.9994584079139098,
-            "proj_ast": 1.4991876118708647,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Joel Embiid",
-            "team": "PHI",
-            "proj_pts": 28.8620245872875,
-            "proj_reb": 8.895179830433797,
-            "proj_ast": 5.397075402735114,
-            "status": "Questionable",
-            "injury": "Oblique",
-            "market_line": null,
-            "market_ast": 10.5,
-            "market_pts": 39.5,
-            "market_reb": 17.5
-          },
-          {
-            "player": "Johni Broome",
-            "team": "PHI",
-            "proj_pts": 0.5394770950894859,
-            "proj_reb": 1.3992417710794738,
-            "proj_ast": 0.29983752237417294,
-            "status": "Out",
-            "injury": "Knee",
-            "market_line": null
-          },
-          {
-            "player": "Justin Edwards",
-            "team": "PHI",
-            "proj_pts": 8.811459219794937,
-            "proj_reb": 2.4986460197847746,
-            "proj_ast": 2.3987001789933835,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Kelly Oubre Jr.",
-            "team": "PHI",
-            "proj_pts": 14.296143019871378,
-            "proj_reb": 5.497021243526504,
-            "proj_ast": 2.3987001789933835,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Kyle Lowry",
-            "team": "PHI",
-            "proj_pts": 0.9890413409973909,
-            "proj_reb": 0.8995125671225188,
-            "proj_ast": 0.9994584079139098,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "MarJon Beauchamp",
-            "team": "PHI",
-            "proj_pts": 8.220603353744547,
-            "proj_reb": 2.8555954511825994,
-            "proj_ast": 1.28501795303217,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Patrick Baldwin Jr.",
-            "team": "PHI",
-            "proj_pts": 2.9970949727193665,
-            "proj_reb": 0.6663056052759398,
-            "proj_ast": 0.0,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Paul George",
-            "team": "PHI",
-            "proj_pts": 14.47596871823454,
-            "proj_reb": 4.597508676403985,
-            "proj_ast": 4.197725313238421,
-            "status": "Out",
-            "injury": "Suspension",
-            "market_line": null
-          },
-          {
-            "player": "Quentin Grimes",
-            "team": "PHI",
-            "proj_pts": 15.644835757595091,
-            "proj_reb": 3.797941950072857,
-            "proj_ast": 2.4986460197847746,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Trendon Watford",
-            "team": "PHI",
-            "proj_pts": 7.193027934526479,
-            "proj_reb": 3.1982669053245116,
-            "proj_ast": 2.5985918605761658,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Tyrese Martin",
-            "team": "PHI",
-            "proj_pts": 2.247821229539525,
-            "proj_reb": 1.6990792934536467,
-            "proj_ast": 1.0994042487053008,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Tyrese Maxey",
-            "team": "PHI",
-            "proj_pts": 26.614203357747975,
-            "proj_reb": 3.897887790864248,
-            "proj_ast": 5.7968587659006765,
-            "status": "Out",
-            "injury": "Finger",
-            "market_line": null,
-            "market_ast": 12.5,
-            "market_pts": 39.5,
-            "market_reb": 8.5
-          },
-          {
-            "player": "VJ Edgecombe",
-            "team": "PHI",
-            "proj_pts": 15.195271511687185,
-            "proj_reb": 5.996750447483459,
-            "proj_ast": 3.1982669053245116,
-            "status": "Active",
-            "injury": "",
-            "market_line": null,
-            "market_ast": 9.5,
-            "market_pts": 29.5,
-            "market_reb": 13.5
-          }
-        ],
-        "factors": {
-          "teamA": {
-            "efg": 0.5626566017838438,
-            "tov": 0.11818843919910933,
-            "orb": 0.31135749848226196,
-            "ftr": 0.2700114986275803,
-            "sos": -9.250098758164969,
-            "rest": 264,
-            "is_b2b": 0,
-            "ml_influence": {
-              "roll_efg_pct_10": 0.0011818113148376597,
-              "roll_tov_pct_10": 0.012386880016419183,
-              "roll_orb_pct_10": 0.01445293734277172,
-              "roll_ft_rate_10": -0.0008498140898967676,
-              "p_tov": -0.022744480442820816
-            }
-          },
-          "teamB": {
-            "efg": 0.5010979297507788,
-            "tov": 0.1240465240639588,
-            "orb": 0.24359308339312774,
-            "ftr": 0.26035162065276546,
-            "sos": 1.7617539979661447,
-            "rest": 263,
-            "is_b2b": 0
-          }
-        },
-        "margins": {
-          "1-5": 0.2518714116584188,
-          "6-10": 0.10895808640766504,
-          "11+": 0.18744873647822122
-        },
-        "formA": [
-          {
-            "date": "2026-02-22",
-            "opponent": "BKN",
-            "result": "W",
-            "score": "115-104",
-            "quarters": [
-              28,
-              28,
-              28,
-              28
-            ],
-            "halves": [
-              56,
-              56
-            ]
-          },
-          {
-            "date": "2026-02-24",
-            "opponent": "WAS",
-            "result": "W",
-            "score": "119-98",
-            "quarters": [
-              29,
-              29,
-              29,
-              29
-            ],
-            "halves": [
-              58,
-              58
-            ]
-          },
-          {
-            "date": "2026-02-26",
-            "opponent": "WAS",
-            "result": "W",
-            "score": "126-96",
-            "quarters": [
-              31,
-              31,
-              31,
-              31
-            ],
-            "halves": [
-              62,
-              62
-            ]
-          },
-          {
-            "date": "2026-03-01",
-            "opponent": "POR",
-            "result": "W",
-            "score": "135-101",
-            "quarters": [
-              33,
-              33,
-              33,
-              33
-            ],
-            "halves": [
-              66,
-              66
-            ]
-          },
-          {
-            "date": "2026-03-04",
-            "opponent": "MIL",
-            "result": "W",
-            "score": "131-113",
-            "quarters": [
-              32,
-              32,
-              32,
-              32
-            ],
-            "halves": [
-              64,
-              64
-            ]
-          },
-          {
-            "date": "2026-03-07",
-            "opponent": "PHI",
-            "result": "W",
-            "score": "125-116",
-            "quarters": [
-              31,
-              31,
-              31,
-              31
-            ],
-            "halves": [
-              62,
-              62
-            ]
-          },
-          {
-            "date": "2026-03-10",
-            "opponent": "DAL",
-            "result": "W",
-            "score": "124-112",
-            "quarters": [
-              31,
-              31,
-              31,
-              31
-            ],
-            "halves": [
-              62,
-              62
-            ]
-          },
-          {
-            "date": "2026-03-12",
-            "opponent": "BKN",
-            "result": "W",
-            "score": "108-97",
-            "quarters": [
-              27,
-              27,
-              27,
-              27
-            ],
-            "halves": [
-              54,
-              54
-            ]
-          },
-          {
-            "date": "2026-03-14",
-            "opponent": "MIL",
-            "result": "W",
-            "score": "122-99",
-            "quarters": [
-              30,
-              30,
-              30,
-              30
-            ],
-            "halves": [
-              60,
-              60
-            ]
-          },
-          {
-            "date": "2026-03-16",
-            "opponent": "ORL",
-            "result": "W",
-            "score": "124-112",
-            "quarters": [
-              31,
-              31,
-              31,
-              31
-            ],
-            "halves": [
-              62,
-              62
-            ]
-          }
-        ],
-        "formB": [
-          {
-            "date": "2026-03-01",
-            "opponent": "BOS",
-            "result": "L",
-            "score": "98-114",
-            "quarters": [
-              24,
-              24,
-              24,
-              24
-            ],
-            "halves": [
-              48,
-              48
-            ]
-          },
-          {
-            "date": "2026-03-03",
-            "opponent": "SAS",
-            "result": "L",
-            "score": "91-131",
-            "quarters": [
-              22,
-              22,
-              22,
-              22
-            ],
-            "halves": [
-              44,
-              44
-            ]
-          },
-          {
-            "date": "2026-03-04",
-            "opponent": "UTA",
-            "result": "W",
-            "score": "106-102",
-            "quarters": [
-              26,
-              26,
-              26,
-              26
-            ],
-            "halves": [
-              52,
-              52
-            ]
-          },
-          {
-            "date": "2026-03-07",
-            "opponent": "ATL",
-            "result": "L",
-            "score": "116-125",
-            "quarters": [
-              29,
-              29,
-              29,
-              29
-            ],
-            "halves": [
-              58,
-              58
-            ]
-          },
-          {
-            "date": "2026-03-09",
-            "opponent": "CLE",
-            "result": "L",
-            "score": "101-115",
-            "quarters": [
-              25,
-              25,
-              25,
-              25
-            ],
-            "halves": [
-              50,
-              50
-            ]
-          },
-          {
-            "date": "2026-03-10",
-            "opponent": "MEM",
-            "result": "W",
-            "score": "139-129",
-            "quarters": [
-              34,
-              34,
-              34,
-              34
-            ],
-            "halves": [
-              68,
-              68
-            ]
-          },
-          {
-            "date": "2026-03-12",
-            "opponent": "DET",
-            "result": "L",
-            "score": "109-131",
-            "quarters": [
-              27,
-              27,
-              27,
-              27
-            ],
-            "halves": [
-              54,
-              54
-            ]
-          },
-          {
-            "date": "2026-03-14",
-            "opponent": "BKN",
-            "result": "W",
-            "score": "104-97",
-            "quarters": [
-              26,
-              26,
-              26,
-              26
-            ],
-            "halves": [
-              52,
-              52
-            ]
-          },
-          {
-            "date": "2026-03-15",
-            "opponent": "POR",
-            "result": "W",
-            "score": "109-103",
-            "quarters": [
-              27,
-              27,
-              27,
-              27
-            ],
-            "halves": [
-              54,
-              54
-            ]
-          },
-          {
-            "date": "2026-03-17",
-            "opponent": "DEN",
-            "result": "L",
-            "score": "96-124",
-            "quarters": [
-              24,
-              24,
-              24,
-              24
-            ],
-            "halves": [
-              48,
-              48
-            ]
-          }
-        ],
-        "shap_explanation": {
-          "adj_ortg_10": 0.018960522498126124,
-          "adj_drtg_10": 0.034594653197934665,
-          "adj_pace_10": 0.006097678477790254,
-          "net_rating": -0.0004958646067953509,
-          "roll_efg_pct_10": 0.0011818113148376597,
-          "roll_tov_pct_10": 0.012386880016419183,
-          "roll_orb_pct_10": 0.01445293734277172,
-          "roll_ft_rate_10": -0.0008498140898967676,
-          "sos_10": -0.00601159478959758,
-          "is_b2b": 0.00023920625302224609,
-          "p_pts": -0.0013939609498095252,
-          "p_reb": -0.011651747409760205,
-          "p_ast": -0.019460335105970544,
-          "p_stl": 0.0024791406390279745,
-          "p_blk": 0.004704563926446355,
-          "p_tov": -0.022744480442820816,
-          "p_pf": -0.015427913321233434,
-          "p_pm": 0.0083760854960126,
-          "p_usage": 0.02213339125188071,
-          "p_eff": 0.004706048948333077,
-          "opp_adj_ortg_10": 0.029803105757046568,
-          "opp_adj_drtg_10": 0.008053560564020188,
-          "opp_sos_10": -0.008326871072869224,
-          "opp_is_b2b": -0.0011374979322931723
-        },
-        "match_id": "odds_77258498",
-        "time": "TBD"
-      },
-      "ml_prob_A": 0.6046093996842324,
-      "mc_win_A": 0.7738,
-      "shap_explanation": {
-        "adj_ortg_10": 0.018960522498126124,
-        "adj_drtg_10": 0.034594653197934665,
-        "adj_pace_10": 0.006097678477790254,
-        "net_rating": -0.0004958646067953509,
-        "roll_efg_pct_10": 0.0011818113148376597,
-        "roll_tov_pct_10": 0.012386880016419183,
-        "roll_orb_pct_10": 0.01445293734277172,
-        "roll_ft_rate_10": -0.0008498140898967676,
-        "sos_10": -0.00601159478959758,
-        "is_b2b": 0.00023920625302224609,
-        "p_pts": -0.0013939609498095252,
-        "p_reb": -0.011651747409760205,
-        "p_ast": -0.019460335105970544,
-        "p_stl": 0.0024791406390279745,
-        "p_blk": 0.004704563926446355,
-        "p_tov": -0.022744480442820816,
-        "p_pf": -0.015427913321233434,
-        "p_pm": 0.0083760854960126,
-        "p_usage": 0.02213339125188071,
-        "p_eff": 0.004706048948333077,
-        "opp_adj_ortg_10": 0.029803105757046568,
-        "opp_adj_drtg_10": 0.008053560564020188,
-        "opp_sos_10": -0.008326871072869224,
-        "opp_is_b2b": -0.0011374979322931723
-      },
-      "is_b2b_home": 0,
-      "is_b2b_away": 0,
-      "rest_home": 264,
-      "rest_away": 263
-    },
-    {
-      "matchId": "odds_77258500",
-      "matchTime": 1796437800,
-      "gameStatus": "02:30 AM ET",
-      "homeTeam": "DAL",
-      "awayTeam": "SAS",
-      "homeName": "Dallas Mavericks",
-      "awayName": "San Antonio Spurs",
-      "is_odds_fallback": true,
-      "prediction": {
-        "main": {
-          "ptsA": 109.67889767087746,
-          "ptsB": 123.12730956377018,
-          "total": 232.80620723464764,
-          "spread": 13.44841189289273,
-          "win_prob_A": 30.365133013848926,
-          "ml_prob_A": 0.42185216696819655,
-          "mc_win_A": 0.2178,
-          "base_win_prob_A": 0.1518595645742291,
-          "market_prob_A": 0.25903734771320147,
-          "market": {
-            "ml": {
-              "home": "3.710",
-              "away": "1.297"
-            },
-            "spread": {
-              "hdp": 8.5,
-              "home": "1.893",
-              "away": "1.926"
-            },
-            "total": {
-              "hdp": 224.5,
-              "over": "1.935",
-              "under": "1.885"
-            },
-            "props": [
-              {
-                "label": "Cooper Flagg (3 Point FG)",
-                "hdp": 0.5,
-                "over": "1.181"
-              },
-              {
-                "label": "Cooper Flagg (3 Point FG)",
-                "hdp": 1.5,
-                "over": "1.813",
-                "under": "1.935"
-              },
-              {
-                "label": "Cooper Flagg (3 Point FG)",
-                "hdp": 2.5,
-                "over": "3.480"
-              },
-              {
-                "label": "Cooper Flagg (3 Point FG)",
-                "hdp": 3.5,
-                "over": "7.500"
-              },
-              {
-                "label": "Cooper Flagg (3 Point FG)",
-                "hdp": 4.5,
-                "over": "16.400"
-              },
-              {
-                "label": "Cooper Flagg (3 Point FG)",
-                "hdp": 5.5,
-                "over": "30.000"
-              },
-              {
-                "label": "Cooper Flagg (Assists)",
-                "hdp": 3.5,
-                "over": "1.083"
-              },
-              {
-                "label": "Cooper Flagg (Assists)",
-                "hdp": 4.5,
-                "over": "1.211"
-              },
-              {
-                "label": "Cooper Flagg (Assists)",
-                "hdp": 5.5,
-                "over": "1.433"
-              },
-              {
-                "label": "Cooper Flagg (Assists)",
-                "hdp": 6.5,
-                "over": "1.820",
-                "under": "1.926"
-              },
-              {
-                "label": "Cooper Flagg (Assists)",
-                "hdp": 7.5,
-                "over": "2.450"
-              },
-              {
-                "label": "Cooper Flagg (Assists)",
-                "hdp": 8.5,
-                "over": "3.540"
-              },
-              {
-                "label": "Cooper Flagg (Assists)",
-                "hdp": 9.5,
-                "over": "5.450"
-              },
-              {
-                "label": "Cooper Flagg (Assists)",
-                "hdp": 10.5,
-                "over": "8.500"
-              },
-              {
-                "label": "Cooper Flagg (Assists)",
-                "hdp": 11.5,
-                "over": "13.600"
-              },
-              {
-                "label": "Cooper Flagg (Assists)",
-                "hdp": 12.5,
-                "over": "21.000"
-              },
-              {
-                "label": "Cooper Flagg (Assists)",
-                "hdp": 13.5,
-                "over": "30.000"
-              },
-              {
-                "label": "Cooper Flagg (Assists 1Q)",
-                "hdp": 1.5,
-                "over": "1.621"
-              },
-              {
-                "label": "Cooper Flagg (Assists 1Q)",
-                "hdp": 2.5,
-                "over": "2.860"
-              },
-              {
-                "label": "Cooper Flagg (Assists 1Q)",
-                "hdp": 3.5,
-                "over": "6.190"
-              },
-              {
-                "label": "Cooper Flagg (Blocks)",
-                "hdp": 0.5,
-                "over": "1.685",
-                "under": "2.100"
-              },
-              {
-                "label": "Cooper Flagg (Blocks)",
-                "hdp": 1.5,
-                "over": "4.250"
-              },
-              {
-                "label": "Cooper Flagg (Blocks)",
-                "hdp": 2.5,
-                "over": "12.000"
-              },
-              {
-                "label": "Cooper Flagg (Blocks)",
-                "hdp": 3.5,
-                "over": "25.000"
-              },
-              {
-                "label": "Cooper Flagg (Double+Double)",
-                "hdp": 0.5,
-                "over": "3.010"
-              },
-              {
-                "label": "Cooper Flagg (Points)",
-                "hdp": 14.5,
-                "over": "1.077"
-              },
-              {
-                "label": "Cooper Flagg (Points)",
-                "hdp": 17.5,
-                "over": "1.192"
-              },
-              {
-                "label": "Cooper Flagg (Points)",
-                "hdp": 19.5,
-                "over": "1.310"
-              },
-              {
-                "label": "Cooper Flagg (Points)",
-                "hdp": 24.5,
-                "over": "1.862",
-                "under": "1.909"
-              },
-              {
-                "label": "Cooper Flagg (Points)",
-                "hdp": 29.5,
-                "over": "3.260"
-              },
-              {
-                "label": "Cooper Flagg (Points)",
-                "hdp": 34.5,
-                "over": "6.520"
-              },
-              {
-                "label": "Cooper Flagg (Points)",
-                "hdp": 39.5,
-                "over": "14.400"
-              },
-              {
-                "label": "Cooper Flagg (Points)",
-                "hdp": 44.5,
-                "over": "27.000"
-              },
-              {
-                "label": "Cooper Flagg (Points 1Q)",
-                "hdp": 1.5,
-                "over": "1.040"
-              },
-              {
-                "label": "Cooper Flagg (Points 1Q)",
-                "hdp": 2.5,
-                "over": "1.149"
-              },
-              {
-                "label": "Cooper Flagg (Points 1Q)",
-                "hdp": 3.5,
-                "over": "1.212"
-              },
-              {
-                "label": "Cooper Flagg (Points 1Q)",
-                "hdp": 4.5,
-                "over": "1.402"
-              },
-              {
-                "label": "Cooper Flagg (Points 1Q)",
-                "hdp": 5.5,
-                "over": "1.581"
-              },
-              {
-                "label": "Cooper Flagg (Points 1Q)",
-                "hdp": 6.5,
-                "over": "1.926"
-              },
-              {
-                "label": "Cooper Flagg (Points 1Q)",
-                "hdp": 7.5,
-                "over": "2.340"
-              },
-              {
-                "label": "Cooper Flagg (Points 1Q)",
-                "hdp": 8.5,
-                "over": "2.980"
-              },
-              {
-                "label": "Cooper Flagg (Points 1Q)",
-                "hdp": 9.5,
-                "over": "3.850"
-              },
-              {
-                "label": "Cooper Flagg (Points 1Q)",
-                "hdp": 10.5,
-                "over": "4.980"
-              },
-              {
-                "label": "Cooper Flagg (Points 1Q)",
-                "hdp": 11.5,
-                "over": "6.750"
-              },
-              {
-                "label": "Cooper Flagg (Points 1Q)",
-                "hdp": 12.5,
-                "over": "9.400"
-              },
-              {
-                "label": "Cooper Flagg (Pts+Asts)",
-                "hdp": 19.5,
-                "over": "1.054"
-              },
-              {
-                "label": "Cooper Flagg (Pts+Asts)",
-                "hdp": 24.5,
-                "over": "1.221"
-              },
-              {
-                "label": "Cooper Flagg (Pts+Asts)",
-                "hdp": 29.5,
-                "over": "1.588"
-              },
-              {
-                "label": "Cooper Flagg (Pts+Asts)",
-                "hdp": 31.5,
-                "over": "1.855",
-                "under": "1.893"
-              },
-              {
-                "label": "Cooper Flagg (Pts+Asts)",
-                "hdp": 34.5,
-                "over": "2.490"
-              },
-              {
-                "label": "Cooper Flagg (Pts+Asts)",
-                "hdp": 39.5,
-                "over": "4.580"
-              },
-              {
-                "label": "Cooper Flagg (Pts+Asts)",
-                "hdp": 44.5,
-                "over": "9.400"
-              },
-              {
-                "label": "Cooper Flagg (Pts+Asts)",
-                "hdp": 49.5,
-                "over": "18.600"
-              },
-              {
-                "label": "Cooper Flagg (Pts+Rebs)",
-                "hdp": 19.5,
-                "over": "1.064"
-              },
-              {
-                "label": "Cooper Flagg (Pts+Rebs)",
-                "hdp": 24.5,
-                "over": "1.230"
-              },
-              {
-                "label": "Cooper Flagg (Pts+Rebs)",
-                "hdp": 29.5,
-                "over": "1.595"
-              },
-              {
-                "label": "Cooper Flagg (Pts+Rebs)",
-                "hdp": 31.5,
-                "over": "1.847",
-                "under": "1.901"
-              },
-              {
-                "label": "Cooper Flagg (Pts+Rebs)",
-                "hdp": 34.5,
-                "over": "2.430"
-              },
-              {
-                "label": "Cooper Flagg (Pts+Rebs)",
-                "hdp": 39.5,
-                "over": "4.200"
-              },
-              {
-                "label": "Cooper Flagg (Pts+Rebs)",
-                "hdp": 44.5,
-                "over": "8.300"
-              },
-              {
-                "label": "Cooper Flagg (Pts+Rebs)",
-                "hdp": 49.5,
-                "over": "16.000"
-              },
-              {
-                "label": "Cooper Flagg (Pts+Rebs)",
-                "hdp": 54.5,
-                "over": "26.000"
-              },
-              {
-                "label": "Cooper Flagg (Pts+Rebs+Asts)",
-                "hdp": 24.5,
-                "over": "1.051"
-              },
-              {
-                "label": "Cooper Flagg (Pts+Rebs+Asts)",
-                "hdp": 29.5,
-                "over": "1.174"
-              },
-              {
-                "label": "Cooper Flagg (Pts+Rebs+Asts)",
-                "hdp": 34.5,
-                "over": "1.441"
-              },
-              {
-                "label": "Cooper Flagg (Pts+Rebs+Asts)",
-                "hdp": 38.5,
-                "over": "1.847",
-                "under": "1.893"
-              },
-              {
-                "label": "Cooper Flagg (Pts+Rebs+Asts)",
-                "hdp": 39.5,
-                "over": "2.020"
-              },
-              {
-                "label": "Cooper Flagg (Pts+Rebs+Asts)",
-                "hdp": 44.5,
-                "over": "3.260"
-              },
-              {
-                "label": "Cooper Flagg (Pts+Rebs+Asts)",
-                "hdp": 49.5,
-                "over": "6.060"
-              },
-              {
-                "label": "Cooper Flagg (Pts+Rebs+Asts)",
-                "hdp": 54.5,
-                "over": "12.000"
-              },
-              {
-                "label": "Cooper Flagg (Pts+Rebs+Asts)",
-                "hdp": 59.5,
-                "over": "21.000"
-              },
-              {
-                "label": "Cooper Flagg (Rebounds)",
-                "hdp": 3.5,
-                "over": "1.089"
-              },
-              {
-                "label": "Cooper Flagg (Rebounds)",
-                "hdp": 4.5,
-                "over": "1.218"
-              },
-              {
-                "label": "Cooper Flagg (Rebounds)",
-                "hdp": 5.5,
-                "over": "1.426"
-              },
-              {
-                "label": "Cooper Flagg (Rebounds)",
-                "hdp": 6.5,
-                "over": "1.763",
-                "under": "1.990"
-              },
-              {
-                "label": "Cooper Flagg (Rebounds)",
-                "hdp": 7.5,
-                "over": "2.330"
-              },
-              {
-                "label": "Cooper Flagg (Rebounds)",
-                "hdp": 8.5,
-                "over": "3.270"
-              },
-              {
-                "label": "Cooper Flagg (Rebounds)",
-                "hdp": 9.5,
-                "over": "4.700"
-              },
-              {
-                "label": "Cooper Flagg (Rebounds)",
-                "hdp": 10.5,
-                "over": "6.920"
-              },
-              {
-                "label": "Cooper Flagg (Rebounds)",
-                "hdp": 11.5,
-                "over": "10.700"
-              },
-              {
-                "label": "Cooper Flagg (Rebounds)",
-                "hdp": 12.5,
-                "over": "16.200"
-              },
-              {
-                "label": "Cooper Flagg (Rebounds)",
-                "hdp": 13.5,
-                "over": "23.000"
-              },
-              {
-                "label": "Cooper Flagg (Rebounds)",
-                "hdp": 14.5,
-                "over": "30.000"
-              },
-              {
-                "label": "Cooper Flagg (Rebounds 1Q)",
-                "hdp": 1.5,
-                "over": "1.694"
-              },
-              {
-                "label": "Cooper Flagg (Rebounds 1Q)",
-                "hdp": 2.5,
-                "over": "3.070"
-              },
-              {
-                "label": "Cooper Flagg (Rebounds 1Q)",
-                "hdp": 3.5,
-                "over": "6.590"
-              },
-              {
-                "label": "Cooper Flagg (Rebs+Asts)",
-                "hdp": 7.5,
-                "over": "1.040"
-              },
-              {
-                "label": "Cooper Flagg (Rebs+Asts)",
-                "hdp": 9.5,
-                "over": "1.154"
-              },
-              {
-                "label": "Cooper Flagg (Rebs+Asts)",
-                "hdp": 11.5,
-                "over": "1.400"
-              },
-              {
-                "label": "Cooper Flagg (Rebs+Asts)",
-                "hdp": 13.5,
-                "over": "1.885",
-                "under": "1.862"
-              },
-              {
-                "label": "Cooper Flagg (Rebs+Asts)",
-                "hdp": 14.5,
-                "over": "2.250"
-              },
-              {
-                "label": "Cooper Flagg (Rebs+Asts)",
-                "hdp": 17.5,
-                "over": "4.600"
-              },
-              {
-                "label": "Cooper Flagg (Rebs+Asts)",
-                "hdp": 19.5,
-                "over": "8.000"
-              },
-              {
-                "label": "Cooper Flagg (Rebs+Asts)",
-                "hdp": 21.5,
-                "over": "14.000"
-              },
-              {
-                "label": "Cooper Flagg (Steals)",
-                "hdp": 0.5,
-                "over": "1.256"
-              },
-              {
-                "label": "Cooper Flagg (Steals)",
-                "hdp": 1.5,
-                "over": "2.150",
-                "under": "1.654"
-              },
-              {
-                "label": "Cooper Flagg (Steals)",
-                "hdp": 2.5,
-                "over": "4.660"
-              },
-              {
-                "label": "Cooper Flagg (Steals)",
-                "hdp": 3.5,
-                "over": "10.600"
-              },
-              {
-                "label": "Cooper Flagg (Steals)",
-                "hdp": 4.5,
-                "over": "21.000"
-              },
-              {
-                "label": "Cooper Flagg (Steals+Blocks)",
-                "hdp": 1.5,
-                "over": "1.444"
-              },
-              {
-                "label": "Cooper Flagg (Steals+Blocks)",
-                "hdp": 2.5,
-                "over": "2.290",
-                "under": "1.581"
-              },
-              {
-                "label": "Cooper Flagg (Steals+Blocks)",
-                "hdp": 3.5,
-                "over": "4.200"
-              },
-              {
-                "label": "Cooper Flagg (Steals+Blocks)",
-                "hdp": 4.5,
-                "over": "8.000"
-              },
-              {
-                "label": "Cooper Flagg (Triple+Double)",
-                "hdp": 0.5,
-                "over": "16.000"
-              },
-              {
-                "label": "Daniel Gafford (Assists)",
-                "hdp": 1.5,
-                "over": "1.546"
-              },
-              {
-                "label": "Daniel Gafford (Assists)",
-                "hdp": 2.5,
-                "over": "2.390"
-              },
-              {
-                "label": "Daniel Gafford (Assists)",
-                "hdp": 3.5,
-                "over": "4.120"
-              },
-              {
-                "label": "Daniel Gafford (Assists)",
-                "hdp": 4.5,
-                "over": "7.700"
-              },
-              {
-                "label": "Daniel Gafford (Assists)",
-                "hdp": 5.5,
-                "over": "14.400"
-              },
-              {
-                "label": "Daniel Gafford (Assists)",
-                "hdp": 6.5,
-                "over": "23.000"
-              },
-              {
-                "label": "Daniel Gafford (Double+Double)",
-                "hdp": 0.5,
-                "over": "8.300"
-              },
-              {
-                "label": "Daniel Gafford (Points)",
-                "hdp": 5.5,
-                "over": "1.336"
-              },
-              {
-                "label": "Daniel Gafford (Points)",
-                "hdp": 7.5,
-                "over": "1.763",
-                "under": "2.030"
-              },
-              {
-                "label": "Daniel Gafford (Points)",
-                "hdp": 9.5,
-                "over": "2.530"
-              },
-              {
-                "label": "Daniel Gafford (Points)",
-                "hdp": 11.5,
-                "over": "3.880"
-              },
-              {
-                "label": "Daniel Gafford (Points)",
-                "hdp": 14.5,
-                "over": "8.600"
-              },
-              {
-                "label": "Daniel Gafford (Points)",
-                "hdp": 17.5,
-                "over": "17.200"
-              },
-              {
-                "label": "Daniel Gafford (Points)",
-                "hdp": 19.5,
-                "over": "26.000"
-              },
-              {
-                "label": "Daniel Gafford (Pts+Asts)",
-                "hdp": 4.5,
-                "over": "1.081"
-              },
-              {
-                "label": "Daniel Gafford (Pts+Asts)",
-                "hdp": 9.5,
-                "over": "1.758"
-              },
-              {
-                "label": "Daniel Gafford (Pts+Asts)",
-                "hdp": 14.5,
-                "over": "4.420"
-              },
-              {
-                "label": "Daniel Gafford (Pts+Asts)",
-                "hdp": 19.5,
-                "over": "13.000"
-              },
-              {
-                "label": "Daniel Gafford (Pts+Rebs)",
-                "hdp": 9.5,
-                "over": "1.195"
-              },
-              {
-                "label": "Daniel Gafford (Pts+Rebs)",
-                "hdp": 14.5,
-                "over": "1.917",
-                "under": "1.826"
-              },
-              {
-                "label": "Daniel Gafford (Pts+Rebs)",
-                "hdp": 19.5,
-                "over": "4.090"
-              },
-              {
-                "label": "Daniel Gafford (Pts+Rebs)",
-                "hdp": 24.5,
-                "over": "10.200"
-              },
-              {
-                "label": "Daniel Gafford (Pts+Rebs)",
-                "hdp": 29.5,
-                "over": "23.000"
-              },
-              {
-                "label": "Daniel Gafford (Pts+Rebs+Asts)",
-                "hdp": 9.5,
-                "over": "1.096"
-              },
-              {
-                "label": "Daniel Gafford (Pts+Rebs+Asts)",
-                "hdp": 14.5,
-                "over": "1.513"
-              },
-              {
-                "label": "Daniel Gafford (Pts+Rebs+Asts)",
-                "hdp": 16.5,
-                "over": "1.862"
-              },
-              {
-                "label": "Daniel Gafford (Pts+Rebs+Asts)",
-                "hdp": 19.5,
-                "over": "2.750"
-              },
-              {
-                "label": "Daniel Gafford (Pts+Rebs+Asts)",
-                "hdp": 24.5,
-                "over": "6.080"
-              },
-              {
-                "label": "Daniel Gafford (Pts+Rebs+Asts)",
-                "hdp": 29.5,
-                "over": "14.200"
-              },
-              {
-                "label": "Daniel Gafford (Rebounds)",
-                "hdp": 2.5,
-                "over": "1.042"
-              },
-              {
-                "label": "Daniel Gafford (Rebounds)",
-                "hdp": 3.5,
-                "over": "1.130"
-              },
-              {
-                "label": "Daniel Gafford (Rebounds)",
-                "hdp": 4.5,
-                "over": "1.288"
-              },
-              {
-                "label": "Daniel Gafford (Rebounds)",
-                "hdp": 5.5,
-                "over": "1.538"
-              },
-              {
-                "label": "Daniel Gafford (Rebounds)",
-                "hdp": 6.5,
-                "over": "1.935",
-                "under": "1.813"
-              },
-              {
-                "label": "Daniel Gafford (Rebounds)",
-                "hdp": 7.5,
-                "over": "2.570"
-              },
-              {
-                "label": "Daniel Gafford (Rebounds)",
-                "hdp": 8.5,
-                "over": "3.510"
-              },
-              {
-                "label": "Daniel Gafford (Rebounds)",
-                "hdp": 9.5,
-                "over": "5.020"
-              },
-              {
-                "label": "Daniel Gafford (Rebounds)",
-                "hdp": 10.5,
-                "over": "7.300"
-              },
-              {
-                "label": "Daniel Gafford (Rebounds)",
-                "hdp": 11.5,
-                "over": "10.800"
-              },
-              {
-                "label": "Daniel Gafford (Rebounds)",
-                "hdp": 12.5,
-                "over": "15.400"
-              },
-              {
-                "label": "Daniel Gafford (Rebounds)",
-                "hdp": 13.5,
-                "over": "21.000"
-              },
-              {
-                "label": "Daniel Gafford (Rebounds)",
-                "hdp": 14.5,
-                "over": "28.000"
-              },
-              {
-                "label": "Daniel Gafford (Rebounds 1Q)",
-                "hdp": 1.5,
-                "over": "1.645"
-              },
-              {
-                "label": "Daniel Gafford (Rebounds 1Q)",
-                "hdp": 2.5,
-                "over": "2.950"
-              },
-              {
-                "label": "Daniel Gafford (Rebounds 1Q)",
-                "hdp": 3.5,
-                "over": "6.230"
-              },
-              {
-                "label": "Daniel Gafford (Rebs+Asts)",
-                "hdp": 4.5,
-                "over": "1.083"
-              },
-              {
-                "label": "Daniel Gafford (Rebs+Asts)",
-                "hdp": 7.5,
-                "over": "1.541"
-              },
-              {
-                "label": "Daniel Gafford (Rebs+Asts)",
-                "hdp": 8.5,
-                "over": "1.833"
-              },
-              {
-                "label": "Daniel Gafford (Rebs+Asts)",
-                "hdp": 9.5,
-                "over": "2.300"
-              },
-              {
-                "label": "Daniel Gafford (Rebs+Asts)",
-                "hdp": 11.5,
-                "over": "3.800"
-              },
-              {
-                "label": "Daniel Gafford (Rebs+Asts)",
-                "hdp": 14.5,
-                "over": "9.500"
-              },
-              {
-                "label": "Daniel Gafford (Rebs+Asts)",
-                "hdp": 17.5,
-                "over": "21.000"
-              },
-              {
-                "label": "De'Aaron Fox (3 Point FG)",
-                "hdp": 0.5,
-                "over": "1.397"
-              },
-              {
-                "label": "De'Aaron Fox (3 Point FG)",
-                "hdp": 1.5,
-                "over": "2.810",
-                "under": "1.412"
-              },
-              {
-                "label": "De'Aaron Fox (3 Point FG)",
-                "hdp": 2.5,
-                "over": "6.890"
-              },
-              {
-                "label": "De'Aaron Fox (3 Point FG)",
-                "hdp": 3.5,
-                "over": "17.000"
-              },
-              {
-                "label": "De'Aaron Fox (Assists)",
-                "hdp": 2.5,
-                "over": "1.081"
-              },
-              {
-                "label": "De'Aaron Fox (Assists)",
-                "hdp": 3.5,
-                "over": "1.229"
-              },
-              {
-                "label": "De'Aaron Fox (Assists)",
-                "hdp": 4.5,
-                "over": "1.513"
-              },
-              {
-                "label": "De'Aaron Fox (Assists)",
-                "hdp": 5.5,
-                "over": "2.000",
-                "under": "1.763"
-              },
-              {
-                "label": "De'Aaron Fox (Assists)",
-                "hdp": 6.5,
-                "over": "2.960"
-              },
-              {
-                "label": "De'Aaron Fox (Assists)",
-                "hdp": 7.5,
-                "over": "4.600"
-              },
-              {
-                "label": "De'Aaron Fox (Assists)",
-                "hdp": 8.5,
-                "over": "7.600"
-              },
-              {
-                "label": "De'Aaron Fox (Assists)",
-                "hdp": 9.5,
-                "over": "12.600"
-              },
-              {
-                "label": "De'Aaron Fox (Assists)",
-                "hdp": 10.5,
-                "over": "20.400"
-              },
-              {
-                "label": "De'Aaron Fox (Assists)",
-                "hdp": 11.5,
-                "over": "29.000"
-              },
-              {
-                "label": "De'Aaron Fox (Assists 1Q)",
-                "hdp": 1.5,
-                "over": "2.110"
-              },
-              {
-                "label": "De'Aaron Fox (Assists 1Q)",
-                "hdp": 2.5,
-                "over": "4.550"
-              },
-              {
-                "label": "De'Aaron Fox (Assists 1Q)",
-                "hdp": 3.5,
-                "over": "11.800"
-              },
-              {
-                "label": "De'Aaron Fox (Double+Double)",
-                "hdp": 0.5,
-                "over": "14.000"
-              },
-              {
-                "label": "De'Aaron Fox (Points)",
-                "hdp": 7.5,
-                "over": "1.141"
-              },
-              {
-                "label": "De'Aaron Fox (Points)",
-                "hdp": 9.5,
-                "over": "1.302"
-              },
-              {
-                "label": "De'Aaron Fox (Points)",
-                "hdp": 11.5,
-                "over": "1.578"
-              },
-              {
-                "label": "De'Aaron Fox (Points)",
-                "hdp": 12.5,
-                "over": "1.781",
-                "under": "2.010"
-              },
-              {
-                "label": "De'Aaron Fox (Points)",
-                "hdp": 14.5,
-                "over": "2.330"
-              },
-              {
-                "label": "De'Aaron Fox (Points)",
-                "hdp": 17.5,
-                "over": "3.930"
-              },
-              {
-                "label": "De'Aaron Fox (Points)",
-                "hdp": 19.5,
-                "over": "5.750"
-              },
-              {
-                "label": "De'Aaron Fox (Points)",
-                "hdp": 24.5,
-                "over": "16.200"
-              },
-              {
-                "label": "De'Aaron Fox (Points 1Q)",
-                "hdp": 1.5,
-                "over": "1.254"
-              },
-              {
-                "label": "De'Aaron Fox (Points 1Q)",
-                "hdp": 2.5,
-                "over": "1.741"
-              },
-              {
-                "label": "De'Aaron Fox (Points 1Q)",
-                "hdp": 3.5,
-                "over": "2.130"
-              },
-              {
-                "label": "De'Aaron Fox (Points 1Q)",
-                "hdp": 4.5,
-                "over": "2.940"
-              },
-              {
-                "label": "De'Aaron Fox (Points 1Q)",
-                "hdp": 5.5,
-                "over": "4.190"
-              },
-              {
-                "label": "De'Aaron Fox (Points 1Q)",
-                "hdp": 6.5,
-                "over": "5.980"
-              },
-              {
-                "label": "De'Aaron Fox (Points 1Q)",
-                "hdp": 7.5,
-                "over": "9.100"
-              },
-              {
-                "label": "De'Aaron Fox (Pts+Asts)",
-                "hdp": 9.5,
-                "over": "1.032"
-              },
-              {
-                "label": "De'Aaron Fox (Pts+Asts)",
-                "hdp": 14.5,
-                "over": "1.289"
-              },
-              {
-                "label": "De'Aaron Fox (Pts+Asts)",
-                "hdp": 18.5,
-                "over": "1.877",
-                "under": "1.870"
-              },
-              {
-                "label": "De'Aaron Fox (Pts+Asts)",
-                "hdp": 19.5,
-                "over": "2.110"
-              },
-              {
-                "label": "De'Aaron Fox (Pts+Asts)",
-                "hdp": 24.5,
-                "over": "4.670"
-              },
-              {
-                "label": "De'Aaron Fox (Pts+Asts)",
-                "hdp": 29.5,
-                "over": "11.800"
-              },
-              {
-                "label": "De'Aaron Fox (Pts+Asts)",
-                "hdp": 34.5,
-                "over": "25.000"
-              },
-              {
-                "label": "De'Aaron Fox (Pts+Rebs)",
-                "hdp": 9.5,
-                "over": "1.088"
-              },
-              {
-                "label": "De'Aaron Fox (Pts+Rebs)",
-                "hdp": 14.5,
-                "over": "1.498"
-              },
-              {
-                "label": "De'Aaron Fox (Pts+Rebs)",
-                "hdp": 16.5,
-                "over": "1.840",
-                "under": "1.901"
-              },
-              {
-                "label": "De'Aaron Fox (Pts+Rebs)",
-                "hdp": 19.5,
-                "over": "2.760"
-              },
-              {
-                "label": "De'Aaron Fox (Pts+Rebs)",
-                "hdp": 24.5,
-                "over": "6.470"
-              },
-              {
-                "label": "De'Aaron Fox (Pts+Rebs)",
-                "hdp": 29.5,
-                "over": "15.800"
-              },
-              {
-                "label": "De'Aaron Fox (Pts+Rebs+Asts)",
-                "hdp": 14.5,
-                "over": "1.100"
-              },
-              {
-                "label": "De'Aaron Fox (Pts+Rebs+Asts)",
-                "hdp": 19.5,
-                "over": "1.455"
-              },
-              {
-                "label": "De'Aaron Fox (Pts+Rebs+Asts)",
-                "hdp": 22.5,
-                "over": "1.952",
-                "under": "1.800"
-              },
-              {
-                "label": "De'Aaron Fox (Pts+Rebs+Asts)",
-                "hdp": 24.5,
-                "over": "2.490"
-              },
-              {
-                "label": "De'Aaron Fox (Pts+Rebs+Asts)",
-                "hdp": 29.5,
-                "over": "5.330"
-              },
-              {
-                "label": "De'Aaron Fox (Pts+Rebs+Asts)",
-                "hdp": 34.5,
-                "over": "12.800"
-              },
-              {
-                "label": "De'Aaron Fox (Pts+Rebs+Asts)",
-                "hdp": 39.5,
-                "over": "25.000"
-              },
-              {
-                "label": "De'Aaron Fox (Rebounds)",
-                "hdp": 2.5,
-                "over": "1.364"
-              },
-              {
-                "label": "De'Aaron Fox (Rebounds)",
-                "hdp": 3.5,
-                "over": "1.885",
-                "under": "1.855"
-              },
-              {
-                "label": "De'Aaron Fox (Rebounds)",
-                "hdp": 4.5,
-                "over": "2.930"
-              },
-              {
-                "label": "De'Aaron Fox (Rebounds)",
-                "hdp": 5.5,
-                "over": "5.000"
-              },
-              {
-                "label": "De'Aaron Fox (Rebounds)",
-                "hdp": 6.5,
-                "over": "8.900"
-              },
-              {
-                "label": "De'Aaron Fox (Rebounds)",
-                "hdp": 7.5,
-                "over": "15.400"
-              },
-              {
-                "label": "De'Aaron Fox (Rebounds)",
-                "hdp": 8.5,
-                "over": "25.000"
-              },
-              {
-                "label": "De'Aaron Fox (Rebs+Asts)",
-                "hdp": 4.5,
-                "over": "1.040"
-              },
-              {
-                "label": "De'Aaron Fox (Rebs+Asts)",
-                "hdp": 7.5,
-                "over": "1.417"
-              },
-              {
-                "label": "De'Aaron Fox (Rebs+Asts)",
-                "hdp": 8.5,
-                "over": "1.719",
-                "under": "2.060"
-              },
-              {
-                "label": "De'Aaron Fox (Rebs+Asts)",
-                "hdp": 9.5,
-                "over": "2.150"
-              },
-              {
-                "label": "De'Aaron Fox (Rebs+Asts)",
-                "hdp": 11.5,
-                "over": "3.900"
-              },
-              {
-                "label": "De'Aaron Fox (Rebs+Asts)",
-                "hdp": 14.5,
-                "over": "11.000"
-              },
-              {
-                "label": "De'Aaron Fox (Steals)",
-                "hdp": 0.5,
-                "over": "1.358"
-              },
-              {
-                "label": "De'Aaron Fox (Steals)",
-                "hdp": 1.5,
-                "over": "2.650"
-              },
-              {
-                "label": "De'Aaron Fox (Steals)",
-                "hdp": 2.5,
-                "over": "6.310"
-              },
-              {
-                "label": "De'Aaron Fox (Steals)",
-                "hdp": 3.5,
-                "over": "15.000"
-              },
-              {
-                "label": "Devin Vassell (3 Point FG)",
-                "hdp": 0.5,
-                "over": "1.135"
-              },
-              {
-                "label": "Devin Vassell (3 Point FG)",
-                "hdp": 1.5,
-                "over": "1.629",
-                "under": "2.200"
-              },
-              {
-                "label": "Devin Vassell (3 Point FG)",
-                "hdp": 2.5,
-                "over": "2.920"
-              },
-              {
-                "label": "Devin Vassell (3 Point FG)",
-                "hdp": 3.5,
-                "over": "6.030"
-              },
-              {
-                "label": "Devin Vassell (3 Point FG)",
-                "hdp": 4.5,
-                "over": "12.800"
-              },
-              {
-                "label": "Devin Vassell (3 Point FG)",
-                "hdp": 5.5,
-                "over": "24.000"
-              },
-              {
-                "label": "Devin Vassell (Assists)",
-                "hdp": 2.5,
-                "over": "1.654",
-                "under": "2.160"
-              },
-              {
-                "label": "Devin Vassell (Assists)",
-                "hdp": 3.5,
-                "over": "2.650"
-              },
-              {
-                "label": "Devin Vassell (Assists)",
-                "hdp": 4.5,
-                "over": "4.730"
-              },
-              {
-                "label": "Devin Vassell (Assists)",
-                "hdp": 5.5,
-                "over": "9.000"
-              },
-              {
-                "label": "Devin Vassell (Assists)",
-                "hdp": 6.5,
-                "over": "17.600"
-              },
-              {
-                "label": "Devin Vassell (Assists)",
-                "hdp": 7.5,
-                "over": "29.000"
-              },
-              {
-                "label": "Devin Vassell (Double+Double)",
-                "hdp": 0.5,
-                "over": "41.000"
-              },
-              {
-                "label": "Devin Vassell (Points)",
-                "hdp": 5.5,
-                "over": "1.127"
-              },
-              {
-                "label": "Devin Vassell (Points)",
-                "hdp": 7.5,
-                "over": "1.286"
-              },
-              {
-                "label": "Devin Vassell (Points)",
-                "hdp": 9.5,
-                "over": "1.571"
-              },
-              {
-                "label": "Devin Vassell (Points)",
-                "hdp": 10.5,
-                "over": "1.787",
-                "under": "1.990"
-              },
-              {
-                "label": "Devin Vassell (Points)",
-                "hdp": 11.5,
-                "over": "2.060"
-              },
-              {
-                "label": "Devin Vassell (Points)",
-                "hdp": 14.5,
-                "over": "3.400"
-              },
-              {
-                "label": "Devin Vassell (Points)",
-                "hdp": 17.5,
-                "over": "6.050"
-              },
-              {
-                "label": "Devin Vassell (Points)",
-                "hdp": 19.5,
-                "over": "9.300"
-              },
-              {
-                "label": "Devin Vassell (Points)",
-                "hdp": 24.5,
-                "over": "26.000"
-              },
-              {
-                "label": "Devin Vassell (Points 1Q)",
-                "hdp": 1.5,
-                "over": "1.370"
-              },
-              {
-                "label": "Devin Vassell (Points 1Q)",
-                "hdp": 2.5,
-                "over": "1.763"
-              },
-              {
-                "label": "Devin Vassell (Points 1Q)",
-                "hdp": 3.5,
-                "over": "2.550"
-              },
-              {
-                "label": "Devin Vassell (Points 1Q)",
-                "hdp": 4.5,
-                "over": "3.030"
-              },
-              {
-                "label": "Devin Vassell (Points 1Q)",
-                "hdp": 5.5,
-                "over": "4.600"
-              },
-              {
-                "label": "Devin Vassell (Points 1Q)",
-                "hdp": 6.5,
-                "over": "7.000"
-              },
-              {
-                "label": "Devin Vassell (Points 1Q)",
-                "hdp": 7.5,
-                "over": "9.400"
-              },
-              {
-                "label": "Devin Vassell (Pts+Asts)",
-                "hdp": 9.5,
-                "over": "1.214"
-              },
-              {
-                "label": "Devin Vassell (Pts+Asts)",
-                "hdp": 13.5,
-                "over": "1.781",
-                "under": "1.971"
-              },
-              {
-                "label": "Devin Vassell (Pts+Asts)",
-                "hdp": 14.5,
-                "over": "2.030"
-              },
-              {
-                "label": "Devin Vassell (Pts+Asts)",
-                "hdp": 19.5,
-                "over": "4.660"
-              },
-              {
-                "label": "Devin Vassell (Pts+Asts)",
-                "hdp": 24.5,
-                "over": "12.400"
-              },
-              {
-                "label": "Devin Vassell (Pts+Rebs)",
-                "hdp": 9.5,
-                "over": "1.149"
-              },
-              {
-                "label": "Devin Vassell (Pts+Rebs)",
-                "hdp": 14.5,
-                "over": "1.741"
-              },
-              {
-                "label": "Devin Vassell (Pts+Rebs)",
-                "hdp": 15.5,
-                "over": "1.971",
-                "under": "1.787"
-              },
-              {
-                "label": "Devin Vassell (Pts+Rebs)",
-                "hdp": 19.5,
-                "over": "3.640"
-              },
-              {
-                "label": "Devin Vassell (Pts+Rebs)",
-                "hdp": 24.5,
-                "over": "9.100"
-              },
-              {
-                "label": "Devin Vassell (Pts+Rebs)",
-                "hdp": 29.5,
-                "over": "22.000"
-              },
-              {
-                "label": "Devin Vassell (Pts+Rebs+Asts)",
-                "hdp": 9.5,
-                "over": "1.043"
-              },
-              {
-                "label": "Devin Vassell (Pts+Rebs+Asts)",
-                "hdp": 14.5,
-                "over": "1.326"
-              },
-              {
-                "label": "Devin Vassell (Pts+Rebs+Asts)",
-                "hdp": 18.5,
-                "over": "1.980",
-                "under": "1.775"
-              },
-              {
-                "label": "Devin Vassell (Pts+Rebs+Asts)",
-                "hdp": 19.5,
-                "over": "2.240"
-              },
-              {
-                "label": "Devin Vassell (Pts+Rebs+Asts)",
-                "hdp": 24.5,
-                "over": "4.980"
-              },
-              {
-                "label": "Devin Vassell (Pts+Rebs+Asts)",
-                "hdp": 29.5,
-                "over": "12.600"
-              },
-              {
-                "label": "Devin Vassell (Pts+Rebs+Asts)",
-                "hdp": 34.5,
-                "over": "26.000"
-              },
-              {
-                "label": "Devin Vassell (Rebounds)",
-                "hdp": 2.5,
-                "over": "1.251"
-              },
-              {
-                "label": "Devin Vassell (Rebounds)",
-                "hdp": 3.5,
-                "over": "1.641",
-                "under": "2.180"
-              },
-              {
-                "label": "Devin Vassell (Rebounds)",
-                "hdp": 4.5,
-                "over": "2.340"
-              },
-              {
-                "label": "Devin Vassell (Rebounds)",
-                "hdp": 5.5,
-                "over": "3.700"
-              },
-              {
-                "label": "Devin Vassell (Rebounds)",
-                "hdp": 6.5,
-                "over": "6.360"
-              },
-              {
-                "label": "Devin Vassell (Rebounds)",
-                "hdp": 7.5,
-                "over": "11.000"
-              },
-              {
-                "label": "Devin Vassell (Rebounds)",
-                "hdp": 8.5,
-                "over": "18.600"
-              },
-              {
-                "label": "Devin Vassell (Rebounds)",
-                "hdp": 9.5,
-                "over": "29.000"
-              },
-              {
-                "label": "Devin Vassell (Rebs+Asts)",
-                "hdp": 4.5,
-                "over": "1.174"
-              },
-              {
-                "label": "Devin Vassell (Rebs+Asts)",
-                "hdp": 6.5,
-                "over": "1.699",
-                "under": "2.090"
-              },
-              {
-                "label": "Devin Vassell (Rebs+Asts)",
-                "hdp": 7.5,
-                "over": "2.200"
-              },
-              {
-                "label": "Devin Vassell (Rebs+Asts)",
-                "hdp": 9.5,
-                "over": "4.500"
-              },
-              {
-                "label": "Devin Vassell (Rebs+Asts)",
-                "hdp": 11.5,
-                "over": "10.000"
-              },
-              {
-                "label": "Devin Vassell (Steals)",
-                "hdp": 0.5,
-                "over": "1.301"
-              },
-              {
-                "label": "Devin Vassell (Steals)",
-                "hdp": 1.5,
-                "over": "2.370"
-              },
-              {
-                "label": "Devin Vassell (Steals)",
-                "hdp": 2.5,
-                "over": "5.460"
-              },
-              {
-                "label": "Devin Vassell (Steals)",
-                "hdp": 3.5,
-                "over": "13.000"
-              },
-              {
-                "label": "Devin Vassell (Steals)",
-                "hdp": 4.5,
-                "over": "26.000"
-              },
-              {
-                "label": "Dylan Harper (3 Point FG)",
-                "hdp": 0.5,
-                "over": "1.372"
-              },
-              {
-                "label": "Dylan Harper (3 Point FG)",
-                "hdp": 1.5,
-                "over": "2.720",
-                "under": "1.435"
-              },
-              {
-                "label": "Dylan Harper (3 Point FG)",
-                "hdp": 2.5,
-                "over": "6.500"
-              },
-              {
-                "label": "Dylan Harper (3 Point FG)",
-                "hdp": 3.5,
-                "over": "15.800"
-              },
-              {
-                "label": "Dylan Harper (3 Point FG)",
-                "hdp": 4.5,
-                "over": "30.000"
-              },
-              {
-                "label": "Dylan Harper (Assists)",
-                "hdp": 2.5,
-                "over": "1.154"
-              },
-              {
-                "label": "Dylan Harper (Assists)",
-                "hdp": 3.5,
-                "over": "1.402"
-              },
-              {
-                "label": "Dylan Harper (Assists)",
-                "hdp": 4.5,
-                "over": "1.885",
-                "under": "1.862"
-              },
-              {
-                "label": "Dylan Harper (Assists)",
-                "hdp": 5.5,
-                "over": "2.760"
-              },
-              {
-                "label": "Dylan Harper (Assists)",
-                "hdp": 6.5,
-                "over": "4.440"
-              },
-              {
-                "label": "Dylan Harper (Assists)",
-                "hdp": 7.5,
-                "over": "7.300"
-              },
-              {
-                "label": "Dylan Harper (Assists)",
-                "hdp": 8.5,
-                "over": "12.800"
-              },
-              {
-                "label": "Dylan Harper (Assists)",
-                "hdp": 9.5,
-                "over": "21.000"
-              },
-              {
-                "label": "Dylan Harper (Assists 1Q)",
-                "hdp": 1.5,
-                "over": "2.400"
-              },
-              {
-                "label": "Dylan Harper (Assists 1Q)",
-                "hdp": 2.5,
-                "over": "5.630"
-              },
-              {
-                "label": "Dylan Harper (Double+Double)",
-                "hdp": 0.5,
-                "over": "10.800"
-              },
-              {
-                "label": "Dylan Harper (Points)",
-                "hdp": 9.5,
-                "over": "1.081"
-              },
-              {
-                "label": "Dylan Harper (Points)",
-                "hdp": 11.5,
-                "over": "1.178"
-              },
-              {
-                "label": "Dylan Harper (Points)",
-                "hdp": 14.5,
-                "over": "1.431"
-              },
-              {
-                "label": "Dylan Harper (Points)",
-                "hdp": 17.5,
-                "over": "1.893",
-                "under": "1.877"
-              },
-              {
-                "label": "Dylan Harper (Points)",
-                "hdp": 19.5,
-                "over": "2.410"
-              },
-              {
-                "label": "Dylan Harper (Points)",
-                "hdp": 24.5,
-                "over": "5.290"
-              },
-              {
-                "label": "Dylan Harper (Points)",
-                "hdp": 29.5,
-                "over": "13.400"
-              },
-              {
-                "label": "Dylan Harper (Points)",
-                "hdp": 34.5,
-                "over": "30.000"
-              },
-              {
-                "label": "Dylan Harper (Points 1Q)",
-                "hdp": 1.5,
-                "over": "1.114"
-              },
-              {
-                "label": "Dylan Harper (Points 1Q)",
-                "hdp": 2.5,
-                "over": "1.394"
-              },
-              {
-                "label": "Dylan Harper (Points 1Q)",
-                "hdp": 3.5,
-                "over": "1.532"
-              },
-              {
-                "label": "Dylan Harper (Points 1Q)",
-                "hdp": 4.5,
-                "over": "2.040"
-              },
-              {
-                "label": "Dylan Harper (Points 1Q)",
-                "hdp": 5.5,
-                "over": "2.530"
-              },
-              {
-                "label": "Dylan Harper (Points 1Q)",
-                "hdp": 6.5,
-                "over": "3.450"
-              },
-              {
-                "label": "Dylan Harper (Points 1Q)",
-                "hdp": 7.5,
-                "over": "4.680"
-              },
-              {
-                "label": "Dylan Harper (Points 1Q)",
-                "hdp": 8.5,
-                "over": "6.700"
-              },
-              {
-                "label": "Dylan Harper (Points 1Q)",
-                "hdp": 9.5,
-                "over": "9.500"
-              },
-              {
-                "label": "Dylan Harper (Pts+Asts)",
-                "hdp": 14.5,
-                "over": "1.118"
-              },
-              {
-                "label": "Dylan Harper (Pts+Asts)",
-                "hdp": 19.5,
-                "over": "1.476"
-              },
-              {
-                "label": "Dylan Harper (Pts+Asts)",
-                "hdp": 22.5,
-                "over": "1.917",
-                "under": "1.833"
-              },
-              {
-                "label": "Dylan Harper (Pts+Asts)",
-                "hdp": 24.5,
-                "over": "2.450"
-              },
-              {
-                "label": "Dylan Harper (Pts+Asts)",
-                "hdp": 29.5,
-                "over": "5.130"
-              },
-              {
-                "label": "Dylan Harper (Pts+Asts)",
-                "hdp": 34.5,
-                "over": "11.800"
-              },
-              {
-                "label": "Dylan Harper (Pts+Asts)",
-                "hdp": 39.5,
-                "over": "25.000"
-              },
-              {
-                "label": "Dylan Harper (Pts+Rebs)",
-                "hdp": 14.5,
-                "over": "1.111"
-              },
-              {
-                "label": "Dylan Harper (Pts+Rebs)",
-                "hdp": 19.5,
-                "over": "1.442"
-              },
-              {
-                "label": "Dylan Harper (Pts+Rebs)",
-                "hdp": 22.5,
-                "over": "1.855",
-                "under": "1.893"
-              },
-              {
-                "label": "Dylan Harper (Pts+Rebs)",
-                "hdp": 24.5,
-                "over": "2.280"
-              },
-              {
-                "label": "Dylan Harper (Pts+Rebs)",
-                "hdp": 29.5,
-                "over": "4.450"
-              },
-              {
-                "label": "Dylan Harper (Pts+Rebs)",
-                "hdp": 34.5,
-                "over": "9.800"
-              },
-              {
-                "label": "Dylan Harper (Pts+Rebs)",
-                "hdp": 39.5,
-                "over": "20.600"
-              },
-              {
-                "label": "Dylan Harper (Pts+Rebs+Asts)",
-                "hdp": 19.5,
-                "over": "1.149"
-              },
-              {
-                "label": "Dylan Harper (Pts+Rebs+Asts)",
-                "hdp": 24.5,
-                "over": "1.488"
-              },
-              {
-                "label": "Dylan Harper (Pts+Rebs+Asts)",
-                "hdp": 27.5,
-                "over": "1.917",
-                "under": "1.833"
-              },
-              {
-                "label": "Dylan Harper (Pts+Rebs+Asts)",
-                "hdp": 29.5,
-                "over": "2.330"
-              },
-              {
-                "label": "Dylan Harper (Pts+Rebs+Asts)",
-                "hdp": 34.5,
-                "over": "4.440"
-              },
-              {
-                "label": "Dylan Harper (Pts+Rebs+Asts)",
-                "hdp": 39.5,
-                "over": "9.600"
-              },
-              {
-                "label": "Dylan Harper (Pts+Rebs+Asts)",
-                "hdp": 44.5,
-                "over": "20.000"
-              },
-              {
-                "label": "Dylan Harper (Rebounds)",
-                "hdp": 2.5,
-                "over": "1.120"
-              },
-              {
-                "label": "Dylan Harper (Rebounds)",
-                "hdp": 3.5,
-                "over": "1.321"
-              },
-              {
-                "label": "Dylan Harper (Rebounds)",
-                "hdp": 4.5,
-                "over": "1.694",
-                "under": "2.090"
-              },
-              {
-                "label": "Dylan Harper (Rebounds)",
-                "hdp": 5.5,
-                "over": "2.330"
-              },
-              {
-                "label": "Dylan Harper (Rebounds)",
-                "hdp": 6.5,
-                "over": "3.440"
-              },
-              {
-                "label": "Dylan Harper (Rebounds)",
-                "hdp": 7.5,
-                "over": "5.400"
-              },
-              {
-                "label": "Dylan Harper (Rebounds)",
-                "hdp": 8.5,
-                "over": "8.500"
-              },
-              {
-                "label": "Dylan Harper (Rebounds)",
-                "hdp": 9.5,
-                "over": "13.400"
-              },
-              {
-                "label": "Dylan Harper (Rebounds)",
-                "hdp": 10.5,
-                "over": "20.600"
-              },
-              {
-                "label": "Dylan Harper (Rebounds)",
-                "hdp": 11.5,
-                "over": "29.000"
-              },
-              {
-                "label": "Dylan Harper (Rebounds 1Q)",
-                "hdp": 1.5,
-                "over": "2.260"
-              },
-              {
-                "label": "Dylan Harper (Rebounds 1Q)",
-                "hdp": 2.5,
-                "over": "5.030"
-              },
-              {
-                "label": "Dylan Harper (Rebounds 1Q)",
-                "hdp": 3.5,
-                "over": "13.000"
-              },
-              {
-                "label": "Dylan Harper (Rebs+Asts)",
-                "hdp": 4.5,
-                "over": "1.025"
-              },
-              {
-                "label": "Dylan Harper (Rebs+Asts)",
-                "hdp": 7.5,
-                "over": "1.303"
-              },
-              {
-                "label": "Dylan Harper (Rebs+Asts)",
-                "hdp": 9.5,
-                "over": "1.855",
-                "under": "1.893"
-              },
-              {
-                "label": "Dylan Harper (Rebs+Asts)",
-                "hdp": 11.5,
-                "over": "3.050"
-              },
-              {
-                "label": "Dylan Harper (Rebs+Asts)",
-                "hdp": 14.5,
-                "over": "8.000"
-              },
-              {
-                "label": "Dylan Harper (Rebs+Asts)",
-                "hdp": 17.5,
-                "over": "21.000"
-              },
-              {
-                "label": "Dylan Harper (Steals)",
-                "hdp": 0.5,
-                "over": "1.452"
-              },
-              {
-                "label": "Dylan Harper (Steals)",
-                "hdp": 1.5,
-                "over": "3.070"
-              },
-              {
-                "label": "Dylan Harper (Steals)",
-                "hdp": 2.5,
-                "over": "7.700"
-              },
-              {
-                "label": "Dylan Harper (Steals)",
-                "hdp": 3.5,
-                "over": "19.000"
-              },
-              {
-                "label": "Julian Champagnie (3 Point FG)",
-                "hdp": 0.5,
-                "over": "1.079"
-              },
-              {
-                "label": "Julian Champagnie (3 Point FG)",
-                "hdp": 1.5,
-                "over": "1.407"
-              },
-              {
-                "label": "Julian Champagnie (3 Point FG)",
-                "hdp": 2.5,
-                "over": "2.200",
-                "under": "1.633"
-              },
-              {
-                "label": "Julian Champagnie (3 Point FG)",
-                "hdp": 3.5,
-                "over": "4.020"
-              },
-              {
-                "label": "Julian Champagnie (3 Point FG)",
-                "hdp": 4.5,
-                "over": "7.900"
-              },
-              {
-                "label": "Julian Champagnie (3 Point FG)",
-                "hdp": 5.5,
-                "over": "15.400"
-              },
-              {
-                "label": "Julian Champagnie (3 Point FG)",
-                "hdp": 6.5,
-                "over": "27.000"
-              },
-              {
-                "label": "Julian Champagnie (Assists)",
-                "hdp": 1.5,
-                "over": "2.070",
-                "under": "1.709"
-              },
-              {
-                "label": "Julian Champagnie (Assists)",
-                "hdp": 2.5,
-                "over": "4.340"
-              },
-              {
-                "label": "Julian Champagnie (Assists)",
-                "hdp": 3.5,
-                "over": "10.000"
-              },
-              {
-                "label": "Julian Champagnie (Assists)",
-                "hdp": 4.5,
-                "over": "22.000"
-              },
-              {
-                "label": "Julian Champagnie (Double+Double)",
-                "hdp": 0.5,
-                "over": "27.000"
-              },
-              {
-                "label": "Julian Champagnie (Points)",
-                "hdp": 5.5,
-                "over": "1.244"
-              },
-              {
-                "label": "Julian Champagnie (Points)",
-                "hdp": 7.5,
-                "over": "1.493"
-              },
-              {
-                "label": "Julian Champagnie (Points)",
-                "hdp": 9.5,
-                "over": "1.980",
-                "under": "1.800"
-              },
-              {
-                "label": "Julian Champagnie (Points)",
-                "hdp": 11.5,
-                "over": "2.710"
-              },
-              {
-                "label": "Julian Champagnie (Points)",
-                "hdp": 14.5,
-                "over": "4.840"
-              },
-              {
-                "label": "Julian Champagnie (Points)",
-                "hdp": 17.5,
-                "over": "9.200"
-              },
-              {
-                "label": "Julian Champagnie (Points)",
-                "hdp": 19.5,
-                "over": "13.600"
-              },
-              {
-                "label": "Julian Champagnie (Pts+Asts)",
-                "hdp": 4.5,
-                "over": "1.077"
-              },
-              {
-                "label": "Julian Champagnie (Pts+Asts)",
-                "hdp": 9.5,
-                "over": "1.592"
-              },
-              {
-                "label": "Julian Champagnie (Pts+Asts)",
-                "hdp": 10.5,
-                "over": "1.806",
-                "under": "1.943"
-              },
-              {
-                "label": "Julian Champagnie (Pts+Asts)",
-                "hdp": 14.5,
-                "over": "3.400"
-              },
-              {
-                "label": "Julian Champagnie (Pts+Asts)",
-                "hdp": 19.5,
-                "over": "9.200"
-              },
-              {
-                "label": "Julian Champagnie (Pts+Asts)",
-                "hdp": 24.5,
-                "over": "22.000"
-              },
-              {
-                "label": "Julian Champagnie (Pts+Rebs)",
-                "hdp": 9.5,
-                "over": "1.226"
-              },
-              {
-                "label": "Julian Champagnie (Pts+Rebs)",
-                "hdp": 13.5,
-                "over": "1.775",
-                "under": "1.980"
-              },
-              {
-                "label": "Julian Champagnie (Pts+Rebs)",
-                "hdp": 14.5,
-                "over": "2.010"
-              },
-              {
-                "label": "Julian Champagnie (Pts+Rebs)",
-                "hdp": 19.5,
-                "over": "4.420"
-              },
-              {
-                "label": "Julian Champagnie (Pts+Rebs)",
-                "hdp": 24.5,
-                "over": "11.000"
-              },
-              {
-                "label": "Julian Champagnie (Pts+Rebs)",
-                "hdp": 29.5,
-                "over": "24.000"
-              },
-              {
-                "label": "Julian Champagnie (Pts+Rebs+Asts)",
-                "hdp": 9.5,
-                "over": "1.135"
-              },
-              {
-                "label": "Julian Champagnie (Pts+Rebs+Asts)",
-                "hdp": 14.5,
-                "over": "1.685"
-              },
-              {
-                "label": "Julian Champagnie (Pts+Rebs+Asts)",
-                "hdp": 15.5,
-                "over": "1.877",
-                "under": "1.862"
-              },
-              {
-                "label": "Julian Champagnie (Pts+Rebs+Asts)",
-                "hdp": 19.5,
-                "over": "3.330"
-              },
-              {
-                "label": "Julian Champagnie (Pts+Rebs+Asts)",
-                "hdp": 24.5,
-                "over": "7.800"
-              },
-              {
-                "label": "Julian Champagnie (Pts+Rebs+Asts)",
-                "hdp": 29.5,
-                "over": "18.600"
-              },
-              {
-                "label": "Julian Champagnie (Rebounds)",
-                "hdp": 2.5,
-                "over": "1.161"
-              },
-              {
-                "label": "Julian Champagnie (Rebounds)",
-                "hdp": 3.5,
-                "over": "1.417"
-              },
-              {
-                "label": "Julian Champagnie (Rebounds)",
-                "hdp": 4.5,
-                "over": "1.862",
-                "under": "1.877"
-              },
-              {
-                "label": "Julian Champagnie (Rebounds)",
-                "hdp": 5.5,
-                "over": "2.710"
-              },
-              {
-                "label": "Julian Champagnie (Rebounds)",
-                "hdp": 6.5,
-                "over": "4.170"
-              },
-              {
-                "label": "Julian Champagnie (Rebounds)",
-                "hdp": 7.5,
-                "over": "6.850"
-              },
-              {
-                "label": "Julian Champagnie (Rebounds)",
-                "hdp": 8.5,
-                "over": "11.400"
-              },
-              {
-                "label": "Julian Champagnie (Rebounds)",
-                "hdp": 9.5,
-                "over": "18.800"
-              },
-              {
-                "label": "Julian Champagnie (Rebounds)",
-                "hdp": 10.5,
-                "over": "27.000"
-              },
-              {
-                "label": "Julian Champagnie (Rebs+Asts)",
-                "hdp": 4.5,
-                "over": "1.323"
-              },
-              {
-                "label": "Julian Champagnie (Rebs+Asts)",
-                "hdp": 6.5,
-                "over": "2.160",
-                "under": "1.654"
-              },
-              {
-                "label": "Julian Champagnie (Rebs+Asts)",
-                "hdp": 7.5,
-                "over": "2.950"
-              },
-              {
-                "label": "Julian Champagnie (Rebs+Asts)",
-                "hdp": 9.5,
-                "over": "6.500"
-              },
-              {
-                "label": "Julian Champagnie (Rebs+Asts)",
-                "hdp": 11.5,
-                "over": "15.000"
-              },
-              {
-                "label": "Keldon Johnson (Double+Double)",
-                "hdp": 0.5,
-                "over": "32.000"
-              },
-              {
-                "label": "Keldon Johnson (Points)",
-                "hdp": 5.5,
-                "over": "1.422"
-              },
-              {
-                "label": "Keldon Johnson (Points)",
-                "hdp": 7.5,
-                "over": "1.901",
-                "under": "1.870"
-              },
-              {
-                "label": "Keldon Johnson (Points)",
-                "hdp": 9.5,
-                "over": "2.790"
-              },
-              {
-                "label": "Keldon Johnson (Points)",
-                "hdp": 11.5,
-                "over": "4.350"
-              },
-              {
-                "label": "Keldon Johnson (Points)",
-                "hdp": 14.5,
-                "over": "9.100"
-              },
-              {
-                "label": "Keldon Johnson (Points)",
-                "hdp": 17.5,
-                "over": "18.600"
-              },
-              {
-                "label": "Keldon Johnson (Points)",
-                "hdp": 19.5,
-                "over": "27.000"
-              },
-              {
-                "label": "Keldon Johnson (Pts+Rebs)",
-                "hdp": 4.5,
-                "over": "1.048"
-              },
-              {
-                "label": "Keldon Johnson (Pts+Rebs)",
-                "hdp": 9.5,
-                "over": "1.478"
-              },
-              {
-                "label": "Keldon Johnson (Pts+Rebs)",
-                "hdp": 11.5,
-                "over": "1.862",
-                "under": "1.877"
-              },
-              {
-                "label": "Keldon Johnson (Pts+Rebs)",
-                "hdp": 14.5,
-                "over": "2.960"
-              },
-              {
-                "label": "Keldon Johnson (Pts+Rebs)",
-                "hdp": 19.5,
-                "over": "7.600"
-              },
-              {
-                "label": "Keldon Johnson (Pts+Rebs)",
-                "hdp": 24.5,
-                "over": "19.800"
-              },
-              {
-                "label": "Keldon Johnson (Rebounds)",
-                "hdp": 2.5,
-                "over": "1.294"
-              },
-              {
-                "label": "Keldon Johnson (Rebounds)",
-                "hdp": 3.5,
-                "over": "1.667",
-                "under": "2.140"
-              },
-              {
-                "label": "Keldon Johnson (Rebounds)",
-                "hdp": 4.5,
-                "over": "2.320"
-              },
-              {
-                "label": "Keldon Johnson (Rebounds)",
-                "hdp": 5.5,
-                "over": "3.480"
-              },
-              {
-                "label": "Keldon Johnson (Rebounds)",
-                "hdp": 6.5,
-                "over": "5.460"
-              },
-              {
-                "label": "Keldon Johnson (Rebounds)",
-                "hdp": 7.5,
-                "over": "9.000"
-              },
-              {
-                "label": "Keldon Johnson (Rebounds)",
-                "hdp": 8.5,
-                "over": "14.600"
-              },
-              {
-                "label": "Keldon Johnson (Rebounds)",
-                "hdp": 9.5,
-                "over": "21.000"
-              },
-              {
-                "label": "Keldon Johnson (Rebounds)",
-                "hdp": 10.5,
-                "over": "29.000"
-              },
-              {
-                "label": "Kyrie Irving (3 Point FG)",
-                "hdp": 1.5,
-                "over": "1.172"
-              },
-              {
-                "label": "Kyrie Irving (3 Point FG)",
-                "hdp": 2.5,
-                "over": "1.532"
-              },
-              {
-                "label": "Kyrie Irving (3 Point FG)",
-                "hdp": 3.5,
-                "over": "2.250",
-                "under": "1.606"
-              },
-              {
-                "label": "Kyrie Irving (3 Point FG)",
-                "hdp": 4.5,
-                "over": "3.670"
-              },
-              {
-                "label": "Kyrie Irving (3 Point FG)",
-                "hdp": 5.5,
-                "over": "6.650"
-              },
-              {
-                "label": "Kyrie Irving (3 Point FG)",
-                "hdp": 6.5,
-                "over": "12.200"
-              },
-              {
-                "label": "Kyrie Irving (3 Point FG)",
-                "hdp": 7.5,
-                "over": "21.000"
-              },
-              {
-                "label": "Kyrie Irving (Assists)",
-                "hdp": 2.5,
-                "over": "1.125"
-              },
-              {
-                "label": "Kyrie Irving (Assists)",
-                "hdp": 3.5,
-                "over": "1.327"
-              },
-              {
-                "label": "Kyrie Irving (Assists)",
-                "hdp": 4.5,
-                "over": "1.709",
-                "under": "2.070"
-              },
-              {
-                "label": "Kyrie Irving (Assists)",
-                "hdp": 5.5,
-                "over": "2.420"
-              },
-              {
-                "label": "Kyrie Irving (Assists)",
-                "hdp": 6.5,
-                "over": "3.720"
-              },
-              {
-                "label": "Kyrie Irving (Assists)",
-                "hdp": 7.5,
-                "over": "6.050"
-              },
-              {
-                "label": "Kyrie Irving (Assists)",
-                "hdp": 8.5,
-                "over": "10.300"
-              },
-              {
-                "label": "Kyrie Irving (Assists)",
-                "hdp": 9.5,
-                "over": "17.400"
-              },
-              {
-                "label": "Kyrie Irving (Assists)",
-                "hdp": 10.5,
-                "over": "27.000"
-              },
-              {
-                "label": "Kyrie Irving (Assists 1Q)",
-                "hdp": 1.5,
-                "over": "2.250"
-              },
-              {
-                "label": "Kyrie Irving (Assists 1Q)",
-                "hdp": 2.5,
-                "over": "5.290"
-              },
-              {
-                "label": "Kyrie Irving (Assists 1Q)",
-                "hdp": 3.5,
-                "over": "14.600"
-              },
-              {
-                "label": "Kyrie Irving (Double+Double)",
-                "hdp": 0.5,
-                "over": "14.400"
-              },
-              {
-                "label": "Kyrie Irving (Points)",
-                "hdp": 14.5,
-                "over": "1.135"
-              },
-              {
-                "label": "Kyrie Irving (Points)",
-                "hdp": 17.5,
-                "over": "1.288"
-              },
-              {
-                "label": "Kyrie Irving (Points)",
-                "hdp": 19.5,
-                "over": "1.457"
-              },
-              {
-                "label": "Kyrie Irving (Points)",
-                "hdp": 22.5,
-                "over": "1.855",
-                "under": "1.917"
-              },
-              {
-                "label": "Kyrie Irving (Points)",
-                "hdp": 24.5,
-                "over": "2.250"
-              },
-              {
-                "label": "Kyrie Irving (Points)",
-                "hdp": 29.5,
-                "over": "4.120"
-              },
-              {
-                "label": "Kyrie Irving (Points)",
-                "hdp": 34.5,
-                "over": "8.500"
-              },
-              {
-                "label": "Kyrie Irving (Points)",
-                "hdp": 39.5,
-                "over": "18.600"
-              },
-              {
-                "label": "Kyrie Irving (Points 1Q)",
-                "hdp": 1.5,
-                "over": "1.065"
-              },
-              {
-                "label": "Kyrie Irving (Points 1Q)",
-                "hdp": 2.5,
-                "over": "1.187"
-              },
-              {
-                "label": "Kyrie Irving (Points 1Q)",
-                "hdp": 3.5,
-                "over": "1.316"
-              },
-              {
-                "label": "Kyrie Irving (Points 1Q)",
-                "hdp": 4.5,
-                "over": "1.493"
-              },
-              {
-                "label": "Kyrie Irving (Points 1Q)",
-                "hdp": 5.5,
-                "over": "1.806"
-              },
-              {
-                "label": "Kyrie Irving (Points 1Q)",
-                "hdp": 6.5,
-                "over": "2.160"
-              },
-              {
-                "label": "Kyrie Irving (Points 1Q)",
-                "hdp": 7.5,
-                "over": "2.680"
-              },
-              {
-                "label": "Kyrie Irving (Points 1Q)",
-                "hdp": 8.5,
-                "over": "3.460"
-              },
-              {
-                "label": "Kyrie Irving (Points 1Q)",
-                "hdp": 9.5,
-                "over": "4.450"
-              },
-              {
-                "label": "Kyrie Irving (Points 1Q)",
-                "hdp": 10.5,
-                "over": "5.820"
-              },
-              {
-                "label": "Kyrie Irving (Points 1Q)",
-                "hdp": 11.5,
-                "over": "7.800"
-              },
-              {
-                "label": "Kyrie Irving (Points 1Q)",
-                "hdp": 12.5,
-                "over": "10.700"
-              },
-              {
-                "label": "Kyrie Irving (Pts+Asts)",
-                "hdp": 14.5,
-                "over": "1.023"
-              },
-              {
-                "label": "Kyrie Irving (Pts+Asts)",
-                "hdp": 19.5,
-                "over": "1.145"
-              },
-              {
-                "label": "Kyrie Irving (Pts+Asts)",
-                "hdp": 24.5,
-                "over": "1.457"
-              },
-              {
-                "label": "Kyrie Irving (Pts+Asts)",
-                "hdp": 27.5,
-                "over": "1.833",
-                "under": "1.917"
-              },
-              {
-                "label": "Kyrie Irving (Pts+Asts)",
-                "hdp": 29.5,
-                "over": "2.190"
-              },
-              {
-                "label": "Kyrie Irving (Pts+Asts)",
-                "hdp": 34.5,
-                "over": "3.880"
-              },
-              {
-                "label": "Kyrie Irving (Pts+Asts)",
-                "hdp": 39.5,
-                "over": "7.800"
-              },
-              {
-                "label": "Kyrie Irving (Pts+Asts)",
-                "hdp": 44.5,
-                "over": "16.000"
-              },
-              {
-                "label": "Kyrie Irving (Pts+Asts)",
-                "hdp": 49.5,
-                "over": "27.000"
-              },
-              {
-                "label": "Kyrie Irving (Pts+Rebs)",
-                "hdp": 14.5,
-                "over": "1.040"
-              },
-              {
-                "label": "Kyrie Irving (Pts+Rebs)",
-                "hdp": 19.5,
-                "over": "1.194"
-              },
-              {
-                "label": "Kyrie Irving (Pts+Rebs)",
-                "hdp": 24.5,
-                "over": "1.559"
-              },
-              {
-                "label": "Kyrie Irving (Pts+Rebs)",
-                "hdp": 26.5,
-                "over": "1.813",
-                "under": "1.935"
-              },
-              {
-                "label": "Kyrie Irving (Pts+Rebs)",
-                "hdp": 29.5,
-                "over": "2.410"
-              },
-              {
-                "label": "Kyrie Irving (Pts+Rebs)",
-                "hdp": 34.5,
-                "over": "4.310"
-              },
-              {
-                "label": "Kyrie Irving (Pts+Rebs)",
-                "hdp": 39.5,
-                "over": "8.500"
-              },
-              {
-                "label": "Kyrie Irving (Pts+Rebs)",
-                "hdp": 44.5,
-                "over": "17.000"
-              },
-              {
-                "label": "Kyrie Irving (Pts+Rebs+Asts)",
-                "hdp": 19.5,
-                "over": "1.056"
-              },
-              {
-                "label": "Kyrie Irving (Pts+Rebs+Asts)",
-                "hdp": 24.5,
-                "over": "1.215"
-              },
-              {
-                "label": "Kyrie Irving (Pts+Rebs+Asts)",
-                "hdp": 29.5,
-                "over": "1.568"
-              },
-              {
-                "label": "Kyrie Irving (Pts+Rebs+Asts)",
-                "hdp": 31.5,
-                "over": "1.806",
-                "under": "1.943"
-              },
-              {
-                "label": "Kyrie Irving (Pts+Rebs+Asts)",
-                "hdp": 34.5,
-                "over": "2.360"
-              },
-              {
-                "label": "Kyrie Irving (Pts+Rebs+Asts)",
-                "hdp": 39.5,
-                "over": "4.070"
-              },
-              {
-                "label": "Kyrie Irving (Pts+Rebs+Asts)",
-                "hdp": 44.5,
-                "over": "8.000"
-              },
-              {
-                "label": "Kyrie Irving (Pts+Rebs+Asts)",
-                "hdp": 49.5,
-                "over": "15.800"
-              },
-              {
-                "label": "Kyrie Irving (Pts+Rebs+Asts)",
-                "hdp": 54.5,
-                "over": "26.000"
-              },
-              {
-                "label": "Kyrie Irving (Rebounds)",
-                "hdp": 2.5,
-                "over": "1.267"
-              },
-              {
-                "label": "Kyrie Irving (Rebounds)",
-                "hdp": 3.5,
-                "over": "1.654",
-                "under": "2.160"
-              },
-              {
-                "label": "Kyrie Irving (Rebounds)",
-                "hdp": 4.5,
-                "over": "2.360"
-              },
-              {
-                "label": "Kyrie Irving (Rebounds)",
-                "hdp": 5.5,
-                "over": "3.710"
-              },
-              {
-                "label": "Kyrie Irving (Rebounds)",
-                "hdp": 6.5,
-                "over": "6.140"
-              },
-              {
-                "label": "Kyrie Irving (Rebounds)",
-                "hdp": 7.5,
-                "over": "10.600"
-              },
-              {
-                "label": "Kyrie Irving (Rebounds)",
-                "hdp": 8.5,
-                "over": "18.400"
-              },
-              {
-                "label": "Kyrie Irving (Rebounds)",
-                "hdp": 9.5,
-                "over": "28.000"
-              },
-              {
-                "label": "Kyrie Irving (Rebs+Asts)",
-                "hdp": 4.5,
-                "over": "1.050"
-              },
-              {
-                "label": "Kyrie Irving (Rebs+Asts)",
-                "hdp": 7.5,
-                "over": "1.435"
-              },
-              {
-                "label": "Kyrie Irving (Rebs+Asts)",
-                "hdp": 8.5,
-                "over": "1.746",
-                "under": "2.020"
-              },
-              {
-                "label": "Kyrie Irving (Rebs+Asts)",
-                "hdp": 9.5,
-                "over": "2.150"
-              },
-              {
-                "label": "Kyrie Irving (Rebs+Asts)",
-                "hdp": 11.5,
-                "over": "3.900"
-              },
-              {
-                "label": "Kyrie Irving (Rebs+Asts)",
-                "hdp": 14.5,
-                "over": "11.000"
-              },
-              {
-                "label": "Kyrie Irving (Steals)",
-                "hdp": 0.5,
-                "over": "1.383"
-              },
-              {
-                "label": "Kyrie Irving (Steals)",
-                "hdp": 1.5,
-                "over": "2.750",
-                "under": "1.424"
-              },
-              {
-                "label": "Kyrie Irving (Steals)",
-                "hdp": 2.5,
-                "over": "6.670"
-              },
-              {
-                "label": "Kyrie Irving (Steals)",
-                "hdp": 3.5,
-                "over": "16.000"
-              },
-              {
-                "label": "Kyrie Irving (Steals+Blocks)",
-                "hdp": 1.5,
-                "over": "2.100"
-              },
-              {
-                "label": "Kyrie Irving (Steals+Blocks)",
-                "hdp": 2.5,
-                "over": "4.300"
-              },
-              {
-                "label": "Kyrie Irving (Steals+Blocks)",
-                "hdp": 3.5,
-                "over": "9.500"
-              },
-              {
-                "label": "Max Christie (3 Point FG)",
-                "hdp": 0.5,
-                "over": "1.277"
-              },
-              {
-                "label": "Max Christie (3 Point FG)",
-                "hdp": 1.5,
-                "over": "2.190"
-              },
-              {
-                "label": "Max Christie (3 Point FG)",
-                "hdp": 2.5,
-                "over": "4.490"
-              },
-              {
-                "label": "Max Christie (3 Point FG)",
-                "hdp": 3.5,
-                "over": "9.900"
-              },
-              {
-                "label": "Max Christie (3 Point FG)",
-                "hdp": 4.5,
-                "over": "21.000"
-              },
-              {
-                "label": "Max Christie (Points)",
-                "hdp": 5.5,
-                "over": "1.680"
-              },
-              {
-                "label": "Max Christie (Points)",
-                "hdp": 6.5,
-                "over": "2.020"
-              },
-              {
-                "label": "Max Christie (Points)",
-                "hdp": 7.5,
-                "over": "2.310"
-              },
-              {
-                "label": "Max Christie (Points)",
-                "hdp": 9.5,
-                "over": "3.510"
-              },
-              {
-                "label": "Max Christie (Points)",
-                "hdp": 11.5,
-                "over": "5.410"
-              },
-              {
-                "label": "Max Christie (Points)",
-                "hdp": 14.5,
-                "over": "11.000"
-              },
-              {
-                "label": "Max Christie (Points)",
-                "hdp": 17.5,
-                "over": "21.000"
-              },
-              {
-                "label": "Max Christie (Points)",
-                "hdp": 19.5,
-                "over": "30.000"
-              },
-              {
-                "label": "Morez Johnson (Double+Double)",
-                "hdp": 0.5,
-                "over": "37.000"
-              },
-              {
-                "label": "Morez Johnson (Points)",
-                "hdp": 5.5,
-                "over": "1.909",
-                "under": "1.862"
-              },
-              {
-                "label": "Morez Johnson (Points)",
-                "hdp": 7.5,
-                "over": "3.000"
-              },
-              {
-                "label": "Morez Johnson (Points)",
-                "hdp": 9.5,
-                "over": "5.070"
-              },
-              {
-                "label": "Morez Johnson (Points)",
-                "hdp": 11.5,
-                "over": "8.700"
-              },
-              {
-                "label": "Morez Johnson (Points)",
-                "hdp": 14.5,
-                "over": "20.000"
-              },
-              {
-                "label": "Morez Johnson (Pts+Rebs)",
-                "hdp": 4.5,
-                "over": "1.122"
-              },
-              {
-                "label": "Morez Johnson (Pts+Rebs)",
-                "hdp": 9.5,
-                "over": "1.893",
-                "under": "1.855"
-              },
-              {
-                "label": "Morez Johnson (Pts+Rebs)",
-                "hdp": 14.5,
-                "over": "4.650"
-              },
-              {
-                "label": "Morez Johnson (Pts+Rebs)",
-                "hdp": 19.5,
-                "over": "13.200"
-              },
-              {
-                "label": "Morez Johnson (Rebounds)",
-                "hdp": 2.5,
-                "over": "1.312"
-              },
-              {
-                "label": "Morez Johnson (Rebounds)",
-                "hdp": 3.5,
-                "over": "1.671",
-                "under": "2.130"
-              },
-              {
-                "label": "Morez Johnson (Rebounds)",
-                "hdp": 4.5,
-                "over": "2.310"
-              },
-              {
-                "label": "Morez Johnson (Rebounds)",
-                "hdp": 5.5,
-                "over": "3.400"
-              },
-              {
-                "label": "Morez Johnson (Rebounds)",
-                "hdp": 6.5,
-                "over": "5.180"
-              },
-              {
-                "label": "Morez Johnson (Rebounds)",
-                "hdp": 7.5,
-                "over": "8.100"
-              },
-              {
-                "label": "Morez Johnson (Rebounds)",
-                "hdp": 8.5,
-                "over": "12.600"
-              },
-              {
-                "label": "Morez Johnson (Rebounds)",
-                "hdp": 9.5,
-                "over": "19.400"
-              },
-              {
-                "label": "Morez Johnson (Rebounds)",
-                "hdp": 10.5,
-                "over": "27.000"
-              },
-              {
-                "label": "Naji Marshall (Assists)",
-                "hdp": 2.5,
-                "over": "1.709",
-                "under": "2.070"
-              },
-              {
-                "label": "Naji Marshall (Assists)",
-                "hdp": 3.5,
-                "over": "2.640"
-              },
-              {
-                "label": "Naji Marshall (Assists)",
-                "hdp": 4.5,
-                "over": "4.470"
-              },
-              {
-                "label": "Naji Marshall (Assists)",
-                "hdp": 5.5,
-                "over": "8.200"
-              },
-              {
-                "label": "Naji Marshall (Assists)",
-                "hdp": 6.5,
-                "over": "15.200"
-              },
-              {
-                "label": "Naji Marshall (Assists)",
-                "hdp": 7.5,
-                "over": "25.000"
-              },
-              {
-                "label": "Naji Marshall (Double+Double)",
-                "hdp": 0.5,
-                "over": "62.000"
-              },
-              {
-                "label": "Naji Marshall (Points)",
-                "hdp": 5.5,
-                "over": "1.133"
-              },
-              {
-                "label": "Naji Marshall (Points)",
-                "hdp": 7.5,
-                "over": "1.303"
-              },
-              {
-                "label": "Naji Marshall (Points)",
-                "hdp": 9.5,
-                "over": "1.585"
-              },
-              {
-                "label": "Naji Marshall (Points)",
-                "hdp": 10.5,
-                "over": "1.800",
-                "under": "1.980"
-              },
-              {
-                "label": "Naji Marshall (Points)",
-                "hdp": 11.5,
-                "over": "2.050"
-              },
-              {
-                "label": "Naji Marshall (Points)",
-                "hdp": 14.5,
-                "over": "3.290"
-              },
-              {
-                "label": "Naji Marshall (Points)",
-                "hdp": 17.5,
-                "over": "5.670"
-              },
-              {
-                "label": "Naji Marshall (Points)",
-                "hdp": 19.5,
-                "over": "8.500"
-              },
-              {
-                "label": "Naji Marshall (Points)",
-                "hdp": 24.5,
-                "over": "22.000"
-              },
-              {
-                "label": "Naji Marshall (Pts+Asts)",
-                "hdp": 9.5,
-                "over": "1.241"
-              },
-              {
-                "label": "Naji Marshall (Pts+Asts)",
-                "hdp": 13.5,
-                "over": "1.781",
-                "under": "1.971"
-              },
-              {
-                "label": "Naji Marshall (Pts+Asts)",
-                "hdp": 14.5,
-                "over": "2.020"
-              },
-              {
-                "label": "Naji Marshall (Pts+Asts)",
-                "hdp": 19.5,
-                "over": "4.290"
-              },
-              {
-                "label": "Naji Marshall (Pts+Asts)",
-                "hdp": 24.5,
-                "over": "10.500"
-              },
-              {
-                "label": "Naji Marshall (Pts+Asts)",
-                "hdp": 29.5,
-                "over": "23.000"
-              },
-              {
-                "label": "Naji Marshall (Pts+Rebs)",
-                "hdp": 9.5,
-                "over": "1.261"
-              },
-              {
-                "label": "Naji Marshall (Pts+Rebs)",
-                "hdp": 13.5,
-                "over": "1.813",
-                "under": "1.935"
-              },
-              {
-                "label": "Naji Marshall (Pts+Rebs)",
-                "hdp": 14.5,
-                "over": "2.050"
-              },
-              {
-                "label": "Naji Marshall (Pts+Rebs)",
-                "hdp": 19.5,
-                "over": "4.270"
-              },
-              {
-                "label": "Naji Marshall (Pts+Rebs)",
-                "hdp": 24.5,
-                "over": "10.300"
-              },
-              {
-                "label": "Naji Marshall (Pts+Rebs)",
-                "hdp": 29.5,
-                "over": "22.000"
-              },
-              {
-                "label": "Naji Marshall (Pts+Rebs+Asts)",
-                "hdp": 9.5,
-                "over": "1.108"
-              },
-              {
-                "label": "Naji Marshall (Pts+Rebs+Asts)",
-                "hdp": 14.5,
-                "over": "1.505"
-              },
-              {
-                "label": "Naji Marshall (Pts+Rebs+Asts)",
-                "hdp": 16.5,
-                "over": "1.826",
-                "under": "1.926"
-              },
-              {
-                "label": "Naji Marshall (Pts+Rebs+Asts)",
-                "hdp": 19.5,
-                "over": "2.600"
-              },
-              {
-                "label": "Naji Marshall (Pts+Rebs+Asts)",
-                "hdp": 24.5,
-                "over": "5.560"
-              },
-              {
-                "label": "Naji Marshall (Pts+Rebs+Asts)",
-                "hdp": 29.5,
-                "over": "12.600"
-              },
-              {
-                "label": "Naji Marshall (Pts+Rebs+Asts)",
-                "hdp": 34.5,
-                "over": "25.000"
-              },
-              {
-                "label": "Naji Marshall (Rebounds)",
-                "hdp": 2.5,
-                "over": "1.787",
-                "under": "1.962"
-              },
-              {
-                "label": "Naji Marshall (Rebounds)",
-                "hdp": 3.5,
-                "over": "2.820"
-              },
-              {
-                "label": "Naji Marshall (Rebounds)",
-                "hdp": 4.5,
-                "over": "4.870"
-              },
-              {
-                "label": "Naji Marshall (Rebounds)",
-                "hdp": 5.5,
-                "over": "8.800"
-              },
-              {
-                "label": "Naji Marshall (Rebounds)",
-                "hdp": 6.5,
-                "over": "15.800"
-              },
-              {
-                "label": "Naji Marshall (Rebounds)",
-                "hdp": 7.5,
-                "over": "26.000"
-              },
-              {
-                "label": "Naji Marshall (Rebs+Asts)",
-                "hdp": 5.5,
-                "over": "1.855",
-                "under": "1.893"
-              },
-              {
-                "label": "Naji Marshall (Steals)",
-                "hdp": 0.5,
-                "over": "1.474"
-              },
-              {
-                "label": "Naji Marshall (Steals)",
-                "hdp": 1.5,
-                "over": "3.110"
-              },
-              {
-                "label": "Naji Marshall (Steals)",
-                "hdp": 2.5,
-                "over": "8.000"
-              },
-              {
-                "label": "Naji Marshall (Steals)",
-                "hdp": 3.5,
-                "over": "18.600"
-              },
-              {
-                "label": "P.J. Washington (3 Point FG)",
-                "hdp": 0.5,
-                "over": "1.137"
-              },
-              {
-                "label": "P.J. Washington (3 Point FG)",
-                "hdp": 1.5,
-                "over": "1.629",
-                "under": "2.200"
-              },
-              {
-                "label": "P.J. Washington (3 Point FG)",
-                "hdp": 2.5,
-                "over": "2.810"
-              },
-              {
-                "label": "P.J. Washington (3 Point FG)",
-                "hdp": 3.5,
-                "over": "5.650"
-              },
-              {
-                "label": "P.J. Washington (3 Point FG)",
-                "hdp": 4.5,
-                "over": "11.600"
-              },
-              {
-                "label": "P.J. Washington (3 Point FG)",
-                "hdp": 5.5,
-                "over": "22.000"
-              },
-              {
-                "label": "P.J. Washington (Assists)",
-                "hdp": 1.5,
-                "over": "2.200",
-                "under": "1.629"
-              },
-              {
-                "label": "P.J. Washington (Assists)",
-                "hdp": 2.5,
-                "over": "4.710"
-              },
-              {
-                "label": "P.J. Washington (Assists)",
-                "hdp": 3.5,
-                "over": "11.000"
-              },
-              {
-                "label": "P.J. Washington (Assists)",
-                "hdp": 4.5,
-                "over": "25.000"
-              },
-              {
-                "label": "P.J. Washington (Double+Double)",
-                "hdp": 0.5,
-                "over": "6.870"
-              },
-              {
-                "label": "P.J. Washington (Points)",
-                "hdp": 5.5,
-                "over": "1.083"
-              },
-              {
-                "label": "P.J. Washington (Points)",
-                "hdp": 7.5,
-                "over": "1.198"
-              },
-              {
-                "label": "P.J. Washington (Points)",
-                "hdp": 9.5,
-                "over": "1.379"
-              },
-              {
-                "label": "P.J. Washington (Points)",
-                "hdp": 11.5,
-                "over": "1.680"
-              },
-              {
-                "label": "P.J. Washington (Points)",
-                "hdp": 12.5,
-                "over": "1.885",
-                "under": "1.885"
-              },
-              {
-                "label": "P.J. Washington (Points)",
-                "hdp": 14.5,
-                "over": "2.490"
-              },
-              {
-                "label": "P.J. Washington (Points)",
-                "hdp": 17.5,
-                "over": "4.050"
-              },
-              {
-                "label": "P.J. Washington (Points)",
-                "hdp": 19.5,
-                "over": "5.820"
-              },
-              {
-                "label": "P.J. Washington (Points)",
-                "hdp": 24.5,
-                "over": "15.200"
-              },
-              {
-                "label": "P.J. Washington (Points 1Q)",
-                "hdp": 1.5,
-                "over": "1.263"
-              },
-              {
-                "label": "P.J. Washington (Points 1Q)",
-                "hdp": 2.5,
-                "over": "1.610"
-              },
-              {
-                "label": "P.J. Washington (Points 1Q)",
-                "hdp": 3.5,
-                "over": "2.140"
-              },
-              {
-                "label": "P.J. Washington (Points 1Q)",
-                "hdp": 4.5,
-                "over": "2.580"
-              },
-              {
-                "label": "P.J. Washington (Points 1Q)",
-                "hdp": 5.5,
-                "over": "3.770"
-              },
-              {
-                "label": "P.J. Washington (Points 1Q)",
-                "hdp": 6.5,
-                "over": "5.390"
-              },
-              {
-                "label": "P.J. Washington (Points 1Q)",
-                "hdp": 7.5,
-                "over": "7.400"
-              },
-              {
-                "label": "P.J. Washington (Pts+Asts)",
-                "hdp": 9.5,
-                "over": "1.244"
-              },
-              {
-                "label": "P.J. Washington (Pts+Asts)",
-                "hdp": 13.5,
-                "over": "1.794",
-                "under": "1.962"
-              },
-              {
-                "label": "P.J. Washington (Pts+Asts)",
-                "hdp": 14.5,
-                "over": "2.010"
-              },
-              {
-                "label": "P.J. Washington (Pts+Asts)",
-                "hdp": 19.5,
-                "over": "4.260"
-              },
-              {
-                "label": "P.J. Washington (Pts+Asts)",
-                "hdp": 24.5,
-                "over": "10.400"
-              },
-              {
-                "label": "P.J. Washington (Pts+Asts)",
-                "hdp": 29.5,
-                "over": "23.000"
-              },
-              {
-                "label": "P.J. Washington (Pts+Rebs)",
-                "hdp": 9.5,
-                "over": "1.050"
-              },
-              {
-                "label": "P.J. Washington (Pts+Rebs)",
-                "hdp": 14.5,
-                "over": "1.301"
-              },
-              {
-                "label": "P.J. Washington (Pts+Rebs)",
-                "hdp": 18.5,
-                "over": "1.794",
-                "under": "1.952"
-              },
-              {
-                "label": "P.J. Washington (Pts+Rebs)",
-                "hdp": 19.5,
-                "over": "1.980"
-              },
-              {
-                "label": "P.J. Washington (Pts+Rebs)",
-                "hdp": 24.5,
-                "over": "3.740"
-              },
-              {
-                "label": "P.J. Washington (Pts+Rebs)",
-                "hdp": 29.5,
-                "over": "8.200"
-              },
-              {
-                "label": "P.J. Washington (Pts+Rebs)",
-                "hdp": 34.5,
-                "over": "17.200"
-              },
-              {
-                "label": "P.J. Washington (Pts+Rebs+Asts)",
-                "hdp": 9.5,
-                "over": "1.024"
-              },
-              {
-                "label": "P.J. Washington (Pts+Rebs+Asts)",
-                "hdp": 14.5,
-                "over": "1.210"
-              },
-              {
-                "label": "P.J. Washington (Pts+Rebs+Asts)",
-                "hdp": 19.5,
-                "over": "1.719"
-              },
-              {
-                "label": "P.J. Washington (Pts+Rebs+Asts)",
-                "hdp": 20.5,
-                "over": "1.893",
-                "under": "1.847"
-              },
-              {
-                "label": "P.J. Washington (Pts+Rebs+Asts)",
-                "hdp": 24.5,
-                "over": "3.010"
-              },
-              {
-                "label": "P.J. Washington (Pts+Rebs+Asts)",
-                "hdp": 29.5,
-                "over": "6.310"
-              },
-              {
-                "label": "P.J. Washington (Pts+Rebs+Asts)",
-                "hdp": 34.5,
-                "over": "13.800"
-              },
-              {
-                "label": "P.J. Washington (Pts+Rebs+Asts)",
-                "hdp": 39.5,
-                "over": "26.000"
-              },
-              {
-                "label": "P.J. Washington (Rebounds)",
-                "hdp": 2.5,
-                "over": "1.045"
-              },
-              {
-                "label": "P.J. Washington (Rebounds)",
-                "hdp": 3.5,
-                "over": "1.137"
-              },
-              {
-                "label": "P.J. Washington (Rebounds)",
-                "hdp": 4.5,
-                "over": "1.307"
-              },
-              {
-                "label": "P.J. Washington (Rebounds)",
-                "hdp": 5.5,
-                "over": "1.588"
-              },
-              {
-                "label": "P.J. Washington (Rebounds)",
-                "hdp": 6.5,
-                "over": "2.050",
-                "under": "1.725"
-              },
-              {
-                "label": "P.J. Washington (Rebounds)",
-                "hdp": 7.5,
-                "over": "2.760"
-              },
-              {
-                "label": "P.J. Washington (Rebounds)",
-                "hdp": 8.5,
-                "over": "3.940"
-              },
-              {
-                "label": "P.J. Washington (Rebounds)",
-                "hdp": 9.5,
-                "over": "5.920"
-              },
-              {
-                "label": "P.J. Washington (Rebounds)",
-                "hdp": 10.5,
-                "over": "9.000"
-              },
-              {
-                "label": "P.J. Washington (Rebounds)",
-                "hdp": 11.5,
-                "over": "14.000"
-              },
-              {
-                "label": "P.J. Washington (Rebounds)",
-                "hdp": 12.5,
-                "over": "20.600"
-              },
-              {
-                "label": "P.J. Washington (Rebounds)",
-                "hdp": 13.5,
-                "over": "28.000"
-              },
-              {
-                "label": "P.J. Washington (Rebounds 1Q)",
-                "hdp": 1.5,
-                "over": "1.833"
-              },
-              {
-                "label": "P.J. Washington (Rebounds 1Q)",
-                "hdp": 2.5,
-                "over": "3.540"
-              },
-              {
-                "label": "P.J. Washington (Rebounds 1Q)",
-                "hdp": 3.5,
-                "over": "8.200"
-              },
-              {
-                "label": "P.J. Washington (Rebs+Asts)",
-                "hdp": 4.5,
-                "over": "1.133"
-              },
-              {
-                "label": "P.J. Washington (Rebs+Asts)",
-                "hdp": 7.5,
-                "over": "1.826",
-                "under": "1.917"
-              },
-              {
-                "label": "P.J. Washington (Rebs+Asts)",
-                "hdp": 9.5,
-                "over": "3.100"
-              },
-              {
-                "label": "P.J. Washington (Rebs+Asts)",
-                "hdp": 11.5,
-                "over": "6.000"
-              },
-              {
-                "label": "P.J. Washington (Rebs+Asts)",
-                "hdp": 14.5,
-                "over": "17.000"
-              },
-              {
-                "label": "Stephon Castle (3 Point FG)",
-                "hdp": 0.5,
-                "over": "1.119"
-              },
-              {
-                "label": "Stephon Castle (3 Point FG)",
-                "hdp": 1.5,
-                "over": "1.559",
-                "under": "2.350"
-              },
-              {
-                "label": "Stephon Castle (3 Point FG)",
-                "hdp": 2.5,
-                "over": "2.600"
-              },
-              {
-                "label": "Stephon Castle (3 Point FG)",
-                "hdp": 3.5,
-                "over": "5.100"
-              },
-              {
-                "label": "Stephon Castle (3 Point FG)",
-                "hdp": 4.5,
-                "over": "10.500"
-              },
-              {
-                "label": "Stephon Castle (3 Point FG)",
-                "hdp": 5.5,
-                "over": "20.800"
-              },
-              {
-                "label": "Stephon Castle (Assists)",
-                "hdp": 2.5,
-                "over": "1.045"
-              },
-              {
-                "label": "Stephon Castle (Assists)",
-                "hdp": 3.5,
-                "over": "1.145"
-              },
-              {
-                "label": "Stephon Castle (Assists)",
-                "hdp": 4.5,
-                "over": "1.337"
-              },
-              {
-                "label": "Stephon Castle (Assists)",
-                "hdp": 5.5,
-                "over": "1.685",
-                "under": "2.110"
-              },
-              {
-                "label": "Stephon Castle (Assists)",
-                "hdp": 6.5,
-                "over": "2.270"
-              },
-              {
-                "label": "Stephon Castle (Assists)",
-                "hdp": 7.5,
-                "over": "3.340"
-              },
-              {
-                "label": "Stephon Castle (Assists)",
-                "hdp": 8.5,
-                "over": "5.220"
-              },
-              {
-                "label": "Stephon Castle (Assists)",
-                "hdp": 9.5,
-                "over": "8.500"
-              },
-              {
-                "label": "Stephon Castle (Assists)",
-                "hdp": 10.5,
-                "over": "13.800"
-              },
-              {
-                "label": "Stephon Castle (Assists)",
-                "hdp": 11.5,
-                "over": "22.000"
-              },
-              {
-                "label": "Stephon Castle (Assists 1Q)",
-                "hdp": 1.5,
-                "over": "1.690"
-              },
-              {
-                "label": "Stephon Castle (Assists 1Q)",
-                "hdp": 2.5,
-                "over": "3.170"
-              },
-              {
-                "label": "Stephon Castle (Assists 1Q)",
-                "hdp": 3.5,
-                "over": "7.200"
-              },
-              {
-                "label": "Stephon Castle (Double+Double)",
-                "hdp": 0.5,
-                "over": "5.670"
-              },
-              {
-                "label": "Stephon Castle (Points)",
-                "hdp": 7.5,
-                "over": "1.052"
-              },
-              {
-                "label": "Stephon Castle (Points)",
-                "hdp": 9.5,
-                "over": "1.127"
-              },
-              {
-                "label": "Stephon Castle (Points)",
-                "hdp": 11.5,
-                "over": "1.249"
-              },
-              {
-                "label": "Stephon Castle (Points)",
-                "hdp": 14.5,
-                "over": "1.546"
-              },
-              {
-                "label": "Stephon Castle (Points)",
-                "hdp": 16.5,
-                "over": "1.862",
-                "under": "1.909"
-              },
-              {
-                "label": "Stephon Castle (Points)",
-                "hdp": 17.5,
-                "over": "2.130"
-              },
-              {
-                "label": "Stephon Castle (Points)",
-                "hdp": 19.5,
-                "over": "2.760"
-              },
-              {
-                "label": "Stephon Castle (Points)",
-                "hdp": 24.5,
-                "over": "6.160"
-              },
-              {
-                "label": "Stephon Castle (Points)",
-                "hdp": 29.5,
-                "over": "15.000"
-              },
-              {
-                "label": "Stephon Castle (Points)",
-                "hdp": 34.5,
-                "over": "30.000"
-              },
-              {
-                "label": "Stephon Castle (Points 1Q)",
-                "hdp": 1.5,
-                "over": "1.143"
-              },
-              {
-                "label": "Stephon Castle (Points 1Q)",
-                "hdp": 2.5,
-                "over": "1.415"
-              },
-              {
-                "label": "Stephon Castle (Points 1Q)",
-                "hdp": 3.5,
-                "over": "1.629"
-              },
-              {
-                "label": "Stephon Castle (Points 1Q)",
-                "hdp": 4.5,
-                "over": "2.020"
-              },
-              {
-                "label": "Stephon Castle (Points 1Q)",
-                "hdp": 5.5,
-                "over": "2.670"
-              },
-              {
-                "label": "Stephon Castle (Points 1Q)",
-                "hdp": 6.5,
-                "over": "3.500"
-              },
-              {
-                "label": "Stephon Castle (Points 1Q)",
-                "hdp": 7.5,
-                "over": "4.790"
-              },
-              {
-                "label": "Stephon Castle (Points 1Q)",
-                "hdp": 8.5,
-                "over": "6.760"
-              },
-              {
-                "label": "Stephon Castle (Points 1Q)",
-                "hdp": 9.5,
-                "over": "9.400"
-              },
-              {
-                "label": "Stephon Castle (Pts+Asts)",
-                "hdp": 14.5,
-                "over": "1.105"
-              },
-              {
-                "label": "Stephon Castle (Pts+Asts)",
-                "hdp": 19.5,
-                "over": "1.427"
-              },
-              {
-                "label": "Stephon Castle (Pts+Asts)",
-                "hdp": 22.5,
-                "over": "1.833",
-                "under": "1.917"
-              },
-              {
-                "label": "Stephon Castle (Pts+Asts)",
-                "hdp": 24.5,
-                "over": "2.300"
-              },
-              {
-                "label": "Stephon Castle (Pts+Asts)",
-                "hdp": 29.5,
-                "over": "4.590"
-              },
-              {
-                "label": "Stephon Castle (Pts+Asts)",
-                "hdp": 34.5,
-                "over": "10.600"
-              },
-              {
-                "label": "Stephon Castle (Pts+Asts)",
-                "hdp": 39.5,
-                "over": "22.000"
-              },
-              {
-                "label": "Stephon Castle (Pts+Rebs)",
-                "hdp": 14.5,
-                "over": "1.135"
-              },
-              {
-                "label": "Stephon Castle (Pts+Rebs)",
-                "hdp": 19.5,
-                "over": "1.500"
-              },
-              {
-                "label": "Stephon Castle (Pts+Rebs)",
-                "hdp": 22.5,
-                "over": "1.943",
-                "under": "1.806"
-              },
-              {
-                "label": "Stephon Castle (Pts+Rebs)",
-                "hdp": 24.5,
-                "over": "2.420"
-              },
-              {
-                "label": "Stephon Castle (Pts+Rebs)",
-                "hdp": 29.5,
-                "over": "4.710"
-              },
-              {
-                "label": "Stephon Castle (Pts+Rebs)",
-                "hdp": 34.5,
-                "over": "10.600"
-              },
-              {
-                "label": "Stephon Castle (Pts+Rebs)",
-                "hdp": 39.5,
-                "over": "21.000"
-              },
-              {
-                "label": "Stephon Castle (Pts+Rebs+Asts)",
-                "hdp": 19.5,
-                "over": "1.119"
-              },
-              {
-                "label": "Stephon Castle (Pts+Rebs+Asts)",
-                "hdp": 24.5,
-                "over": "1.398"
-              },
-              {
-                "label": "Stephon Castle (Pts+Rebs+Asts)",
-                "hdp": 28.5,
-                "over": "1.901",
-                "under": "1.847"
-              },
-              {
-                "label": "Stephon Castle (Pts+Rebs+Asts)",
-                "hdp": 29.5,
-                "over": "2.080"
-              },
-              {
-                "label": "Stephon Castle (Pts+Rebs+Asts)",
-                "hdp": 34.5,
-                "over": "3.690"
-              },
-              {
-                "label": "Stephon Castle (Pts+Rebs+Asts)",
-                "hdp": 39.5,
-                "over": "7.800"
-              },
-              {
-                "label": "Stephon Castle (Pts+Rebs+Asts)",
-                "hdp": 44.5,
-                "over": "16.400"
-              },
-              {
-                "label": "Stephon Castle (Rebounds)",
-                "hdp": 2.5,
-                "over": "1.094"
-              },
-              {
-                "label": "Stephon Castle (Rebounds)",
-                "hdp": 3.5,
-                "over": "1.243"
-              },
-              {
-                "label": "Stephon Castle (Rebounds)",
-                "hdp": 4.5,
-                "over": "1.508"
-              },
-              {
-                "label": "Stephon Castle (Rebounds)",
-                "hdp": 5.5,
-                "over": "1.980",
-                "under": "1.775"
-              },
-              {
-                "label": "Stephon Castle (Rebounds)",
-                "hdp": 6.5,
-                "over": "2.710"
-              },
-              {
-                "label": "Stephon Castle (Rebounds)",
-                "hdp": 7.5,
-                "over": "4.000"
-              },
-              {
-                "label": "Stephon Castle (Rebounds)",
-                "hdp": 8.5,
-                "over": "6.050"
-              },
-              {
-                "label": "Stephon Castle (Rebounds)",
-                "hdp": 9.5,
-                "over": "9.500"
-              },
-              {
-                "label": "Stephon Castle (Rebounds)",
-                "hdp": 10.5,
-                "over": "14.800"
-              },
-              {
-                "label": "Stephon Castle (Rebounds)",
-                "hdp": 11.5,
-                "over": "22.000"
-              },
-              {
-                "label": "Stephon Castle (Rebounds)",
-                "hdp": 12.5,
-                "over": "30.000"
-              },
-              {
-                "label": "Stephon Castle (Rebounds 1Q)",
-                "hdp": 1.5,
-                "over": "2.030"
-              },
-              {
-                "label": "Stephon Castle (Rebounds 1Q)",
-                "hdp": 2.5,
-                "over": "4.080"
-              },
-              {
-                "label": "Stephon Castle (Rebounds 1Q)",
-                "hdp": 3.5,
-                "over": "9.600"
-              },
-              {
-                "label": "Stephon Castle (Rebs+Asts)",
-                "hdp": 7.5,
-                "over": "1.125"
-              },
-              {
-                "label": "Stephon Castle (Rebs+Asts)",
-                "hdp": 9.5,
-                "over": "1.377"
-              },
-              {
-                "label": "Stephon Castle (Rebs+Asts)",
-                "hdp": 11.5,
-                "over": "1.901",
-                "under": "1.840"
-              },
-              {
-                "label": "Stephon Castle (Rebs+Asts)",
-                "hdp": 14.5,
-                "over": "3.950"
-              },
-              {
-                "label": "Stephon Castle (Rebs+Asts)",
-                "hdp": 17.5,
-                "over": "10.000"
-              },
-              {
-                "label": "Stephon Castle (Rebs+Asts)",
-                "hdp": 19.5,
-                "over": "18.000"
-              },
-              {
-                "label": "Stephon Castle (Steals)",
-                "hdp": 0.5,
-                "over": "1.493"
-              },
-              {
-                "label": "Stephon Castle (Steals)",
-                "hdp": 1.5,
-                "over": "3.220"
-              },
-              {
-                "label": "Stephon Castle (Steals)",
-                "hdp": 2.5,
-                "over": "8.300"
-              },
-              {
-                "label": "Stephon Castle (Steals)",
-                "hdp": 3.5,
-                "over": "19.800"
-              },
-              {
-                "label": "Stephon Castle (Triple+Double)",
-                "hdp": 0.5,
-                "over": "40.000"
-              },
-              {
-                "label": "Victor Wembanyama (3 Point FG)",
-                "hdp": 0.5,
-                "over": "1.106"
-              },
-              {
-                "label": "Victor Wembanyama (3 Point FG)",
-                "hdp": 1.5,
-                "over": "1.541",
-                "under": "2.390"
-              },
-              {
-                "label": "Victor Wembanyama (3 Point FG)",
-                "hdp": 2.5,
-                "over": "2.580"
-              },
-              {
-                "label": "Victor Wembanyama (3 Point FG)",
-                "hdp": 3.5,
-                "over": "4.940"
-              },
-              {
-                "label": "Victor Wembanyama (3 Point FG)",
-                "hdp": 4.5,
-                "over": "10.300"
-              },
-              {
-                "label": "Victor Wembanyama (3 Point FG)",
-                "hdp": 5.5,
-                "over": "20.800"
-              },
-              {
-                "label": "Victor Wembanyama (Assists)",
-                "hdp": 2.5,
-                "over": "1.654",
-                "under": "2.160"
-              },
-              {
-                "label": "Victor Wembanyama (Assists)",
-                "hdp": 3.5,
-                "over": "2.610"
-              },
-              {
-                "label": "Victor Wembanyama (Assists)",
-                "hdp": 4.5,
-                "over": "4.670"
-              },
-              {
-                "label": "Victor Wembanyama (Assists)",
-                "hdp": 5.5,
-                "over": "9.100"
-              },
-              {
-                "label": "Victor Wembanyama (Assists)",
-                "hdp": 6.5,
-                "over": "17.200"
-              },
-              {
-                "label": "Victor Wembanyama (Assists)",
-                "hdp": 7.5,
-                "over": "28.000"
-              },
-              {
-                "label": "Victor Wembanyama (Blocks)",
-                "hdp": 1.5,
-                "over": "1.085"
-              },
-              {
-                "label": "Victor Wembanyama (Blocks)",
-                "hdp": 2.5,
-                "over": "1.310"
-              },
-              {
-                "label": "Victor Wembanyama (Blocks)",
-                "hdp": 3.5,
-                "over": "1.775",
-                "under": "1.971"
-              },
-              {
-                "label": "Victor Wembanyama (Blocks)",
-                "hdp": 4.5,
-                "over": "2.620"
-              },
-              {
-                "label": "Victor Wembanyama (Blocks)",
-                "hdp": 5.5,
-                "over": "4.300"
-              },
-              {
-                "label": "Victor Wembanyama (Blocks)",
-                "hdp": 6.5,
-                "over": "7.600"
-              },
-              {
-                "label": "Victor Wembanyama (Blocks)",
-                "hdp": 7.5,
-                "over": "12.800"
-              },
-              {
-                "label": "Victor Wembanyama (Blocks)",
-                "hdp": 8.5,
-                "over": "21.000"
-              },
-              {
-                "label": "Victor Wembanyama (Double+Double)",
-                "hdp": 0.5,
-                "over": "1.238"
-              },
-              {
-                "label": "Victor Wembanyama (Points)",
-                "hdp": 19.5,
-                "over": "1.085"
-              },
-              {
-                "label": "Victor Wembanyama (Points)",
-                "hdp": 24.5,
-                "over": "1.284"
-              },
-              {
-                "label": "Victor Wembanyama (Points)",
-                "hdp": 29.5,
-                "over": "1.775"
-              },
-              {
-                "label": "Victor Wembanyama (Points)",
-                "hdp": 30.5,
-                "over": "1.926",
-                "under": "1.847"
-              },
-              {
-                "label": "Victor Wembanyama (Points)",
-                "hdp": 34.5,
-                "over": "2.890"
-              },
-              {
-                "label": "Victor Wembanyama (Points)",
-                "hdp": 39.5,
-                "over": "5.570"
-              },
-              {
-                "label": "Victor Wembanyama (Points)",
-                "hdp": 44.5,
-                "over": "11.600"
-              },
-              {
-                "label": "Victor Wembanyama (Points)",
-                "hdp": 49.5,
-                "over": "25.000"
-              },
-              {
-                "label": "Victor Wembanyama (Points 1Q)",
-                "hdp": 2.5,
-                "over": "1.056"
-              },
-              {
-                "label": "Victor Wembanyama (Points 1Q)",
-                "hdp": 3.5,
-                "over": "1.077"
-              },
-              {
-                "label": "Victor Wembanyama (Points 1Q)",
-                "hdp": 4.5,
-                "over": "1.175"
-              },
-              {
-                "label": "Victor Wembanyama (Points 1Q)",
-                "hdp": 5.5,
-                "over": "1.252"
-              },
-              {
-                "label": "Victor Wembanyama (Points 1Q)",
-                "hdp": 6.5,
-                "over": "1.418"
-              },
-              {
-                "label": "Victor Wembanyama (Points 1Q)",
-                "hdp": 7.5,
-                "over": "1.588"
-              },
-              {
-                "label": "Victor Wembanyama (Points 1Q)",
-                "hdp": 8.5,
-                "over": "1.862"
-              },
-              {
-                "label": "Victor Wembanyama (Points 1Q)",
-                "hdp": 9.5,
-                "over": "2.220"
-              },
-              {
-                "label": "Victor Wembanyama (Points 1Q)",
-                "hdp": 10.5,
-                "over": "2.730"
-              },
-              {
-                "label": "Victor Wembanyama (Points 1Q)",
-                "hdp": 11.5,
-                "over": "3.440"
-              },
-              {
-                "label": "Victor Wembanyama (Points 1Q)",
-                "hdp": 12.5,
-                "over": "4.400"
-              },
-              {
-                "label": "Victor Wembanyama (Points 1Q)",
-                "hdp": 13.5,
-                "over": "5.810"
-              },
-              {
-                "label": "Victor Wembanyama (Points 1Q)",
-                "hdp": 14.5,
-                "over": "7.700"
-              },
-              {
-                "label": "Victor Wembanyama (Points 1Q)",
-                "hdp": 15.5,
-                "over": "10.600"
-              },
-              {
-                "label": "Victor Wembanyama (Pts+Asts)",
-                "hdp": 19.5,
-                "over": "1.030"
-              },
-              {
-                "label": "Victor Wembanyama (Pts+Asts)",
-                "hdp": 24.5,
-                "over": "1.152"
-              },
-              {
-                "label": "Victor Wembanyama (Pts+Asts)",
-                "hdp": 29.5,
-                "over": "1.435"
-              },
-              {
-                "label": "Victor Wembanyama (Pts+Asts)",
-                "hdp": 33.5,
-                "over": "1.901",
-                "under": "1.847"
-              },
-              {
-                "label": "Victor Wembanyama (Pts+Asts)",
-                "hdp": 34.5,
-                "over": "2.090"
-              },
-              {
-                "label": "Victor Wembanyama (Pts+Asts)",
-                "hdp": 39.5,
-                "over": "3.610"
-              },
-              {
-                "label": "Victor Wembanyama (Pts+Asts)",
-                "hdp": 44.5,
-                "over": "7.000"
-              },
-              {
-                "label": "Victor Wembanyama (Pts+Asts)",
-                "hdp": 49.5,
-                "over": "14.600"
-              },
-              {
-                "label": "Victor Wembanyama (Pts+Asts)",
-                "hdp": 54.5,
-                "over": "26.000"
-              },
-              {
-                "label": "Victor Wembanyama (Pts+Rebs)",
-                "hdp": 29.5,
-                "over": "1.074"
-              },
-              {
-                "label": "Victor Wembanyama (Pts+Rebs)",
-                "hdp": 34.5,
-                "over": "1.211"
-              },
-              {
-                "label": "Victor Wembanyama (Pts+Rebs)",
-                "hdp": 39.5,
-                "over": "1.510"
-              },
-              {
-                "label": "Victor Wembanyama (Pts+Rebs)",
-                "hdp": 43.5,
-                "over": "1.935",
-                "under": "1.813"
-              },
-              {
-                "label": "Victor Wembanyama (Pts+Rebs)",
-                "hdp": 44.5,
-                "over": "2.100"
-              },
-              {
-                "label": "Victor Wembanyama (Pts+Rebs)",
-                "hdp": 49.5,
-                "over": "3.310"
-              },
-              {
-                "label": "Victor Wembanyama (Pts+Rebs)",
-                "hdp": 54.5,
-                "over": "5.890"
-              },
-              {
-                "label": "Victor Wembanyama (Pts+Rebs)",
-                "hdp": 59.5,
-                "over": "11.200"
-              },
-              {
-                "label": "Victor Wembanyama (Pts+Rebs+Asts)",
-                "hdp": 29.5,
-                "over": "1.034"
-              },
-              {
-                "label": "Victor Wembanyama (Pts+Rebs+Asts)",
-                "hdp": 34.5,
-                "over": "1.118"
-              },
-              {
-                "label": "Victor Wembanyama (Pts+Rebs+Asts)",
-                "hdp": 39.5,
-                "over": "1.306"
-              },
-              {
-                "label": "Victor Wembanyama (Pts+Rebs+Asts)",
-                "hdp": 44.5,
-                "over": "1.685"
-              },
-              {
-                "label": "Victor Wembanyama (Pts+Rebs+Asts)",
-                "hdp": 46.5,
-                "over": "1.935",
-                "under": "1.813"
-              },
-              {
-                "label": "Victor Wembanyama (Pts+Rebs+Asts)",
-                "hdp": 49.5,
-                "over": "2.440"
-              },
-              {
-                "label": "Victor Wembanyama (Pts+Rebs+Asts)",
-                "hdp": 54.5,
-                "over": "4.030"
-              },
-              {
-                "label": "Victor Wembanyama (Pts+Rebs+Asts)",
-                "hdp": 59.5,
-                "over": "7.200"
-              },
-              {
-                "label": "Victor Wembanyama (Pts+Rebs+Asts)",
-                "hdp": 64.5,
-                "over": "13.600"
-              },
-              {
-                "label": "Victor Wembanyama (Pts+Rebs+Asts)",
-                "hdp": 69.5,
-                "over": "24.000"
-              },
-              {
-                "label": "Victor Wembanyama (Rebounds)",
-                "hdp": 6.5,
-                "over": "1.026"
-              },
-              {
-                "label": "Victor Wembanyama (Rebounds)",
-                "hdp": 7.5,
-                "over": "1.068"
-              },
-              {
-                "label": "Victor Wembanyama (Rebounds)",
-                "hdp": 8.5,
-                "over": "1.133"
-              },
-              {
-                "label": "Victor Wembanyama (Rebounds)",
-                "hdp": 9.5,
-                "over": "1.233"
-              },
-              {
-                "label": "Victor Wembanyama (Rebounds)",
-                "hdp": 10.5,
-                "over": "1.375"
-              },
-              {
-                "label": "Victor Wembanyama (Rebounds)",
-                "hdp": 11.5,
-                "over": "1.585"
-              },
-              {
-                "label": "Victor Wembanyama (Rebounds)",
-                "hdp": 12.5,
-                "over": "1.877",
-                "under": "1.862"
-              },
-              {
-                "label": "Victor Wembanyama (Rebounds)",
-                "hdp": 13.5,
-                "over": "2.320"
-              },
-              {
-                "label": "Victor Wembanyama (Rebounds)",
-                "hdp": 14.5,
-                "over": "2.920"
-              },
-              {
-                "label": "Victor Wembanyama (Rebounds)",
-                "hdp": 15.5,
-                "over": "3.770"
-              },
-              {
-                "label": "Victor Wembanyama (Rebounds)",
-                "hdp": 16.5,
-                "over": "5.000"
-              },
-              {
-                "label": "Victor Wembanyama (Rebounds)",
-                "hdp": 17.5,
-                "over": "6.890"
-              },
-              {
-                "label": "Victor Wembanyama (Rebounds)",
-                "hdp": 18.5,
-                "over": "9.600"
-              },
-              {
-                "label": "Victor Wembanyama (Rebounds)",
-                "hdp": 19.5,
-                "over": "13.200"
-              },
-              {
-                "label": "Victor Wembanyama (Rebounds 1Q)",
-                "hdp": 1.5,
-                "over": "1.122"
-              },
-              {
-                "label": "Victor Wembanyama (Rebounds 1Q)",
-                "hdp": 2.5,
-                "over": "1.383"
-              },
-              {
-                "label": "Victor Wembanyama (Rebounds 1Q)",
-                "hdp": 3.5,
-                "over": "1.926"
-              },
-              {
-                "label": "Victor Wembanyama (Rebounds 1Q)",
-                "hdp": 4.5,
-                "over": "3.000"
-              },
-              {
-                "label": "Victor Wembanyama (Rebounds 1Q)",
-                "hdp": 5.5,
-                "over": "5.210"
-              },
-              {
-                "label": "Victor Wembanyama (Rebounds 1Q)",
-                "hdp": 6.5,
-                "over": "9.500"
-              },
-              {
-                "label": "Victor Wembanyama (Rebs+Asts)",
-                "hdp": 9.5,
-                "over": "1.056"
-              },
-              {
-                "label": "Victor Wembanyama (Rebs+Asts)",
-                "hdp": 11.5,
-                "over": "1.174"
-              },
-              {
-                "label": "Victor Wembanyama (Rebs+Asts)",
-                "hdp": 14.5,
-                "over": "1.625"
-              },
-              {
-                "label": "Victor Wembanyama (Rebs+Asts)",
-                "hdp": 15.5,
-                "over": "1.877",
-                "under": "1.862"
-              },
-              {
-                "label": "Victor Wembanyama (Rebs+Asts)",
-                "hdp": 17.5,
-                "over": "2.750"
-              },
-              {
-                "label": "Victor Wembanyama (Rebs+Asts)",
-                "hdp": 19.5,
-                "over": "4.300"
-              },
-              {
-                "label": "Victor Wembanyama (Rebs+Asts)",
-                "hdp": 21.5,
-                "over": "7.500"
-              },
-              {
-                "label": "Victor Wembanyama (Rebs+Asts)",
-                "hdp": 24.5,
-                "over": "17.000"
-              },
-              {
-                "label": "Victor Wembanyama (Steals)",
-                "hdp": 0.5,
-                "over": "1.304"
-              },
-              {
-                "label": "Victor Wembanyama (Steals)",
-                "hdp": 1.5,
-                "over": "2.400",
-                "under": "1.532"
-              },
-              {
-                "label": "Victor Wembanyama (Steals)",
-                "hdp": 2.5,
-                "over": "5.430"
-              },
-              {
-                "label": "Victor Wembanyama (Steals)",
-                "hdp": 3.5,
-                "over": "13.400"
-              },
-              {
-                "label": "Victor Wembanyama (Steals)",
-                "hdp": 4.5,
-                "over": "25.000"
-              },
-              {
-                "label": "Victor Wembanyama (Steals+Blocks)",
-                "hdp": 2.5,
-                "over": "1.100"
-              },
-              {
-                "label": "Victor Wembanyama (Steals+Blocks)",
-                "hdp": 3.5,
-                "over": "1.286"
-              },
-              {
-                "label": "Victor Wembanyama (Steals+Blocks)",
-                "hdp": 4.5,
-                "over": "1.625",
-                "under": "2.200"
-              },
-              {
-                "label": "Victor Wembanyama (Steals+Blocks)",
-                "hdp": 5.5,
-                "over": "2.200"
-              },
-              {
-                "label": "Victor Wembanyama (Steals+Blocks)",
-                "hdp": 6.5,
-                "over": "3.250"
-              },
-              {
-                "label": "Victor Wembanyama (Steals+Blocks)",
-                "hdp": 7.5,
-                "over": "5.000"
-              },
-              {
-                "label": "Victor Wembanyama (Steals+Blocks)",
-                "hdp": 8.5,
-                "over": "8.000"
-              },
-              {
-                "label": "Victor Wembanyama (Triple+Double)",
-                "hdp": 0.5,
-                "over": "44.000"
-              },
-              {
-                "label": "Zaccharie Risacher (3 Point FG)",
-                "hdp": 0.5,
-                "over": "1.455",
-                "under": "2.650"
-              },
-              {
-                "label": "Zaccharie Risacher (3 Point FG)",
-                "hdp": 1.5,
-                "over": "3.030"
-              },
-              {
-                "label": "Zaccharie Risacher (3 Point FG)",
-                "hdp": 2.5,
-                "over": "7.400"
-              },
-              {
-                "label": "Zaccharie Risacher (3 Point FG)",
-                "hdp": 3.5,
-                "over": "18.200"
-              },
-              {
-                "label": "Zaccharie Risacher (Assists)",
-                "hdp": 1.5,
-                "over": "2.670"
-              },
-              {
-                "label": "Zaccharie Risacher (Assists)",
-                "hdp": 2.5,
-                "over": "6.300"
-              },
-              {
-                "label": "Zaccharie Risacher (Assists)",
-                "hdp": 3.5,
-                "over": "15.400"
-              },
-              {
-                "label": "Zaccharie Risacher (Assists)",
-                "hdp": 4.5,
-                "over": "30.000"
-              },
-              {
-                "label": "Zaccharie Risacher (Double+Double)",
-                "hdp": 0.5,
-                "over": "20.400"
-              },
-              {
-                "label": "Zaccharie Risacher (Points)",
-                "hdp": 5.5,
-                "over": "1.319"
-              },
-              {
-                "label": "Zaccharie Risacher (Points)",
-                "hdp": 7.5,
-                "over": "1.676"
-              },
-              {
-                "label": "Zaccharie Risacher (Points)",
-                "hdp": 8.5,
-                "over": "1.935",
-                "under": "1.840"
-              },
-              {
-                "label": "Zaccharie Risacher (Points)",
-                "hdp": 9.5,
-                "over": "2.300"
-              },
-              {
-                "label": "Zaccharie Risacher (Points)",
-                "hdp": 11.5,
-                "over": "3.350"
-              },
-              {
-                "label": "Zaccharie Risacher (Points)",
-                "hdp": 14.5,
-                "over": "6.440"
-              },
-              {
-                "label": "Zaccharie Risacher (Points)",
-                "hdp": 17.5,
-                "over": "13.000"
-              },
-              {
-                "label": "Zaccharie Risacher (Points)",
-                "hdp": 19.5,
-                "over": "19.800"
-              },
-              {
-                "label": "Zaccharie Risacher (Pts+Asts)",
-                "hdp": 4.5,
-                "over": "1.110"
-              },
-              {
-                "label": "Zaccharie Risacher (Pts+Asts)",
-                "hdp": 9.5,
-                "over": "1.847",
-                "under": "1.901"
-              },
-              {
-                "label": "Zaccharie Risacher (Pts+Asts)",
-                "hdp": 14.5,
-                "over": "4.610"
-              },
-              {
-                "label": "Zaccharie Risacher (Pts+Asts)",
-                "hdp": 19.5,
-                "over": "13.400"
-              },
-              {
-                "label": "Zaccharie Risacher (Pts+Rebs)",
-                "hdp": 9.5,
-                "over": "1.290"
-              },
-              {
-                "label": "Zaccharie Risacher (Pts+Rebs)",
-                "hdp": 13.5,
-                "over": "1.943",
-                "under": "1.806"
-              },
-              {
-                "label": "Zaccharie Risacher (Pts+Rebs)",
-                "hdp": 14.5,
-                "over": "2.220"
-              },
-              {
-                "label": "Zaccharie Risacher (Pts+Rebs)",
-                "hdp": 19.5,
-                "over": "5.040"
-              },
-              {
-                "label": "Zaccharie Risacher (Pts+Rebs)",
-                "hdp": 24.5,
-                "over": "12.800"
-              },
-              {
-                "label": "Zaccharie Risacher (Pts+Rebs)",
-                "hdp": 29.5,
-                "over": "27.000"
-              },
-              {
-                "label": "Zaccharie Risacher (Pts+Rebs+Asts)",
-                "hdp": 9.5,
-                "over": "1.188"
-              },
-              {
-                "label": "Zaccharie Risacher (Pts+Rebs+Asts)",
-                "hdp": 14.5,
-                "over": "1.885",
-                "under": "1.862"
-              },
-              {
-                "label": "Zaccharie Risacher (Pts+Rebs+Asts)",
-                "hdp": 19.5,
-                "over": "3.950"
-              },
-              {
-                "label": "Zaccharie Risacher (Pts+Rebs+Asts)",
-                "hdp": 24.5,
-                "over": "9.800"
-              },
-              {
-                "label": "Zaccharie Risacher (Pts+Rebs+Asts)",
-                "hdp": 29.5,
-                "over": "22.000"
-              },
-              {
-                "label": "Zaccharie Risacher (Rebounds)",
-                "hdp": 2.5,
-                "over": "1.159"
-              },
-              {
-                "label": "Zaccharie Risacher (Rebounds)",
-                "hdp": 3.5,
-                "over": "1.392"
-              },
-              {
-                "label": "Zaccharie Risacher (Rebounds)",
-                "hdp": 4.5,
-                "over": "1.787",
-                "under": "1.971"
-              },
-              {
-                "label": "Zaccharie Risacher (Rebounds)",
-                "hdp": 5.5,
-                "over": "2.480"
-              },
-              {
-                "label": "Zaccharie Risacher (Rebounds)",
-                "hdp": 6.5,
-                "over": "3.640"
-              },
-              {
-                "label": "Zaccharie Risacher (Rebounds)",
-                "hdp": 7.5,
-                "over": "5.580"
-              },
-              {
-                "label": "Zaccharie Risacher (Rebounds)",
-                "hdp": 8.5,
-                "over": "8.900"
-              },
-              {
-                "label": "Zaccharie Risacher (Rebounds)",
-                "hdp": 9.5,
-                "over": "14.200"
-              },
-              {
-                "label": "Zaccharie Risacher (Rebounds)",
-                "hdp": 10.5,
-                "over": "21.000"
-              },
-              {
-                "label": "Zaccharie Risacher (Rebounds)",
-                "hdp": 11.5,
-                "over": "29.000"
-              },
-              {
-                "label": "Zaccharie Risacher (Rebounds 1Q)",
-                "hdp": 1.5,
-                "over": "2.330"
-              },
-              {
-                "label": "Zaccharie Risacher (Rebounds 1Q)",
-                "hdp": 2.5,
-                "over": "5.160"
-              },
-              {
-                "label": "Zaccharie Risacher (Rebounds 1Q)",
-                "hdp": 3.5,
-                "over": "13.200"
-              },
-              {
-                "label": "Zaccharie Risacher (Rebs+Asts)",
-                "hdp": 5.5,
-                "over": "1.709",
-                "under": "2.070"
-              },
-              {
-                "label": "Zaccharie Risacher (Steals)",
-                "hdp": 0.5,
-                "over": "1.510"
-              },
-              {
-                "label": "Zaccharie Risacher (Steals)",
-                "hdp": 1.5,
-                "over": "3.380"
-              },
-              {
-                "label": "Zaccharie Risacher (Steals)",
-                "hdp": 2.5,
-                "over": "8.700"
-              },
-              {
-                "label": "Zaccharie Risacher (Steals)",
-                "hdp": 3.5,
-                "over": "20.000"
-              }
-            ]
-          }
-        },
-        "advanced": {
-          "blowout_risk": 0.11853559847642359,
-          "recommended_bet": 11.67402535182613,
-          "market_edge": 0.0446139824252878,
-          "latent_strength_A": -10.618255735009239,
-          "latent_strength_B": 11.701044463567804,
-          "form_state_A": 2,
-          "form_state_B": 2,
-          "entropy_A": 3.321928094887362
-        },
-        "halves": {
-          "h1_ptsA": 55.622425259014484,
-          "h1_ptsB": 60.91895426264029,
-          "h2_ptsA": 55.622425259014484,
-          "h2_ptsB": 60.91895426264029
-        },
-        "quarters": [
-          {
-            "q": 1,
-            "ptsA": 27.811212629507242,
-            "ptsB": 30.459477131320146
-          },
-          {
-            "q": 2,
-            "ptsA": 27.811212629507242,
-            "ptsB": 30.459477131320146
-          },
-          {
-            "q": 3,
-            "ptsA": 27.811212629507242,
-            "ptsB": 30.459477131320146
-          },
-          {
-            "q": 4,
-            "ptsA": 27.811212629507242,
-            "ptsB": 30.459477131320146
-          }
-        ],
-        "players": [
-          {
-            "player": "AJ Johnson",
-            "team": "DAL",
-            "proj_pts": 3.5364171792854786,
-            "proj_reb": 1.3942827430894411,
-            "proj_ast": 1.0955078695702753,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Anthony Davis",
-            "team": "DAL",
-            "proj_pts": 20.167135806195567,
-            "proj_reb": 11.85140331626025,
-            "proj_ast": 2.3901989881533274,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Brandon Williams",
-            "team": "DAL",
-            "proj_pts": 11.851776492740523,
-            "proj_reb": 3.6848901067363804,
-            "proj_ast": 3.186931984204437,
-            "status": "Questionable",
-            "injury": "Concussion",
-            "market_line": null
-          },
-          {
-            "player": "Caleb Martin",
-            "team": "DAL",
-            "proj_pts": 5.543572875636696,
-            "proj_reb": 2.3901989881533274,
-            "proj_ast": 0.6971413715447206,
-            "status": "Questionable",
-            "injury": "Foot",
-            "market_line": null
-          },
-          {
-            "player": "Cooper Flagg",
-            "team": "DAL",
-            "proj_pts": 18.35113779521113,
-            "proj_reb": 6.473455592915262,
-            "proj_ast": 5.875905845876931,
-            "status": "Active",
-            "injury": "",
-            "market_line": null,
-            "market_ast": 13.5,
-            "market_pts": 44.5,
-            "market_reb": 14.5
-          },
-          {
-            "player": "D'Angelo Russell",
-            "team": "DAL",
-            "proj_pts": 5.925888246370262,
-            "proj_reb": 1.3942827430894411,
-            "proj_ast": 2.3901989881533274,
-            "status": "Out",
-            "injury": "Not Injury Related",
-            "market_line": null
-          },
-          {
-            "player": "Daniel Gafford",
-            "team": "DAL",
-            "proj_pts": 12.042934178107304,
-            "proj_reb": 8.06692158501748,
-            "proj_ast": 1.3942827430894411,
-            "status": "Active",
-            "injury": "",
-            "market_line": null,
-            "market_ast": 6.5,
-            "market_pts": 19.5,
-            "market_reb": 14.5
-          },
-          {
-            "player": "Dereck Lively II",
-            "team": "DAL",
-            "proj_pts": 4.096236115002484,
-            "proj_reb": 5.264128723909114,
-            "proj_ast": 1.8495587408329321,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Dwight Powell",
-            "team": "DAL",
-            "proj_pts": 4.778942134169565,
-            "proj_reb": 4.979581225319433,
-            "proj_ast": 1.0955078695702753,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Jaden Hardy",
-            "team": "DAL",
-            "proj_pts": 8.888832369555391,
-            "proj_reb": 1.4938743675958297,
-            "proj_ast": 1.3942827430894411,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Jeremiah Robinson-Earl",
-            "team": "DAL",
-            "proj_pts": 3.5364171792854786,
-            "proj_reb": 3.7844817312427685,
-            "proj_ast": 0.6971413715447206,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "John Poulakidas",
-            "team": "DAL",
-            "proj_pts": 4.141749849613623,
-            "proj_reb": 3.319720816879622,
-            "proj_ast": 0.6639441633759243,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Khris Middleton",
-            "team": "DAL",
-            "proj_pts": 10.609251537856435,
-            "proj_reb": 3.2865236087108256,
-            "proj_ast": 2.3901989881533274,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Klay Thompson",
-            "team": "DAL",
-            "proj_pts": 12.138513020790695,
-            "proj_reb": 1.4938743675958297,
-            "proj_ast": 1.2946911185830525,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Marvin Bagley III",
-            "team": "DAL",
-            "proj_pts": 9.271147740288956,
-            "proj_reb": 7.768146711498315,
-            "proj_ast": 1.0955078695702753,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Max Christie",
-            "team": "DAL",
-            "proj_pts": 9.271147740288956,
-            "proj_reb": 3.0873403596980484,
-            "proj_ast": 1.2946911185830525,
-            "status": "Active",
-            "injury": "",
-            "market_line": null,
-            "market_pts": 19.5
-          },
-          {
-            "player": "Miles Kelly",
-            "team": "DAL",
-            "proj_pts": 2.962944123185131,
-            "proj_reb": 1.693057616608607,
-            "proj_ast": 0.9959162450638865,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Moussa Cisse",
-            "team": "DAL",
-            "proj_pts": 4.014311392702435,
-            "proj_reb": 5.776314221370542,
-            "proj_ast": 0.29877487351916593,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Naji Marshall",
-            "team": "DAL",
-            "proj_pts": 15.29261482934261,
-            "proj_reb": 4.4816231027874895,
-            "proj_ast": 4.083256604761934,
-            "status": "Active",
-            "injury": "",
-            "market_line": null,
-            "market_ast": 7.5,
-            "market_pts": 24.5,
-            "market_reb": 7.5
-          },
-          {
-            "player": "P.J. Washington",
-            "team": "DAL",
-            "proj_pts": 13.189880290308,
-            "proj_reb": 6.573047217421651,
-            "proj_ast": 1.8922408656213843,
-            "status": "Active",
-            "injury": "",
-            "market_line": null,
-            "market_ast": 4.5,
-            "market_pts": 24.5,
-            "market_reb": 13.5
-          },
-          {
-            "player": "Ryan Nembhard",
-            "team": "DAL",
-            "proj_pts": 4.492205606119391,
-            "proj_reb": 2.290607363646939,
-            "proj_ast": 3.983664980255546,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Tyler Smith",
-            "team": "DAL",
-            "proj_pts": 1.4336826402508696,
-            "proj_reb": 0.9959162450638865,
-            "proj_ast": 0.0,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Tyus Jones",
-            "team": "DAL",
-            "proj_pts": 2.962944123185131,
-            "proj_reb": 0.9959162450638865,
-            "proj_ast": 3.186931984204437,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Bismack Biyombo",
-            "team": "SAS",
-            "proj_pts": 0.8057328455349995,
-            "proj_reb": 1.1950994940766637,
-            "proj_ast": 0.1991832490127773,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Carter Bryant",
-            "team": "SAS",
-            "proj_pts": 6.8487291870474944,
-            "proj_reb": 3.6848901067363804,
-            "proj_ast": 0.896324620557498,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "David Jones Garcia",
-            "team": "SAS",
-            "proj_pts": 2.719348353680623,
-            "proj_reb": 1.1950994940766637,
-            "proj_ast": 1.5934659921022185,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "De'Aaron Fox",
-            "team": "SAS",
-            "proj_pts": 18.934721870072487,
-            "proj_reb": 3.6848901067363804,
-            "proj_ast": 6.871822090940817,
-            "status": "Active",
-            "injury": "",
-            "market_line": null,
-            "market_ast": 11.5,
-            "market_pts": 24.5,
-            "market_reb": 8.5
-          },
-          {
-            "player": "Devin Vassell",
-            "team": "SAS",
-            "proj_pts": 13.999608191170616,
-            "proj_reb": 4.182848229268323,
-            "proj_ast": 2.9877487351916594,
-            "status": "Active",
-            "injury": "",
-            "market_line": null,
-            "market_ast": 7.5,
-            "market_pts": 24.5,
-            "market_reb": 9.5
-          },
-          {
-            "player": "Dylan Harper",
-            "team": "SAS",
-            "proj_pts": 12.891725528559991,
-            "proj_reb": 3.186931984204437,
-            "proj_ast": 4.581214727293878,
-            "status": "Active",
-            "injury": "",
-            "market_line": null,
-            "market_ast": 9.5,
-            "market_pts": 34.5,
-            "market_reb": 11.5
-          },
-          {
-            "player": "Harrison Barnes",
-            "team": "SAS",
-            "proj_pts": 8.560911483809369,
-            "proj_reb": 2.7885654861788822,
-            "proj_ast": 1.693057616608607,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Harrison Ingram",
-            "team": "SAS",
-            "proj_pts": 1.8128989024537487,
-            "proj_reb": 0.5975497470383319,
-            "proj_ast": 0.1991832490127773,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Jeremy Sochan",
-            "team": "SAS",
-            "proj_pts": 1.0071660569187493,
-            "proj_reb": 0.9959162450638865,
-            "proj_ast": 0.29877487351916593,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Jordan McLaughlin",
-            "team": "SAS",
-            "proj_pts": 1.611465691069999,
-            "proj_reb": 0.5975497470383319,
-            "proj_ast": 0.6971413715447206,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Julian Champagnie",
-            "team": "SAS",
-            "proj_pts": 10.172377174879367,
-            "proj_reb": 5.6767225968641535,
-            "proj_ast": 1.3942827430894411,
-            "status": "Active",
-            "injury": "",
-            "market_line": null,
-            "market_ast": 4.5,
-            "market_pts": 19.5,
-            "market_reb": 10.5
-          },
-          {
-            "player": "Keldon Johnson",
-            "team": "SAS",
-            "proj_pts": 10.575243597646867,
-            "proj_reb": 4.680806351800267,
-            "proj_ast": 0.6971413715447206,
-            "status": "Active",
-            "injury": "",
-            "market_line": null,
-            "market_pts": 19.5,
-            "market_reb": 10.5
-          },
-          {
-            "player": "Kelly Olynyk",
-            "team": "SAS",
-            "proj_pts": 2.6186317479887484,
-            "proj_reb": 1.792649241114996,
-            "proj_ast": 0.896324620557498,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Lindy Waters III",
-            "team": "SAS",
-            "proj_pts": 2.820064959372498,
-            "proj_reb": 0.49795812253194327,
-            "proj_ast": 0.49795812253194327,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Luke Kornet",
-            "team": "SAS",
-            "proj_pts": 4.230097439058747,
-            "proj_reb": 4.4816231027874895,
-            "proj_ast": 1.4938743675958297,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Mason Plumlee",
-            "team": "SAS",
-            "proj_pts": 2.1150487195293737,
-            "proj_reb": 3.485706857723603,
-            "proj_ast": 1.3942827430894411,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Riley Minix",
-            "team": "SAS",
-            "proj_pts": 3.0214981707562476,
-            "proj_reb": 0.6639441633759243,
-            "proj_ast": 0.33197208168796216,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Stanley Umude",
-            "team": "SAS",
-            "proj_pts": 1.0071660569187493,
-            "proj_reb": 0.0,
-            "proj_ast": 0.49795812253194327,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Stephon Castle",
-            "team": "SAS",
-            "proj_pts": 15.812507093624363,
-            "proj_reb": 5.477539347851376,
-            "proj_ast": 8.465288083043035,
-            "status": "Active",
-            "injury": "",
-            "market_line": null,
-            "market_ast": 11.5,
-            "market_pts": 34.5,
-            "market_reb": 12.5
-          },
-          {
-            "player": "Victor Wembanyama",
-            "team": "SAS",
-            "proj_pts": 25.27986802866061,
-            "proj_reb": 10.656303822183585,
-            "proj_ast": 3.186931984204437,
-            "status": "Active",
-            "injury": "",
-            "market_line": null,
-            "market_ast": 7.5,
-            "market_pts": 49.5,
-            "market_reb": 19.5
-          }
-        ],
-        "factors": {
-          "teamA": {
-            "efg": 0.497388539687562,
-            "tov": 0.13356192073100265,
-            "orb": 0.2487507709873089,
-            "ftr": 0.2672389993155808,
-            "sos": 5.670759128668195,
-            "rest": 264,
-            "is_b2b": 0,
-            "ml_influence": {
-              "roll_efg_pct_10": -0.01032595235413325,
-              "roll_tov_pct_10": -0.01331490120281515,
-              "roll_orb_pct_10": 0.002388292001333241,
-              "roll_ft_rate_10": -0.004080603138977636,
-              "p_tov": -0.0012746137063653863
-            }
-          },
-          "teamB": {
-            "efg": 0.5857406442859878,
-            "tov": 0.11148269222701508,
-            "orb": 0.24598345442841113,
-            "ftr": 0.2610124461852198,
-            "sos": 3.510138994177261,
-            "rest": 263,
-            "is_b2b": 0
-          }
-        },
-        "margins": {
-          "1-5": 0.04522729881056148,
-          "6-10": 0.019572168824476936,
-          "11+": 0.033743964057356884
-        },
-        "formA": [
-          {
-            "date": "2026-03-01",
-            "opponent": "OKC",
-            "result": "L",
-            "score": "87-100",
-            "quarters": [
-              21,
-              21,
-              21,
-              21
-            ],
-            "halves": [
-              42,
-              42
-            ]
-          },
-          {
-            "date": "2026-03-03",
-            "opponent": "CHA",
-            "result": "L",
-            "score": "90-117",
-            "quarters": [
-              22,
-              22,
-              22,
-              22
-            ],
-            "halves": [
-              44,
-              44
-            ]
-          },
-          {
-            "date": "2026-03-05",
-            "opponent": "ORL",
-            "result": "L",
-            "score": "114-115",
-            "quarters": [
-              28,
-              28,
-              28,
-              28
-            ],
-            "halves": [
-              56,
-              56
-            ]
-          },
-          {
-            "date": "2026-03-06",
-            "opponent": "BOS",
-            "result": "L",
-            "score": "100-120",
-            "quarters": [
-              25,
-              25,
-              25,
-              25
-            ],
-            "halves": [
-              50,
-              50
-            ]
-          },
-          {
-            "date": "2026-03-08",
-            "opponent": "TOR",
-            "result": "L",
-            "score": "92-122",
-            "quarters": [
-              23,
-              23,
-              23,
-              23
-            ],
-            "halves": [
-              46,
-              46
-            ]
-          },
-          {
-            "date": "2026-03-10",
-            "opponent": "ATL",
-            "result": "L",
-            "score": "112-124",
-            "quarters": [
-              28,
-              28,
-              28,
-              28
-            ],
-            "halves": [
-              56,
-              56
-            ]
-          },
-          {
-            "date": "2026-03-12",
-            "opponent": "MEM",
-            "result": "W",
-            "score": "120-112",
-            "quarters": [
-              30,
-              30,
-              30,
-              30
-            ],
-            "halves": [
-              60,
-              60
-            ]
-          },
-          {
-            "date": "2026-03-13",
-            "opponent": "CLE",
-            "result": "L",
-            "score": "105-138",
-            "quarters": [
-              26,
-              26,
-              26,
-              26
-            ],
-            "halves": [
-              52,
-              52
-            ]
-          },
-          {
-            "date": "2026-03-15",
-            "opponent": "CLE",
-            "result": "W",
-            "score": "130-120",
-            "quarters": [
-              32,
-              32,
-              32,
-              32
-            ],
-            "halves": [
-              64,
-              64
-            ]
-          },
-          {
-            "date": "2026-03-16",
-            "opponent": "NOP",
-            "result": "L",
-            "score": "111-129",
-            "quarters": [
-              27,
-              27,
-              27,
-              27
-            ],
-            "halves": [
-              54,
-              54
-            ]
-          }
-        ],
-        "formB": [
-          {
-            "date": "2026-03-01",
-            "opponent": "NYK",
-            "result": "L",
-            "score": "89-114",
-            "quarters": [
-              22,
-              22,
-              22,
-              22
-            ],
-            "halves": [
-              44,
-              44
-            ]
-          },
-          {
-            "date": "2026-03-03",
-            "opponent": "PHI",
-            "result": "W",
-            "score": "131-91",
-            "quarters": [
-              32,
-              32,
-              32,
-              32
-            ],
-            "halves": [
-              64,
-              64
-            ]
-          },
-          {
-            "date": "2026-03-05",
-            "opponent": "DET",
-            "result": "W",
-            "score": "121-106",
-            "quarters": [
-              30,
-              30,
-              30,
-              30
-            ],
-            "halves": [
-              60,
-              60
-            ]
-          },
-          {
-            "date": "2026-03-06",
-            "opponent": "LAC",
-            "result": "W",
-            "score": "116-112",
-            "quarters": [
-              29,
-              29,
-              29,
-              29
-            ],
-            "halves": [
-              58,
-              58
-            ]
-          },
-          {
-            "date": "2026-03-08",
-            "opponent": "HOU",
-            "result": "W",
-            "score": "145-120",
-            "quarters": [
-              36,
-              36,
-              36,
-              36
-            ],
-            "halves": [
-              72,
-              72
-            ]
-          },
-          {
-            "date": "2026-03-10",
-            "opponent": "BOS",
-            "result": "W",
-            "score": "125-116",
-            "quarters": [
-              31,
-              31,
-              31,
-              31
-            ],
-            "halves": [
-              62,
-              62
-            ]
-          },
-          {
-            "date": "2026-03-12",
-            "opponent": "DEN",
-            "result": "L",
-            "score": "131-136",
-            "quarters": [
-              32,
-              32,
-              32,
-              32
-            ],
-            "halves": [
-              64,
-              64
-            ]
-          },
-          {
-            "date": "2026-03-14",
-            "opponent": "CHA",
-            "result": "W",
-            "score": "115-102",
-            "quarters": [
-              28,
-              28,
-              28,
-              28
-            ],
-            "halves": [
-              56,
-              56
-            ]
-          },
-          {
-            "date": "2026-03-16",
-            "opponent": "LAC",
-            "result": "W",
-            "score": "119-115",
-            "quarters": [
-              29,
-              29,
-              29,
-              29
-            ],
-            "halves": [
-              58,
-              58
-            ]
-          },
-          {
-            "date": "2026-03-17",
-            "opponent": "SAC",
-            "result": "W",
-            "score": "132-104",
-            "quarters": [
-              33,
-              33,
-              33,
-              33
-            ],
-            "halves": [
-              66,
-              66
-            ]
-          }
-        ],
-        "shap_explanation": {
-          "adj_ortg_10": -0.028917961782905975,
-          "adj_drtg_10": -0.034675829635524735,
-          "adj_pace_10": -0.00040997009626266847,
-          "net_rating": -0.0015729686428802125,
-          "roll_efg_pct_10": -0.01032595235413325,
-          "roll_tov_pct_10": -0.01331490120281515,
-          "roll_orb_pct_10": 0.002388292001333241,
-          "roll_ft_rate_10": -0.004080603138977636,
-          "sos_10": -0.0032779641348550824,
-          "is_b2b": 0.0003588759589254664,
-          "p_pts": 0.009430994712376446,
-          "p_reb": 0.03165419113542249,
-          "p_ast": 0.01302996548958376,
-          "p_stl": 0.001931240594432495,
-          "p_blk": 0.006152298918950691,
-          "p_tov": -0.0012746137063653863,
-          "p_pf": -0.0013163058138518835,
-          "p_pm": -6.242447233631765e-05,
-          "p_usage": 0.004844357141125358,
-          "p_eff": 0.0005371912021001179,
-          "opp_adj_ortg_10": -0.03539219633216448,
-          "opp_adj_drtg_10": -0.03811599230275213,
-          "opp_sos_10": 0.0015991683648748278,
-          "opp_is_b2b": -0.0012766278234947492
-        },
-        "match_id": "odds_77258500",
-        "time": "TBD"
-      },
-      "ml_prob_A": 0.42185216696819655,
-      "mc_win_A": 0.2178,
-      "shap_explanation": {
-        "adj_ortg_10": -0.028917961782905975,
-        "adj_drtg_10": -0.034675829635524735,
-        "adj_pace_10": -0.00040997009626266847,
-        "net_rating": -0.0015729686428802125,
-        "roll_efg_pct_10": -0.01032595235413325,
-        "roll_tov_pct_10": -0.01331490120281515,
-        "roll_orb_pct_10": 0.002388292001333241,
-        "roll_ft_rate_10": -0.004080603138977636,
-        "sos_10": -0.0032779641348550824,
-        "is_b2b": 0.0003588759589254664,
-        "p_pts": 0.009430994712376446,
-        "p_reb": 0.03165419113542249,
-        "p_ast": 0.01302996548958376,
-        "p_stl": 0.001931240594432495,
-        "p_blk": 0.006152298918950691,
-        "p_tov": -0.0012746137063653863,
-        "p_pf": -0.0013163058138518835,
-        "p_pm": -6.242447233631765e-05,
-        "p_usage": 0.004844357141125358,
-        "p_eff": 0.0005371912021001179,
-        "opp_adj_ortg_10": -0.03539219633216448,
-        "opp_adj_drtg_10": -0.03811599230275213,
-        "opp_sos_10": 0.0015991683648748278,
-        "opp_is_b2b": -0.0012766278234947492
-      },
-      "is_b2b_home": 0,
-      "is_b2b_away": 0,
-      "rest_home": 264,
-      "rest_away": 263
-    },
-    {
       "matchId": "odds_77258502",
       "matchTime": 1796517000,
       "gameStatus": "12:30 AM ET",
@@ -34403,41 +22859,4503 @@ const analyticsData = {
       "is_odds_fallback": true,
       "prediction": {
         "main": {
-          "ptsA": 111.97849070610495,
-          "ptsB": 112.59194339056857,
+          "ptsA": 110.99849070610495,
+          "ptsB": 113.57194339056858,
           "total": 224.57043409667352,
-          "spread": 0.613452684463627,
-          "win_prob_A": 45.88738041723798,
+          "spread": 2.5734526844636303,
+          "win_prob_A": 43.223627182345766,
           "ml_prob_A": 0.5153659836123151,
-          "mc_win_A": 0.429,
-          "base_win_prob_A": 0.47969748713535876,
-          "market_prob_A": 0.4279877425944842,
+          "mc_win_A": 0.4408,
+          "base_win_prob_A": 0.4165071573376956,
+          "market_prob_A": 0.3417662215975638,
           "market": {
             "ml": {
-              "home": "2.240",
-              "away": "1.676"
+              "home": "2.810",
+              "away": "1.459"
             },
             "spread": {
-              "hdp": 2.5,
-              "home": "1.909",
-              "away": "1.909"
+              "hdp": 5.5,
+              "home": "1.917",
+              "away": "1.901"
             },
             "total": {
               "hdp": 207.5,
-              "over": "1.909",
-              "under": "1.909"
+              "over": "1.952",
+              "under": "1.862"
             },
-            "props": []
+            "props": [
+              {
+                "label": "Ausar Thompson (Assists)",
+                "hdp": 2.5,
+                "over": "1.096"
+              },
+              {
+                "label": "Ausar Thompson (Assists)",
+                "hdp": 3.5,
+                "over": "1.263"
+              },
+              {
+                "label": "Ausar Thompson (Assists)",
+                "hdp": 4.5,
+                "over": "1.571"
+              },
+              {
+                "label": "Ausar Thompson (Assists)",
+                "hdp": 5.5,
+                "over": "2.090",
+                "under": "1.699"
+              },
+              {
+                "label": "Ausar Thompson (Assists)",
+                "hdp": 6.5,
+                "over": "3.040"
+              },
+              {
+                "label": "Ausar Thompson (Assists)",
+                "hdp": 7.5,
+                "over": "4.640"
+              },
+              {
+                "label": "Ausar Thompson (Assists)",
+                "hdp": 8.5,
+                "over": "7.500"
+              },
+              {
+                "label": "Ausar Thompson (Assists)",
+                "hdp": 9.5,
+                "over": "12.600"
+              },
+              {
+                "label": "Ausar Thompson (Assists)",
+                "hdp": 10.5,
+                "over": "19.000"
+              },
+              {
+                "label": "Ausar Thompson (Assists)",
+                "hdp": 11.5,
+                "over": "28.000"
+              },
+              {
+                "label": "Ausar Thompson (Assists 1Q)",
+                "hdp": 1.5,
+                "over": "2.060"
+              },
+              {
+                "label": "Ausar Thompson (Assists 1Q)",
+                "hdp": 2.5,
+                "over": "4.430"
+              },
+              {
+                "label": "Ausar Thompson (Assists 1Q)",
+                "hdp": 3.5,
+                "over": "11.400"
+              },
+              {
+                "label": "Ausar Thompson (Blocks)",
+                "hdp": 0.5,
+                "over": "1.439",
+                "under": "2.690"
+              },
+              {
+                "label": "Ausar Thompson (Blocks)",
+                "hdp": 1.5,
+                "over": "2.950"
+              },
+              {
+                "label": "Ausar Thompson (Blocks)",
+                "hdp": 2.5,
+                "over": "7.300"
+              },
+              {
+                "label": "Ausar Thompson (Blocks)",
+                "hdp": 3.5,
+                "over": "17.600"
+              },
+              {
+                "label": "Ausar Thompson (Double+Double)",
+                "hdp": 0.5,
+                "over": "4.400"
+              },
+              {
+                "label": "Ausar Thompson (Points)",
+                "hdp": 5.5,
+                "over": "1.111"
+              },
+              {
+                "label": "Ausar Thompson (Points)",
+                "hdp": 7.5,
+                "over": "1.287"
+              },
+              {
+                "label": "Ausar Thompson (Points)",
+                "hdp": 9.5,
+                "over": "1.581"
+              },
+              {
+                "label": "Ausar Thompson (Points)",
+                "hdp": 10.5,
+                "over": "1.862",
+                "under": "1.909"
+              },
+              {
+                "label": "Ausar Thompson (Points)",
+                "hdp": 11.5,
+                "over": "2.110"
+              },
+              {
+                "label": "Ausar Thompson (Points)",
+                "hdp": 14.5,
+                "over": "3.700"
+              },
+              {
+                "label": "Ausar Thompson (Points)",
+                "hdp": 17.5,
+                "over": "6.880"
+              },
+              {
+                "label": "Ausar Thompson (Points)",
+                "hdp": 19.5,
+                "over": "10.800"
+              },
+              {
+                "label": "Ausar Thompson (Points)",
+                "hdp": 24.5,
+                "over": "28.000"
+              },
+              {
+                "label": "Ausar Thompson (Points 1Q)",
+                "hdp": 1.5,
+                "over": "1.305"
+              },
+              {
+                "label": "Ausar Thompson (Points 1Q)",
+                "hdp": 2.5,
+                "over": "2.150"
+              },
+              {
+                "label": "Ausar Thompson (Points 1Q)",
+                "hdp": 3.5,
+                "over": "2.380"
+              },
+              {
+                "label": "Ausar Thompson (Points 1Q)",
+                "hdp": 4.5,
+                "over": "4.420"
+              },
+              {
+                "label": "Ausar Thompson (Points 1Q)",
+                "hdp": 5.5,
+                "over": "5.380"
+              },
+              {
+                "label": "Ausar Thompson (Points 1Q)",
+                "hdp": 6.5,
+                "over": "10.300"
+              },
+              {
+                "label": "Ausar Thompson (Pts+Asts)",
+                "hdp": 9.5,
+                "over": "1.100"
+              },
+              {
+                "label": "Ausar Thompson (Pts+Asts)",
+                "hdp": 14.5,
+                "over": "1.571"
+              },
+              {
+                "label": "Ausar Thompson (Pts+Asts)",
+                "hdp": 16.5,
+                "over": "1.990",
+                "under": "1.769"
+              },
+              {
+                "label": "Ausar Thompson (Pts+Asts)",
+                "hdp": 19.5,
+                "over": "3.060"
+              },
+              {
+                "label": "Ausar Thompson (Pts+Asts)",
+                "hdp": 24.5,
+                "over": "7.700"
+              },
+              {
+                "label": "Ausar Thompson (Pts+Asts)",
+                "hdp": 29.5,
+                "over": "20.000"
+              },
+              {
+                "label": "Ausar Thompson (Pts+Rebs)",
+                "hdp": 9.5,
+                "over": "1.057"
+              },
+              {
+                "label": "Ausar Thompson (Pts+Rebs)",
+                "hdp": 14.5,
+                "over": "1.362"
+              },
+              {
+                "label": "Ausar Thompson (Pts+Rebs)",
+                "hdp": 17.5,
+                "over": "1.775",
+                "under": "1.980"
+              },
+              {
+                "label": "Ausar Thompson (Pts+Rebs)",
+                "hdp": 19.5,
+                "over": "2.260"
+              },
+              {
+                "label": "Ausar Thompson (Pts+Rebs)",
+                "hdp": 24.5,
+                "over": "4.750"
+              },
+              {
+                "label": "Ausar Thompson (Pts+Rebs)",
+                "hdp": 29.5,
+                "over": "11.000"
+              },
+              {
+                "label": "Ausar Thompson (Pts+Rebs)",
+                "hdp": 34.5,
+                "over": "23.000"
+              },
+              {
+                "label": "Ausar Thompson (Pts+Rebs+Asts)",
+                "hdp": 14.5,
+                "over": "1.085"
+              },
+              {
+                "label": "Ausar Thompson (Pts+Rebs+Asts)",
+                "hdp": 19.5,
+                "over": "1.365"
+              },
+              {
+                "label": "Ausar Thompson (Pts+Rebs+Asts)",
+                "hdp": 23.5,
+                "over": "1.885",
+                "under": "1.862"
+              },
+              {
+                "label": "Ausar Thompson (Pts+Rebs+Asts)",
+                "hdp": 24.5,
+                "over": "2.090"
+              },
+              {
+                "label": "Ausar Thompson (Pts+Rebs+Asts)",
+                "hdp": 29.5,
+                "over": "3.920"
+              },
+              {
+                "label": "Ausar Thompson (Pts+Rebs+Asts)",
+                "hdp": 34.5,
+                "over": "8.600"
+              },
+              {
+                "label": "Ausar Thompson (Pts+Rebs+Asts)",
+                "hdp": 39.5,
+                "over": "18.600"
+              },
+              {
+                "label": "Ausar Thompson (Rebounds)",
+                "hdp": 3.5,
+                "over": "1.077"
+              },
+              {
+                "label": "Ausar Thompson (Rebounds)",
+                "hdp": 4.5,
+                "over": "1.185"
+              },
+              {
+                "label": "Ausar Thompson (Rebounds)",
+                "hdp": 5.5,
+                "over": "1.365"
+              },
+              {
+                "label": "Ausar Thompson (Rebounds)",
+                "hdp": 6.5,
+                "over": "1.658"
+              },
+              {
+                "label": "Ausar Thompson (Rebounds)",
+                "hdp": 7.5,
+                "over": "2.080",
+                "under": "1.699"
+              },
+              {
+                "label": "Ausar Thompson (Rebounds)",
+                "hdp": 8.5,
+                "over": "2.790"
+              },
+              {
+                "label": "Ausar Thompson (Rebounds)",
+                "hdp": 9.5,
+                "over": "3.820"
+              },
+              {
+                "label": "Ausar Thompson (Rebounds)",
+                "hdp": 10.5,
+                "over": "5.520"
+              },
+              {
+                "label": "Ausar Thompson (Rebounds)",
+                "hdp": 11.5,
+                "over": "8.000"
+              },
+              {
+                "label": "Ausar Thompson (Rebounds)",
+                "hdp": 12.5,
+                "over": "12.000"
+              },
+              {
+                "label": "Ausar Thompson (Rebounds)",
+                "hdp": 13.5,
+                "over": "17.200"
+              },
+              {
+                "label": "Ausar Thompson (Rebounds)",
+                "hdp": 14.5,
+                "over": "23.000"
+              },
+              {
+                "label": "Ausar Thompson (Rebounds)",
+                "hdp": 15.5,
+                "over": "30.000"
+              },
+              {
+                "label": "Ausar Thompson (Rebounds 1Q)",
+                "hdp": 1.5,
+                "over": "1.568"
+              },
+              {
+                "label": "Ausar Thompson (Rebounds 1Q)",
+                "hdp": 2.5,
+                "over": "2.610"
+              },
+              {
+                "label": "Ausar Thompson (Rebounds 1Q)",
+                "hdp": 3.5,
+                "over": "5.110"
+              },
+              {
+                "label": "Ausar Thompson (Rebounds 1Q)",
+                "hdp": 4.5,
+                "over": "11.600"
+              },
+              {
+                "label": "Ausar Thompson (Rebs+Asts)",
+                "hdp": 7.5,
+                "over": "1.091"
+              },
+              {
+                "label": "Ausar Thompson (Rebs+Asts)",
+                "hdp": 9.5,
+                "over": "1.270"
+              },
+              {
+                "label": "Ausar Thompson (Rebs+Asts)",
+                "hdp": 11.5,
+                "over": "1.625"
+              },
+              {
+                "label": "Ausar Thompson (Rebs+Asts)",
+                "hdp": 12.5,
+                "over": "1.885",
+                "under": "1.862"
+              },
+              {
+                "label": "Ausar Thompson (Rebs+Asts)",
+                "hdp": 14.5,
+                "over": "2.800"
+              },
+              {
+                "label": "Ausar Thompson (Rebs+Asts)",
+                "hdp": 17.5,
+                "over": "6.000"
+              },
+              {
+                "label": "Ausar Thompson (Rebs+Asts)",
+                "hdp": 19.5,
+                "over": "10.500"
+              },
+              {
+                "label": "Ausar Thompson (Rebs+Asts)",
+                "hdp": 21.5,
+                "over": "18.000"
+              },
+              {
+                "label": "Ausar Thompson (Steals)",
+                "hdp": 0.5,
+                "over": "1.229"
+              },
+              {
+                "label": "Ausar Thompson (Steals)",
+                "hdp": 1.5,
+                "over": "2.000",
+                "under": "1.758"
+              },
+              {
+                "label": "Ausar Thompson (Steals)",
+                "hdp": 2.5,
+                "over": "4.070"
+              },
+              {
+                "label": "Ausar Thompson (Steals)",
+                "hdp": 3.5,
+                "over": "9.000"
+              },
+              {
+                "label": "Ausar Thompson (Steals)",
+                "hdp": 4.5,
+                "over": "18.600"
+              },
+              {
+                "label": "Ausar Thompson (Steals+Blocks)",
+                "hdp": 1.5,
+                "over": "1.313"
+              },
+              {
+                "label": "Ausar Thompson (Steals+Blocks)",
+                "hdp": 2.5,
+                "over": "1.870"
+              },
+              {
+                "label": "Ausar Thompson (Steals+Blocks)",
+                "hdp": 3.5,
+                "over": "3.100"
+              },
+              {
+                "label": "Ausar Thompson (Steals+Blocks)",
+                "hdp": 4.5,
+                "over": "5.750"
+              },
+              {
+                "label": "Ausar Thompson (Steals+Blocks)",
+                "hdp": 5.5,
+                "over": "10.500"
+              },
+              {
+                "label": "Ausar Thompson (Triple+Double)",
+                "hdp": 0.5,
+                "over": "29.000"
+              },
+              {
+                "label": "Daniss Jenkins (3 Point FG)",
+                "hdp": 0.5,
+                "over": "1.173"
+              },
+              {
+                "label": "Daniss Jenkins (3 Point FG)",
+                "hdp": 1.5,
+                "over": "1.787",
+                "under": "1.962"
+              },
+              {
+                "label": "Daniss Jenkins (3 Point FG)",
+                "hdp": 2.5,
+                "over": "3.280"
+              },
+              {
+                "label": "Daniss Jenkins (3 Point FG)",
+                "hdp": 3.5,
+                "over": "6.920"
+              },
+              {
+                "label": "Daniss Jenkins (3 Point FG)",
+                "hdp": 4.5,
+                "over": "15.400"
+              },
+              {
+                "label": "Daniss Jenkins (3 Point FG)",
+                "hdp": 5.5,
+                "over": "28.000"
+              },
+              {
+                "label": "Daniss Jenkins (Assists)",
+                "hdp": 2.5,
+                "over": "1.098"
+              },
+              {
+                "label": "Daniss Jenkins (Assists)",
+                "hdp": 3.5,
+                "over": "1.274"
+              },
+              {
+                "label": "Daniss Jenkins (Assists)",
+                "hdp": 4.5,
+                "over": "1.588"
+              },
+              {
+                "label": "Daniss Jenkins (Assists)",
+                "hdp": 5.5,
+                "over": "2.150",
+                "under": "1.658"
+              },
+              {
+                "label": "Daniss Jenkins (Assists)",
+                "hdp": 6.5,
+                "over": "3.190"
+              },
+              {
+                "label": "Daniss Jenkins (Assists)",
+                "hdp": 7.5,
+                "over": "5.040"
+              },
+              {
+                "label": "Daniss Jenkins (Assists)",
+                "hdp": 8.5,
+                "over": "8.500"
+              },
+              {
+                "label": "Daniss Jenkins (Assists)",
+                "hdp": 9.5,
+                "over": "14.200"
+              },
+              {
+                "label": "Daniss Jenkins (Assists)",
+                "hdp": 10.5,
+                "over": "22.000"
+              },
+              {
+                "label": "Daniss Jenkins (Assists 1Q)",
+                "hdp": 1.5,
+                "over": "2.070"
+              },
+              {
+                "label": "Daniss Jenkins (Assists 1Q)",
+                "hdp": 2.5,
+                "over": "4.450"
+              },
+              {
+                "label": "Daniss Jenkins (Assists 1Q)",
+                "hdp": 3.5,
+                "over": "12.000"
+              },
+              {
+                "label": "Daniss Jenkins (Double+Double)",
+                "hdp": 0.5,
+                "over": "14.000"
+              },
+              {
+                "label": "Daniss Jenkins (Points)",
+                "hdp": 7.5,
+                "over": "1.091"
+              },
+              {
+                "label": "Daniss Jenkins (Points)",
+                "hdp": 9.5,
+                "over": "1.200"
+              },
+              {
+                "label": "Daniss Jenkins (Points)",
+                "hdp": 11.5,
+                "over": "1.375"
+              },
+              {
+                "label": "Daniss Jenkins (Points)",
+                "hdp": 14.5,
+                "over": "1.833",
+                "under": "1.943"
+              },
+              {
+                "label": "Daniss Jenkins (Points)",
+                "hdp": 17.5,
+                "over": "2.730"
+              },
+              {
+                "label": "Daniss Jenkins (Points)",
+                "hdp": 19.5,
+                "over": "3.820"
+              },
+              {
+                "label": "Daniss Jenkins (Points)",
+                "hdp": 24.5,
+                "over": "9.700"
+              },
+              {
+                "label": "Daniss Jenkins (Points)",
+                "hdp": 29.5,
+                "over": "23.000"
+              },
+              {
+                "label": "Daniss Jenkins (Points 1Q)",
+                "hdp": 1.5,
+                "over": "1.171"
+              },
+              {
+                "label": "Daniss Jenkins (Points 1Q)",
+                "hdp": 2.5,
+                "over": "1.500"
+              },
+              {
+                "label": "Daniss Jenkins (Points 1Q)",
+                "hdp": 3.5,
+                "over": "1.769"
+              },
+              {
+                "label": "Daniss Jenkins (Points 1Q)",
+                "hdp": 4.5,
+                "over": "2.280"
+              },
+              {
+                "label": "Daniss Jenkins (Points 1Q)",
+                "hdp": 5.5,
+                "over": "3.080"
+              },
+              {
+                "label": "Daniss Jenkins (Points 1Q)",
+                "hdp": 6.5,
+                "over": "4.160"
+              },
+              {
+                "label": "Daniss Jenkins (Points 1Q)",
+                "hdp": 7.5,
+                "over": "5.950"
+              },
+              {
+                "label": "Daniss Jenkins (Points 1Q)",
+                "hdp": 8.5,
+                "over": "8.900"
+              },
+              {
+                "label": "Daniss Jenkins (Pts+Asts)",
+                "hdp": 14.5,
+                "over": "1.208"
+              },
+              {
+                "label": "Daniss Jenkins (Pts+Asts)",
+                "hdp": 19.5,
+                "over": "1.758"
+              },
+              {
+                "label": "Daniss Jenkins (Pts+Asts)",
+                "hdp": 20.5,
+                "over": "1.943",
+                "under": "1.800"
+              },
+              {
+                "label": "Daniss Jenkins (Pts+Asts)",
+                "hdp": 24.5,
+                "over": "3.360"
+              },
+              {
+                "label": "Daniss Jenkins (Pts+Asts)",
+                "hdp": 29.5,
+                "over": "7.900"
+              },
+              {
+                "label": "Daniss Jenkins (Pts+Asts)",
+                "hdp": 34.5,
+                "over": "19.200"
+              },
+              {
+                "label": "Daniss Jenkins (Pts+Rebs)",
+                "hdp": 9.5,
+                "over": "1.045"
+              },
+              {
+                "label": "Daniss Jenkins (Pts+Rebs)",
+                "hdp": 14.5,
+                "over": "1.303"
+              },
+              {
+                "label": "Daniss Jenkins (Pts+Rebs)",
+                "hdp": 18.5,
+                "over": "1.813",
+                "under": "1.935"
+              },
+              {
+                "label": "Daniss Jenkins (Pts+Rebs)",
+                "hdp": 19.5,
+                "over": "2.010"
+              },
+              {
+                "label": "Daniss Jenkins (Pts+Rebs)",
+                "hdp": 24.5,
+                "over": "4.000"
+              },
+              {
+                "label": "Daniss Jenkins (Pts+Rebs)",
+                "hdp": 29.5,
+                "over": "9.400"
+              },
+              {
+                "label": "Daniss Jenkins (Pts+Rebs)",
+                "hdp": 34.5,
+                "over": "20.400"
+              },
+              {
+                "label": "Daniss Jenkins (Pts+Rebs+Asts)",
+                "hdp": 14.5,
+                "over": "1.067"
+              },
+              {
+                "label": "Daniss Jenkins (Pts+Rebs+Asts)",
+                "hdp": 19.5,
+                "over": "1.305"
+              },
+              {
+                "label": "Daniss Jenkins (Pts+Rebs+Asts)",
+                "hdp": 24.5,
+                "over": "1.926",
+                "under": "1.826"
+              },
+              {
+                "label": "Daniss Jenkins (Pts+Rebs+Asts)",
+                "hdp": 29.5,
+                "over": "3.570"
+              },
+              {
+                "label": "Daniss Jenkins (Pts+Rebs+Asts)",
+                "hdp": 34.5,
+                "over": "8.200"
+              },
+              {
+                "label": "Daniss Jenkins (Pts+Rebs+Asts)",
+                "hdp": 39.5,
+                "over": "17.800"
+              },
+              {
+                "label": "Daniss Jenkins (Rebounds)",
+                "hdp": 2.5,
+                "over": "1.277"
+              },
+              {
+                "label": "Daniss Jenkins (Rebounds)",
+                "hdp": 3.5,
+                "over": "1.680",
+                "under": "2.120"
+              },
+              {
+                "label": "Daniss Jenkins (Rebounds)",
+                "hdp": 4.5,
+                "over": "2.410"
+              },
+              {
+                "label": "Daniss Jenkins (Rebounds)",
+                "hdp": 5.5,
+                "over": "3.730"
+              },
+              {
+                "label": "Daniss Jenkins (Rebounds)",
+                "hdp": 6.5,
+                "over": "6.190"
+              },
+              {
+                "label": "Daniss Jenkins (Rebounds)",
+                "hdp": 7.5,
+                "over": "10.800"
+              },
+              {
+                "label": "Daniss Jenkins (Rebounds)",
+                "hdp": 8.5,
+                "over": "18.200"
+              },
+              {
+                "label": "Daniss Jenkins (Rebounds)",
+                "hdp": 9.5,
+                "over": "27.000"
+              },
+              {
+                "label": "Daniss Jenkins (Rebounds 1Q)",
+                "hdp": 1.5,
+                "over": "2.820"
+              },
+              {
+                "label": "Daniss Jenkins (Rebounds 1Q)",
+                "hdp": 2.5,
+                "over": "7.200"
+              },
+              {
+                "label": "Daniss Jenkins (Rebs+Asts)",
+                "hdp": 4.5,
+                "over": "1.040"
+              },
+              {
+                "label": "Daniss Jenkins (Rebs+Asts)",
+                "hdp": 7.5,
+                "over": "1.392"
+              },
+              {
+                "label": "Daniss Jenkins (Rebs+Asts)",
+                "hdp": 9.5,
+                "over": "2.060",
+                "under": "1.714"
+              },
+              {
+                "label": "Daniss Jenkins (Rebs+Asts)",
+                "hdp": 11.5,
+                "over": "3.550"
+              },
+              {
+                "label": "Daniss Jenkins (Rebs+Asts)",
+                "hdp": 14.5,
+                "over": "10.000"
+              },
+              {
+                "label": "Daniss Jenkins (Rebs+Asts)",
+                "hdp": 17.5,
+                "over": "23.000"
+              },
+              {
+                "label": "Daniss Jenkins (Steals)",
+                "hdp": 0.5,
+                "over": "1.552"
+              },
+              {
+                "label": "Daniss Jenkins (Steals)",
+                "hdp": 1.5,
+                "over": "3.640"
+              },
+              {
+                "label": "Daniss Jenkins (Steals)",
+                "hdp": 2.5,
+                "over": "10.000"
+              },
+              {
+                "label": "Daniss Jenkins (Steals)",
+                "hdp": 3.5,
+                "over": "23.000"
+              },
+              {
+                "label": "Daniss Jenkins (Triple+Double)",
+                "hdp": 0.5,
+                "over": "76.000"
+              },
+              {
+                "label": "Derrick White (3 Point FG)",
+                "hdp": 0.5,
+                "over": "1.122"
+              },
+              {
+                "label": "Derrick White (3 Point FG)",
+                "hdp": 1.5,
+                "over": "1.585",
+                "under": "2.290"
+              },
+              {
+                "label": "Derrick White (3 Point FG)",
+                "hdp": 2.5,
+                "over": "2.710"
+              },
+              {
+                "label": "Derrick White (3 Point FG)",
+                "hdp": 3.5,
+                "over": "5.340"
+              },
+              {
+                "label": "Derrick White (3 Point FG)",
+                "hdp": 4.5,
+                "over": "11.200"
+              },
+              {
+                "label": "Derrick White (3 Point FG)",
+                "hdp": 5.5,
+                "over": "22.000"
+              },
+              {
+                "label": "Derrick White (Assists)",
+                "hdp": 2.5,
+                "over": "1.247"
+              },
+              {
+                "label": "Derrick White (Assists)",
+                "hdp": 3.5,
+                "over": "1.592"
+              },
+              {
+                "label": "Derrick White (Assists)",
+                "hdp": 4.5,
+                "over": "2.240",
+                "under": "1.610"
+              },
+              {
+                "label": "Derrick White (Assists)",
+                "hdp": 5.5,
+                "over": "3.410"
+              },
+              {
+                "label": "Derrick White (Assists)",
+                "hdp": 6.5,
+                "over": "5.450"
+              },
+              {
+                "label": "Derrick White (Assists)",
+                "hdp": 7.5,
+                "over": "9.200"
+              },
+              {
+                "label": "Derrick White (Assists)",
+                "hdp": 8.5,
+                "over": "15.200"
+              },
+              {
+                "label": "Derrick White (Assists)",
+                "hdp": 9.5,
+                "over": "24.000"
+              },
+              {
+                "label": "Derrick White (Double+Double)",
+                "hdp": 0.5,
+                "over": "32.000"
+              },
+              {
+                "label": "Derrick White (Points)",
+                "hdp": 5.5,
+                "over": "1.089"
+              },
+              {
+                "label": "Derrick White (Points)",
+                "hdp": 7.5,
+                "over": "1.211"
+              },
+              {
+                "label": "Derrick White (Points)",
+                "hdp": 9.5,
+                "over": "1.426"
+              },
+              {
+                "label": "Derrick White (Points)",
+                "hdp": 11.5,
+                "over": "1.763"
+              },
+              {
+                "label": "Derrick White (Points)",
+                "hdp": 12.5,
+                "over": "1.990",
+                "under": "1.787"
+              },
+              {
+                "label": "Derrick White (Points)",
+                "hdp": 14.5,
+                "over": "2.670"
+              },
+              {
+                "label": "Derrick White (Points)",
+                "hdp": 17.5,
+                "over": "4.480"
+              },
+              {
+                "label": "Derrick White (Points)",
+                "hdp": 19.5,
+                "over": "6.610"
+              },
+              {
+                "label": "Derrick White (Points)",
+                "hdp": 24.5,
+                "over": "17.200"
+              },
+              {
+                "label": "Derrick White (Points 1Q)",
+                "hdp": 1.5,
+                "over": "1.324"
+              },
+              {
+                "label": "Derrick White (Points 1Q)",
+                "hdp": 2.5,
+                "over": "1.704"
+              },
+              {
+                "label": "Derrick White (Points 1Q)",
+                "hdp": 3.5,
+                "over": "2.470"
+              },
+              {
+                "label": "Derrick White (Points 1Q)",
+                "hdp": 4.5,
+                "over": "2.910"
+              },
+              {
+                "label": "Derrick White (Points 1Q)",
+                "hdp": 5.5,
+                "over": "4.380"
+              },
+              {
+                "label": "Derrick White (Points 1Q)",
+                "hdp": 6.5,
+                "over": "6.590"
+              },
+              {
+                "label": "Derrick White (Points 1Q)",
+                "hdp": 7.5,
+                "over": "8.800"
+              },
+              {
+                "label": "Derrick White (Pts+Asts)",
+                "hdp": 9.5,
+                "over": "1.096"
+              },
+              {
+                "label": "Derrick White (Pts+Asts)",
+                "hdp": 14.5,
+                "over": "1.543"
+              },
+              {
+                "label": "Derrick White (Pts+Asts)",
+                "hdp": 16.5,
+                "over": "1.917",
+                "under": "1.833"
+              },
+              {
+                "label": "Derrick White (Pts+Asts)",
+                "hdp": 19.5,
+                "over": "2.870"
+              },
+              {
+                "label": "Derrick White (Pts+Asts)",
+                "hdp": 24.5,
+                "over": "6.760"
+              },
+              {
+                "label": "Derrick White (Pts+Asts)",
+                "hdp": 29.5,
+                "over": "16.200"
+              },
+              {
+                "label": "Derrick White (Pts+Rebs)",
+                "hdp": 9.5,
+                "over": "1.159"
+              },
+              {
+                "label": "Derrick White (Pts+Rebs)",
+                "hdp": 14.5,
+                "over": "1.714"
+              },
+              {
+                "label": "Derrick White (Pts+Rebs)",
+                "hdp": 15.5,
+                "over": "1.926",
+                "under": "1.820"
+              },
+              {
+                "label": "Derrick White (Pts+Rebs)",
+                "hdp": 19.5,
+                "over": "3.340"
+              },
+              {
+                "label": "Derrick White (Pts+Rebs)",
+                "hdp": 24.5,
+                "over": "8.000"
+              },
+              {
+                "label": "Derrick White (Pts+Rebs)",
+                "hdp": 29.5,
+                "over": "19.000"
+              },
+              {
+                "label": "Derrick White (Pts+Rebs+Asts)",
+                "hdp": 9.5,
+                "over": "1.024"
+              },
+              {
+                "label": "Derrick White (Pts+Rebs+Asts)",
+                "hdp": 14.5,
+                "over": "1.235"
+              },
+              {
+                "label": "Derrick White (Pts+Rebs+Asts)",
+                "hdp": 19.5,
+                "over": "1.862",
+                "under": "1.885"
+              },
+              {
+                "label": "Derrick White (Pts+Rebs+Asts)",
+                "hdp": 24.5,
+                "over": "3.590"
+              },
+              {
+                "label": "Derrick White (Pts+Rebs+Asts)",
+                "hdp": 29.5,
+                "over": "8.300"
+              },
+              {
+                "label": "Derrick White (Pts+Rebs+Asts)",
+                "hdp": 34.5,
+                "over": "19.000"
+              },
+              {
+                "label": "Derrick White (Rebounds)",
+                "hdp": 2.5,
+                "over": "1.578",
+                "under": "2.310"
+              },
+              {
+                "label": "Derrick White (Rebounds)",
+                "hdp": 3.5,
+                "over": "2.370"
+              },
+              {
+                "label": "Derrick White (Rebounds)",
+                "hdp": 4.5,
+                "over": "3.980"
+              },
+              {
+                "label": "Derrick White (Rebounds)",
+                "hdp": 5.5,
+                "over": "7.100"
+              },
+              {
+                "label": "Derrick White (Rebounds)",
+                "hdp": 6.5,
+                "over": "13.200"
+              },
+              {
+                "label": "Derrick White (Rebounds)",
+                "hdp": 7.5,
+                "over": "22.000"
+              },
+              {
+                "label": "Derrick White (Rebs+Asts)",
+                "hdp": 4.5,
+                "over": "1.167"
+              },
+              {
+                "label": "Derrick White (Rebs+Asts)",
+                "hdp": 7.5,
+                "over": "2.010",
+                "under": "1.752"
+              },
+              {
+                "label": "Derrick White (Rebs+Asts)",
+                "hdp": 9.5,
+                "over": "3.800"
+              },
+              {
+                "label": "Derrick White (Rebs+Asts)",
+                "hdp": 11.5,
+                "over": "8.000"
+              },
+              {
+                "label": "Derrick White (Rebs+Asts)",
+                "hdp": 14.5,
+                "over": "23.000"
+              },
+              {
+                "label": "Derrick White (Steals)",
+                "hdp": 0.5,
+                "over": "1.437"
+              },
+              {
+                "label": "Derrick White (Steals)",
+                "hdp": 1.5,
+                "over": "2.970"
+              },
+              {
+                "label": "Derrick White (Steals)",
+                "hdp": 2.5,
+                "over": "7.600"
+              },
+              {
+                "label": "Derrick White (Steals)",
+                "hdp": 3.5,
+                "over": "17.800"
+              },
+              {
+                "label": "Duncan Robinson (3 Point FG)",
+                "hdp": 0.5,
+                "over": "1.050"
+              },
+              {
+                "label": "Duncan Robinson (3 Point FG)",
+                "hdp": 1.5,
+                "over": "1.276"
+              },
+              {
+                "label": "Duncan Robinson (3 Point FG)",
+                "hdp": 2.5,
+                "over": "1.769",
+                "under": "1.990"
+              },
+              {
+                "label": "Duncan Robinson (3 Point FG)",
+                "hdp": 3.5,
+                "over": "2.710"
+              },
+              {
+                "label": "Duncan Robinson (3 Point FG)",
+                "hdp": 4.5,
+                "over": "4.570"
+              },
+              {
+                "label": "Duncan Robinson (3 Point FG)",
+                "hdp": 5.5,
+                "over": "8.200"
+              },
+              {
+                "label": "Duncan Robinson (3 Point FG)",
+                "hdp": 6.5,
+                "over": "14.800"
+              },
+              {
+                "label": "Duncan Robinson (3 Point FG)",
+                "hdp": 7.5,
+                "over": "25.000"
+              },
+              {
+                "label": "Duncan Robinson (Assists)",
+                "hdp": 1.5,
+                "over": "1.617",
+                "under": "2.230"
+              },
+              {
+                "label": "Duncan Robinson (Assists)",
+                "hdp": 2.5,
+                "over": "2.840"
+              },
+              {
+                "label": "Duncan Robinson (Assists)",
+                "hdp": 3.5,
+                "over": "5.640"
+              },
+              {
+                "label": "Duncan Robinson (Assists)",
+                "hdp": 4.5,
+                "over": "12.400"
+              },
+              {
+                "label": "Duncan Robinson (Assists)",
+                "hdp": 5.5,
+                "over": "24.000"
+              },
+              {
+                "label": "Duncan Robinson (Double+Double)",
+                "hdp": 0.5,
+                "over": "95.000"
+              },
+              {
+                "label": "Duncan Robinson (Points)",
+                "hdp": 5.5,
+                "over": "1.101"
+              },
+              {
+                "label": "Duncan Robinson (Points)",
+                "hdp": 7.5,
+                "over": "1.223"
+              },
+              {
+                "label": "Duncan Robinson (Points)",
+                "hdp": 9.5,
+                "over": "1.433"
+              },
+              {
+                "label": "Duncan Robinson (Points)",
+                "hdp": 11.5,
+                "over": "1.725"
+              },
+              {
+                "label": "Duncan Robinson (Points)",
+                "hdp": 12.5,
+                "over": "1.917",
+                "under": "1.855"
+              },
+              {
+                "label": "Duncan Robinson (Points)",
+                "hdp": 14.5,
+                "over": "2.470"
+              },
+              {
+                "label": "Duncan Robinson (Points)",
+                "hdp": 17.5,
+                "over": "3.870"
+              },
+              {
+                "label": "Duncan Robinson (Points)",
+                "hdp": 19.5,
+                "over": "5.370"
+              },
+              {
+                "label": "Duncan Robinson (Points)",
+                "hdp": 24.5,
+                "over": "13.200"
+              },
+              {
+                "label": "Duncan Robinson (Points)",
+                "hdp": 29.5,
+                "over": "28.000"
+              },
+              {
+                "label": "Duncan Robinson (Points 1Q)",
+                "hdp": 1.5,
+                "over": "1.273"
+              },
+              {
+                "label": "Duncan Robinson (Points 1Q)",
+                "hdp": 2.5,
+                "over": "1.493"
+              },
+              {
+                "label": "Duncan Robinson (Points 1Q)",
+                "hdp": 3.5,
+                "over": "2.130"
+              },
+              {
+                "label": "Duncan Robinson (Points 1Q)",
+                "hdp": 4.5,
+                "over": "2.370"
+              },
+              {
+                "label": "Duncan Robinson (Points 1Q)",
+                "hdp": 5.5,
+                "over": "3.120"
+              },
+              {
+                "label": "Duncan Robinson (Points 1Q)",
+                "hdp": 6.5,
+                "over": "4.910"
+              },
+              {
+                "label": "Duncan Robinson (Points 1Q)",
+                "hdp": 7.5,
+                "over": "5.940"
+              },
+              {
+                "label": "Duncan Robinson (Points 1Q)",
+                "hdp": 8.5,
+                "over": "8.600"
+              },
+              {
+                "label": "Duncan Robinson (Pts+Asts)",
+                "hdp": 9.5,
+                "over": "1.235"
+              },
+              {
+                "label": "Duncan Robinson (Pts+Asts)",
+                "hdp": 14.5,
+                "over": "1.901",
+                "under": "1.847"
+              },
+              {
+                "label": "Duncan Robinson (Pts+Asts)",
+                "hdp": 19.5,
+                "over": "3.690"
+              },
+              {
+                "label": "Duncan Robinson (Pts+Asts)",
+                "hdp": 24.5,
+                "over": "8.400"
+              },
+              {
+                "label": "Duncan Robinson (Pts+Asts)",
+                "hdp": 29.5,
+                "over": "18.800"
+              },
+              {
+                "label": "Duncan Robinson (Pts+Rebs)",
+                "hdp": 9.5,
+                "over": "1.223"
+              },
+              {
+                "label": "Duncan Robinson (Pts+Rebs)",
+                "hdp": 14.5,
+                "over": "1.855",
+                "under": "1.893"
+              },
+              {
+                "label": "Duncan Robinson (Pts+Rebs)",
+                "hdp": 19.5,
+                "over": "3.530"
+              },
+              {
+                "label": "Duncan Robinson (Pts+Rebs)",
+                "hdp": 24.5,
+                "over": "7.900"
+              },
+              {
+                "label": "Duncan Robinson (Pts+Rebs)",
+                "hdp": 29.5,
+                "over": "17.200"
+              },
+              {
+                "label": "Duncan Robinson (Pts+Rebs+Asts)",
+                "hdp": 9.5,
+                "over": "1.119"
+              },
+              {
+                "label": "Duncan Robinson (Pts+Rebs+Asts)",
+                "hdp": 14.5,
+                "over": "1.535"
+              },
+              {
+                "label": "Duncan Robinson (Pts+Rebs+Asts)",
+                "hdp": 16.5,
+                "over": "1.847",
+                "under": "1.893"
+              },
+              {
+                "label": "Duncan Robinson (Pts+Rebs+Asts)",
+                "hdp": 19.5,
+                "over": "2.620"
+              },
+              {
+                "label": "Duncan Robinson (Pts+Rebs+Asts)",
+                "hdp": 24.5,
+                "over": "5.410"
+              },
+              {
+                "label": "Duncan Robinson (Pts+Rebs+Asts)",
+                "hdp": 29.5,
+                "over": "12.200"
+              },
+              {
+                "label": "Duncan Robinson (Pts+Rebs+Asts)",
+                "hdp": 34.5,
+                "over": "24.000"
+              },
+              {
+                "label": "Duncan Robinson (Rebounds)",
+                "hdp": 2.5,
+                "over": "2.400",
+                "under": "1.541"
+              },
+              {
+                "label": "Duncan Robinson (Rebounds)",
+                "hdp": 3.5,
+                "over": "4.490"
+              },
+              {
+                "label": "Duncan Robinson (Rebounds)",
+                "hdp": 4.5,
+                "over": "9.200"
+              },
+              {
+                "label": "Duncan Robinson (Rebounds)",
+                "hdp": 5.5,
+                "over": "18.200"
+              },
+              {
+                "label": "Duncan Robinson (Rebounds)",
+                "hdp": 6.5,
+                "over": "30.000"
+              },
+              {
+                "label": "Duncan Robinson (Rebs+Asts)",
+                "hdp": 3.5,
+                "over": "1.606",
+                "under": "2.250"
+              },
+              {
+                "label": "Duncan Robinson (Steals)",
+                "hdp": 0.5,
+                "over": "1.503"
+              },
+              {
+                "label": "Duncan Robinson (Steals)",
+                "hdp": 1.5,
+                "over": "3.270"
+              },
+              {
+                "label": "Duncan Robinson (Steals)",
+                "hdp": 2.5,
+                "over": "8.600"
+              },
+              {
+                "label": "Duncan Robinson (Steals)",
+                "hdp": 3.5,
+                "over": "19.200"
+              },
+              {
+                "label": "Isaiah Joe (3 Point FG)",
+                "hdp": 1.5,
+                "over": "1.154"
+              },
+              {
+                "label": "Isaiah Joe (3 Point FG)",
+                "hdp": 2.5,
+                "over": "1.474"
+              },
+              {
+                "label": "Isaiah Joe (3 Point FG)",
+                "hdp": 3.5,
+                "over": "2.090",
+                "under": "1.694"
+              },
+              {
+                "label": "Isaiah Joe (3 Point FG)",
+                "hdp": 4.5,
+                "over": "3.330"
+              },
+              {
+                "label": "Isaiah Joe (3 Point FG)",
+                "hdp": 5.5,
+                "over": "5.750"
+              },
+              {
+                "label": "Isaiah Joe (3 Point FG)",
+                "hdp": 6.5,
+                "over": "10.500"
+              },
+              {
+                "label": "Isaiah Joe (3 Point FG)",
+                "hdp": 7.5,
+                "over": "18.000"
+              },
+              {
+                "label": "Isaiah Joe (3 Point FG)",
+                "hdp": 8.5,
+                "over": "28.000"
+              },
+              {
+                "label": "Isaiah Joe (Assists)",
+                "hdp": 2.5,
+                "over": "1.826",
+                "under": "1.926"
+              },
+              {
+                "label": "Isaiah Joe (Assists)",
+                "hdp": 3.5,
+                "over": "2.890"
+              },
+              {
+                "label": "Isaiah Joe (Assists)",
+                "hdp": 4.5,
+                "over": "4.950"
+              },
+              {
+                "label": "Isaiah Joe (Assists)",
+                "hdp": 5.5,
+                "over": "9.100"
+              },
+              {
+                "label": "Isaiah Joe (Assists)",
+                "hdp": 6.5,
+                "over": "16.400"
+              },
+              {
+                "label": "Isaiah Joe (Assists)",
+                "hdp": 7.5,
+                "over": "26.000"
+              },
+              {
+                "label": "Isaiah Joe (Double+Double)",
+                "hdp": 0.5,
+                "over": "54.000"
+              },
+              {
+                "label": "Isaiah Joe (Points)",
+                "hdp": 7.5,
+                "over": "1.105"
+              },
+              {
+                "label": "Isaiah Joe (Points)",
+                "hdp": 9.5,
+                "over": "1.230"
+              },
+              {
+                "label": "Isaiah Joe (Points)",
+                "hdp": 11.5,
+                "over": "1.413"
+              },
+              {
+                "label": "Isaiah Joe (Points)",
+                "hdp": 14.5,
+                "over": "1.862",
+                "under": "1.909"
+              },
+              {
+                "label": "Isaiah Joe (Points)",
+                "hdp": 17.5,
+                "over": "2.710"
+              },
+              {
+                "label": "Isaiah Joe (Points)",
+                "hdp": 19.5,
+                "over": "3.610"
+              },
+              {
+                "label": "Isaiah Joe (Points)",
+                "hdp": 24.5,
+                "over": "8.400"
+              },
+              {
+                "label": "Isaiah Joe (Points)",
+                "hdp": 29.5,
+                "over": "19.400"
+              },
+              {
+                "label": "Isaiah Joe (Points 1Q)",
+                "hdp": 1.5,
+                "over": "1.242"
+              },
+              {
+                "label": "Isaiah Joe (Points 1Q)",
+                "hdp": 2.5,
+                "over": "1.457"
+              },
+              {
+                "label": "Isaiah Joe (Points 1Q)",
+                "hdp": 3.5,
+                "over": "2.030"
+              },
+              {
+                "label": "Isaiah Joe (Points 1Q)",
+                "hdp": 4.5,
+                "over": "2.240"
+              },
+              {
+                "label": "Isaiah Joe (Points 1Q)",
+                "hdp": 5.5,
+                "over": "3.010"
+              },
+              {
+                "label": "Isaiah Joe (Points 1Q)",
+                "hdp": 6.5,
+                "over": "4.450"
+              },
+              {
+                "label": "Isaiah Joe (Points 1Q)",
+                "hdp": 7.5,
+                "over": "5.420"
+              },
+              {
+                "label": "Isaiah Joe (Points 1Q)",
+                "hdp": 8.5,
+                "over": "7.900"
+              },
+              {
+                "label": "Isaiah Joe (Pts+Asts)",
+                "hdp": 9.5,
+                "over": "1.089"
+              },
+              {
+                "label": "Isaiah Joe (Pts+Asts)",
+                "hdp": 14.5,
+                "over": "1.437"
+              },
+              {
+                "label": "Isaiah Joe (Pts+Asts)",
+                "hdp": 17.5,
+                "over": "1.909",
+                "under": "1.833"
+              },
+              {
+                "label": "Isaiah Joe (Pts+Asts)",
+                "hdp": 19.5,
+                "over": "2.370"
+              },
+              {
+                "label": "Isaiah Joe (Pts+Asts)",
+                "hdp": 24.5,
+                "over": "4.800"
+              },
+              {
+                "label": "Isaiah Joe (Pts+Asts)",
+                "hdp": 29.5,
+                "over": "10.900"
+              },
+              {
+                "label": "Isaiah Joe (Pts+Asts)",
+                "hdp": 34.5,
+                "over": "22.000"
+              },
+              {
+                "label": "Isaiah Joe (Pts+Rebs)",
+                "hdp": 9.5,
+                "over": "1.079"
+              },
+              {
+                "label": "Isaiah Joe (Pts+Rebs)",
+                "hdp": 14.5,
+                "over": "1.394"
+              },
+              {
+                "label": "Isaiah Joe (Pts+Rebs)",
+                "hdp": 17.5,
+                "over": "1.800",
+                "under": "1.952"
+              },
+              {
+                "label": "Isaiah Joe (Pts+Rebs)",
+                "hdp": 19.5,
+                "over": "2.200"
+              },
+              {
+                "label": "Isaiah Joe (Pts+Rebs)",
+                "hdp": 24.5,
+                "over": "4.260"
+              },
+              {
+                "label": "Isaiah Joe (Pts+Rebs)",
+                "hdp": 29.5,
+                "over": "9.400"
+              },
+              {
+                "label": "Isaiah Joe (Pts+Rebs)",
+                "hdp": 34.5,
+                "over": "19.600"
+              },
+              {
+                "label": "Isaiah Joe (Pts+Rebs+Asts)",
+                "hdp": 9.5,
+                "over": "1.023"
+              },
+              {
+                "label": "Isaiah Joe (Pts+Rebs+Asts)",
+                "hdp": 14.5,
+                "over": "1.193"
+              },
+              {
+                "label": "Isaiah Joe (Pts+Rebs+Asts)",
+                "hdp": 19.5,
+                "over": "1.676"
+              },
+              {
+                "label": "Isaiah Joe (Pts+Rebs+Asts)",
+                "hdp": 20.5,
+                "over": "1.840",
+                "under": "1.901"
+              },
+              {
+                "label": "Isaiah Joe (Pts+Rebs+Asts)",
+                "hdp": 24.5,
+                "over": "2.800"
+              },
+              {
+                "label": "Isaiah Joe (Pts+Rebs+Asts)",
+                "hdp": 29.5,
+                "over": "5.670"
+              },
+              {
+                "label": "Isaiah Joe (Pts+Rebs+Asts)",
+                "hdp": 34.5,
+                "over": "12.600"
+              },
+              {
+                "label": "Isaiah Joe (Pts+Rebs+Asts)",
+                "hdp": 39.5,
+                "over": "24.000"
+              },
+              {
+                "label": "Isaiah Joe (Rebounds)",
+                "hdp": 2.5,
+                "over": "1.498"
+              },
+              {
+                "label": "Isaiah Joe (Rebounds)",
+                "hdp": 3.5,
+                "over": "2.190",
+                "under": "1.637"
+              },
+              {
+                "label": "Isaiah Joe (Rebounds)",
+                "hdp": 4.5,
+                "over": "3.600"
+              },
+              {
+                "label": "Isaiah Joe (Rebounds)",
+                "hdp": 5.5,
+                "over": "6.290"
+              },
+              {
+                "label": "Isaiah Joe (Rebounds)",
+                "hdp": 6.5,
+                "over": "11.400"
+              },
+              {
+                "label": "Isaiah Joe (Rebounds)",
+                "hdp": 7.5,
+                "over": "19.600"
+              },
+              {
+                "label": "Isaiah Joe (Rebounds)",
+                "hdp": 8.5,
+                "over": "29.000"
+              },
+              {
+                "label": "Isaiah Joe (Rebs+Asts)",
+                "hdp": 5.5,
+                "over": "1.680",
+                "under": "2.110"
+              },
+              {
+                "label": "Isaiah Joe (Steals)",
+                "hdp": 0.5,
+                "over": "1.431",
+                "under": "2.720"
+              },
+              {
+                "label": "Isaiah Joe (Steals)",
+                "hdp": 1.5,
+                "over": "2.980"
+              },
+              {
+                "label": "Isaiah Joe (Steals)",
+                "hdp": 2.5,
+                "over": "7.400"
+              },
+              {
+                "label": "Isaiah Joe (Steals)",
+                "hdp": 3.5,
+                "over": "17.200"
+              },
+              {
+                "label": "Jayson Tatum (3 Point FG)",
+                "hdp": 0.5,
+                "over": "1.030"
+              },
+              {
+                "label": "Jayson Tatum (3 Point FG)",
+                "hdp": 1.5,
+                "over": "1.213"
+              },
+              {
+                "label": "Jayson Tatum (3 Point FG)",
+                "hdp": 2.5,
+                "over": "1.633",
+                "under": "2.190"
+              },
+              {
+                "label": "Jayson Tatum (3 Point FG)",
+                "hdp": 3.5,
+                "over": "2.560"
+              },
+              {
+                "label": "Jayson Tatum (3 Point FG)",
+                "hdp": 4.5,
+                "over": "4.510"
+              },
+              {
+                "label": "Jayson Tatum (3 Point FG)",
+                "hdp": 5.5,
+                "over": "8.600"
+              },
+              {
+                "label": "Jayson Tatum (3 Point FG)",
+                "hdp": 6.5,
+                "over": "16.600"
+              },
+              {
+                "label": "Jayson Tatum (3 Point FG)",
+                "hdp": 7.5,
+                "over": "27.000"
+              },
+              {
+                "label": "Jayson Tatum (Assists)",
+                "hdp": 3.5,
+                "over": "1.093"
+              },
+              {
+                "label": "Jayson Tatum (Assists)",
+                "hdp": 4.5,
+                "over": "1.238"
+              },
+              {
+                "label": "Jayson Tatum (Assists)",
+                "hdp": 5.5,
+                "over": "1.495"
+              },
+              {
+                "label": "Jayson Tatum (Assists)",
+                "hdp": 6.5,
+                "over": "1.943",
+                "under": "1.806"
+              },
+              {
+                "label": "Jayson Tatum (Assists)",
+                "hdp": 7.5,
+                "over": "2.730"
+              },
+              {
+                "label": "Jayson Tatum (Assists)",
+                "hdp": 8.5,
+                "over": "4.140"
+              },
+              {
+                "label": "Jayson Tatum (Assists)",
+                "hdp": 9.5,
+                "over": "6.580"
+              },
+              {
+                "label": "Jayson Tatum (Assists)",
+                "hdp": 10.5,
+                "over": "10.500"
+              },
+              {
+                "label": "Jayson Tatum (Assists)",
+                "hdp": 11.5,
+                "over": "17.600"
+              },
+              {
+                "label": "Jayson Tatum (Assists)",
+                "hdp": 12.5,
+                "over": "26.000"
+              },
+              {
+                "label": "Jayson Tatum (Assists 1Q)",
+                "hdp": 1.5,
+                "over": "1.368"
+              },
+              {
+                "label": "Jayson Tatum (Assists 1Q)",
+                "hdp": 2.5,
+                "over": "2.140"
+              },
+              {
+                "label": "Jayson Tatum (Assists 1Q)",
+                "hdp": 3.5,
+                "over": "3.950"
+              },
+              {
+                "label": "Jayson Tatum (Assists 1Q)",
+                "hdp": 4.5,
+                "over": "8.800"
+              },
+              {
+                "label": "Jayson Tatum (Double+Double)",
+                "hdp": 0.5,
+                "over": "2.440"
+              },
+              {
+                "label": "Jayson Tatum (Points)",
+                "hdp": 17.5,
+                "over": "1.122"
+              },
+              {
+                "label": "Jayson Tatum (Points)",
+                "hdp": 19.5,
+                "over": "1.211"
+              },
+              {
+                "label": "Jayson Tatum (Points)",
+                "hdp": 24.5,
+                "over": "1.654"
+              },
+              {
+                "label": "Jayson Tatum (Points)",
+                "hdp": 25.5,
+                "over": "1.806",
+                "under": "1.971"
+              },
+              {
+                "label": "Jayson Tatum (Points)",
+                "hdp": 29.5,
+                "over": "2.750"
+              },
+              {
+                "label": "Jayson Tatum (Points)",
+                "hdp": 34.5,
+                "over": "5.480"
+              },
+              {
+                "label": "Jayson Tatum (Points)",
+                "hdp": 39.5,
+                "over": "12.000"
+              },
+              {
+                "label": "Jayson Tatum (Points)",
+                "hdp": 44.5,
+                "over": "25.000"
+              },
+              {
+                "label": "Jayson Tatum (Points 1Q)",
+                "hdp": 2.5,
+                "over": "1.043"
+              },
+              {
+                "label": "Jayson Tatum (Points 1Q)",
+                "hdp": 3.5,
+                "over": "1.078"
+              },
+              {
+                "label": "Jayson Tatum (Points 1Q)",
+                "hdp": 4.5,
+                "over": "1.147"
+              },
+              {
+                "label": "Jayson Tatum (Points 1Q)",
+                "hdp": 5.5,
+                "over": "1.238"
+              },
+              {
+                "label": "Jayson Tatum (Points 1Q)",
+                "hdp": 6.5,
+                "over": "1.373"
+              },
+              {
+                "label": "Jayson Tatum (Points 1Q)",
+                "hdp": 7.5,
+                "over": "1.549"
+              },
+              {
+                "label": "Jayson Tatum (Points 1Q)",
+                "hdp": 8.5,
+                "over": "1.806"
+              },
+              {
+                "label": "Jayson Tatum (Points 1Q)",
+                "hdp": 9.5,
+                "over": "2.130"
+              },
+              {
+                "label": "Jayson Tatum (Points 1Q)",
+                "hdp": 10.5,
+                "over": "2.580"
+              },
+              {
+                "label": "Jayson Tatum (Points 1Q)",
+                "hdp": 11.5,
+                "over": "3.190"
+              },
+              {
+                "label": "Jayson Tatum (Points 1Q)",
+                "hdp": 12.5,
+                "over": "4.060"
+              },
+              {
+                "label": "Jayson Tatum (Points 1Q)",
+                "hdp": 13.5,
+                "over": "5.260"
+              },
+              {
+                "label": "Jayson Tatum (Points 1Q)",
+                "hdp": 14.5,
+                "over": "6.970"
+              },
+              {
+                "label": "Jayson Tatum (Points 1Q)",
+                "hdp": 15.5,
+                "over": "9.300"
+              },
+              {
+                "label": "Jayson Tatum (Pts+Asts)",
+                "hdp": 19.5,
+                "over": "1.028"
+              },
+              {
+                "label": "Jayson Tatum (Pts+Asts)",
+                "hdp": 24.5,
+                "over": "1.149"
+              },
+              {
+                "label": "Jayson Tatum (Pts+Asts)",
+                "hdp": 29.5,
+                "over": "1.472"
+              },
+              {
+                "label": "Jayson Tatum (Pts+Asts)",
+                "hdp": 32.5,
+                "over": "1.847",
+                "under": "1.901"
+              },
+              {
+                "label": "Jayson Tatum (Pts+Asts)",
+                "hdp": 34.5,
+                "over": "2.290"
+              },
+              {
+                "label": "Jayson Tatum (Pts+Asts)",
+                "hdp": 39.5,
+                "over": "4.190"
+              },
+              {
+                "label": "Jayson Tatum (Pts+Asts)",
+                "hdp": 44.5,
+                "over": "8.700"
+              },
+              {
+                "label": "Jayson Tatum (Pts+Asts)",
+                "hdp": 49.5,
+                "over": "17.600"
+              },
+              {
+                "label": "Jayson Tatum (Pts+Rebs)",
+                "hdp": 24.5,
+                "over": "1.120"
+              },
+              {
+                "label": "Jayson Tatum (Pts+Rebs)",
+                "hdp": 29.5,
+                "over": "1.366"
+              },
+              {
+                "label": "Jayson Tatum (Pts+Rebs)",
+                "hdp": 33.5,
+                "over": "1.806",
+                "under": "1.943"
+              },
+              {
+                "label": "Jayson Tatum (Pts+Rebs)",
+                "hdp": 34.5,
+                "over": "1.962"
+              },
+              {
+                "label": "Jayson Tatum (Pts+Rebs)",
+                "hdp": 39.5,
+                "over": "3.240"
+              },
+              {
+                "label": "Jayson Tatum (Pts+Rebs)",
+                "hdp": 44.5,
+                "over": "6.250"
+              },
+              {
+                "label": "Jayson Tatum (Pts+Rebs)",
+                "hdp": 49.5,
+                "over": "12.400"
+              },
+              {
+                "label": "Jayson Tatum (Pts+Rebs)",
+                "hdp": 54.5,
+                "over": "22.000"
+              },
+              {
+                "label": "Jayson Tatum (Pts+Rebs+Asts)",
+                "hdp": 29.5,
+                "over": "1.089"
+              },
+              {
+                "label": "Jayson Tatum (Pts+Rebs+Asts)",
+                "hdp": 34.5,
+                "over": "1.281"
+              },
+              {
+                "label": "Jayson Tatum (Pts+Rebs+Asts)",
+                "hdp": 39.5,
+                "over": "1.709"
+              },
+              {
+                "label": "Jayson Tatum (Pts+Rebs+Asts)",
+                "hdp": 40.5,
+                "over": "1.862",
+                "under": "1.885"
+              },
+              {
+                "label": "Jayson Tatum (Pts+Rebs+Asts)",
+                "hdp": 44.5,
+                "over": "2.670"
+              },
+              {
+                "label": "Jayson Tatum (Pts+Rebs+Asts)",
+                "hdp": 49.5,
+                "over": "4.820"
+              },
+              {
+                "label": "Jayson Tatum (Pts+Rebs+Asts)",
+                "hdp": 54.5,
+                "over": "9.500"
+              },
+              {
+                "label": "Jayson Tatum (Pts+Rebs+Asts)",
+                "hdp": 59.5,
+                "over": "17.600"
+              },
+              {
+                "label": "Jayson Tatum (Rebounds)",
+                "hdp": 3.5,
+                "over": "1.032"
+              },
+              {
+                "label": "Jayson Tatum (Rebounds)",
+                "hdp": 4.5,
+                "over": "1.102"
+              },
+              {
+                "label": "Jayson Tatum (Rebounds)",
+                "hdp": 5.5,
+                "over": "1.226"
+              },
+              {
+                "label": "Jayson Tatum (Rebounds)",
+                "hdp": 6.5,
+                "over": "1.435"
+              },
+              {
+                "label": "Jayson Tatum (Rebounds)",
+                "hdp": 7.5,
+                "over": "1.752",
+                "under": "2.010"
+              },
+              {
+                "label": "Jayson Tatum (Rebounds)",
+                "hdp": 8.5,
+                "over": "2.270"
+              },
+              {
+                "label": "Jayson Tatum (Rebounds)",
+                "hdp": 9.5,
+                "over": "3.090"
+              },
+              {
+                "label": "Jayson Tatum (Rebounds)",
+                "hdp": 10.5,
+                "over": "4.450"
+              },
+              {
+                "label": "Jayson Tatum (Rebounds)",
+                "hdp": 11.5,
+                "over": "6.600"
+              },
+              {
+                "label": "Jayson Tatum (Rebounds)",
+                "hdp": 12.5,
+                "over": "9.800"
+              },
+              {
+                "label": "Jayson Tatum (Rebounds)",
+                "hdp": 13.5,
+                "over": "15.000"
+              },
+              {
+                "label": "Jayson Tatum (Rebounds)",
+                "hdp": 14.5,
+                "over": "22.000"
+              },
+              {
+                "label": "Jayson Tatum (Rebounds)",
+                "hdp": 15.5,
+                "over": "30.000"
+              },
+              {
+                "label": "Jayson Tatum (Rebounds 1Q)",
+                "hdp": 1.5,
+                "over": "1.321"
+              },
+              {
+                "label": "Jayson Tatum (Rebounds 1Q)",
+                "hdp": 2.5,
+                "over": "1.971"
+              },
+              {
+                "label": "Jayson Tatum (Rebounds 1Q)",
+                "hdp": 3.5,
+                "over": "3.460"
+              },
+              {
+                "label": "Jayson Tatum (Rebounds 1Q)",
+                "hdp": 4.5,
+                "over": "6.930"
+              },
+              {
+                "label": "Jayson Tatum (Rebs+Asts)",
+                "hdp": 9.5,
+                "over": "1.083"
+              },
+              {
+                "label": "Jayson Tatum (Rebs+Asts)",
+                "hdp": 11.5,
+                "over": "1.256"
+              },
+              {
+                "label": "Jayson Tatum (Rebs+Asts)",
+                "hdp": 14.5,
+                "over": "1.935",
+                "under": "1.813"
+              },
+              {
+                "label": "Jayson Tatum (Rebs+Asts)",
+                "hdp": 17.5,
+                "over": "3.800"
+              },
+              {
+                "label": "Jayson Tatum (Rebs+Asts)",
+                "hdp": 19.5,
+                "over": "6.500"
+              },
+              {
+                "label": "Jayson Tatum (Rebs+Asts)",
+                "hdp": 21.5,
+                "over": "12.000"
+              },
+              {
+                "label": "Jayson Tatum (Rebs+Asts)",
+                "hdp": 24.5,
+                "over": "26.000"
+              },
+              {
+                "label": "Jayson Tatum (Steals)",
+                "hdp": 0.5,
+                "over": "1.467",
+                "under": "2.590"
+              },
+              {
+                "label": "Jayson Tatum (Steals)",
+                "hdp": 1.5,
+                "over": "3.220"
+              },
+              {
+                "label": "Jayson Tatum (Steals)",
+                "hdp": 2.5,
+                "over": "8.400"
+              },
+              {
+                "label": "Jayson Tatum (Steals)",
+                "hdp": 3.5,
+                "over": "19.400"
+              },
+              {
+                "label": "Jayson Tatum (Triple+Double)",
+                "hdp": 0.5,
+                "over": "14.200"
+              },
+              {
+                "label": "John Collins (3 Point FG)",
+                "hdp": 0.5,
+                "over": "1.355"
+              },
+              {
+                "label": "John Collins (3 Point FG)",
+                "hdp": 1.5,
+                "over": "2.530",
+                "under": "1.490"
+              },
+              {
+                "label": "John Collins (3 Point FG)",
+                "hdp": 2.5,
+                "over": "5.820"
+              },
+              {
+                "label": "John Collins (3 Point FG)",
+                "hdp": 3.5,
+                "over": "14.000"
+              },
+              {
+                "label": "John Collins (3 Point FG)",
+                "hdp": 4.5,
+                "over": "28.000"
+              },
+              {
+                "label": "John Collins (Assists)",
+                "hdp": 0.5,
+                "over": "1.448"
+              },
+              {
+                "label": "John Collins (Assists)",
+                "hdp": 2.5,
+                "over": "7.900"
+              },
+              {
+                "label": "John Collins (Assists)",
+                "hdp": 3.5,
+                "over": "20.000"
+              },
+              {
+                "label": "John Collins (Double+Double)",
+                "hdp": 0.5,
+                "over": "11.200"
+              },
+              {
+                "label": "John Collins (Points)",
+                "hdp": 5.5,
+                "over": "1.167"
+              },
+              {
+                "label": "John Collins (Points)",
+                "hdp": 7.5,
+                "over": "1.366"
+              },
+              {
+                "label": "John Collins (Points)",
+                "hdp": 9.5,
+                "over": "1.704"
+              },
+              {
+                "label": "John Collins (Points)",
+                "hdp": 10.5,
+                "over": "1.962",
+                "under": "1.820"
+              },
+              {
+                "label": "John Collins (Points)",
+                "hdp": 11.5,
+                "over": "2.260"
+              },
+              {
+                "label": "John Collins (Points)",
+                "hdp": 14.5,
+                "over": "3.880"
+              },
+              {
+                "label": "John Collins (Points)",
+                "hdp": 17.5,
+                "over": "7.100"
+              },
+              {
+                "label": "John Collins (Points)",
+                "hdp": 19.5,
+                "over": "11.000"
+              },
+              {
+                "label": "John Collins (Points)",
+                "hdp": 24.5,
+                "over": "28.000"
+              },
+              {
+                "label": "John Collins (Points 1Q)",
+                "hdp": 1.5,
+                "over": "1.286"
+              },
+              {
+                "label": "John Collins (Points 1Q)",
+                "hdp": 2.5,
+                "over": "1.813"
+              },
+              {
+                "label": "John Collins (Points 1Q)",
+                "hdp": 3.5,
+                "over": "2.280"
+              },
+              {
+                "label": "John Collins (Points 1Q)",
+                "hdp": 4.5,
+                "over": "3.130"
+              },
+              {
+                "label": "John Collins (Points 1Q)",
+                "hdp": 5.5,
+                "over": "4.700"
+              },
+              {
+                "label": "John Collins (Points 1Q)",
+                "hdp": 6.5,
+                "over": "6.820"
+              },
+              {
+                "label": "John Collins (Points 1Q)",
+                "hdp": 7.5,
+                "over": "10.400"
+              },
+              {
+                "label": "John Collins (Pts+Asts)",
+                "hdp": 4.5,
+                "over": "1.053"
+              },
+              {
+                "label": "John Collins (Pts+Asts)",
+                "hdp": 9.5,
+                "over": "1.498"
+              },
+              {
+                "label": "John Collins (Pts+Asts)",
+                "hdp": 11.5,
+                "over": "1.917",
+                "under": "1.833"
+              },
+              {
+                "label": "John Collins (Pts+Asts)",
+                "hdp": 14.5,
+                "over": "3.030"
+              },
+              {
+                "label": "John Collins (Pts+Asts)",
+                "hdp": 19.5,
+                "over": "7.900"
+              },
+              {
+                "label": "John Collins (Pts+Asts)",
+                "hdp": 24.5,
+                "over": "20.200"
+              },
+              {
+                "label": "John Collins (Pts+Rebs)",
+                "hdp": 9.5,
+                "over": "1.120"
+              },
+              {
+                "label": "John Collins (Pts+Rebs)",
+                "hdp": 14.5,
+                "over": "1.592"
+              },
+              {
+                "label": "John Collins (Pts+Rebs)",
+                "hdp": 16.5,
+                "over": "1.980",
+                "under": "1.775"
+              },
+              {
+                "label": "John Collins (Pts+Rebs)",
+                "hdp": 19.5,
+                "over": "2.940"
+              },
+              {
+                "label": "John Collins (Pts+Rebs)",
+                "hdp": 24.5,
+                "over": "6.780"
+              },
+              {
+                "label": "John Collins (Pts+Rebs)",
+                "hdp": 29.5,
+                "over": "16.200"
+              },
+              {
+                "label": "John Collins (Pts+Rebs+Asts)",
+                "hdp": 9.5,
+                "over": "1.083"
+              },
+              {
+                "label": "John Collins (Pts+Rebs+Asts)",
+                "hdp": 14.5,
+                "over": "1.448"
+              },
+              {
+                "label": "John Collins (Pts+Rebs+Asts)",
+                "hdp": 17.5,
+                "over": "1.962",
+                "under": "1.794"
+              },
+              {
+                "label": "John Collins (Pts+Rebs+Asts)",
+                "hdp": 19.5,
+                "over": "2.520"
+              },
+              {
+                "label": "John Collins (Pts+Rebs+Asts)",
+                "hdp": 24.5,
+                "over": "5.440"
+              },
+              {
+                "label": "John Collins (Pts+Rebs+Asts)",
+                "hdp": 29.5,
+                "over": "13.000"
+              },
+              {
+                "label": "John Collins (Pts+Rebs+Asts)",
+                "hdp": 34.5,
+                "over": "26.000"
+              },
+              {
+                "label": "John Collins (Rebounds)",
+                "hdp": 2.5,
+                "over": "1.075"
+              },
+              {
+                "label": "John Collins (Rebounds)",
+                "hdp": 3.5,
+                "over": "1.210"
+              },
+              {
+                "label": "John Collins (Rebounds)",
+                "hdp": 4.5,
+                "over": "1.452"
+              },
+              {
+                "label": "John Collins (Rebounds)",
+                "hdp": 5.5,
+                "over": "1.855",
+                "under": "1.885"
+              },
+              {
+                "label": "John Collins (Rebounds)",
+                "hdp": 6.5,
+                "over": "2.520"
+              },
+              {
+                "label": "John Collins (Rebounds)",
+                "hdp": 7.5,
+                "over": "3.630"
+              },
+              {
+                "label": "John Collins (Rebounds)",
+                "hdp": 8.5,
+                "over": "5.510"
+              },
+              {
+                "label": "John Collins (Rebounds)",
+                "hdp": 9.5,
+                "over": "8.500"
+              },
+              {
+                "label": "John Collins (Rebounds)",
+                "hdp": 10.5,
+                "over": "13.000"
+              },
+              {
+                "label": "John Collins (Rebounds)",
+                "hdp": 11.5,
+                "over": "19.600"
+              },
+              {
+                "label": "John Collins (Rebounds)",
+                "hdp": 12.5,
+                "over": "28.000"
+              },
+              {
+                "label": "John Collins (Rebounds 1Q)",
+                "hdp": 1.5,
+                "over": "1.885"
+              },
+              {
+                "label": "John Collins (Rebounds 1Q)",
+                "hdp": 2.5,
+                "over": "3.760"
+              },
+              {
+                "label": "John Collins (Rebounds 1Q)",
+                "hdp": 3.5,
+                "over": "9.100"
+              },
+              {
+                "label": "John Collins (Rebs+Asts)",
+                "hdp": 4.5,
+                "over": "1.235"
+              },
+              {
+                "label": "John Collins (Rebs+Asts)",
+                "hdp": 6.5,
+                "over": "1.826",
+                "under": "1.917"
+              },
+              {
+                "label": "John Collins (Rebs+Asts)",
+                "hdp": 7.5,
+                "over": "2.400"
+              },
+              {
+                "label": "John Collins (Rebs+Asts)",
+                "hdp": 9.5,
+                "over": "4.600"
+              },
+              {
+                "label": "John Collins (Rebs+Asts)",
+                "hdp": 11.5,
+                "over": "10.000"
+              },
+              {
+                "label": "John Collins (Rebs+Asts)",
+                "hdp": 14.5,
+                "over": "26.000"
+              },
+              {
+                "label": "Kevin Huerter (3 Point FG)",
+                "hdp": 0.5,
+                "over": "1.331"
+              },
+              {
+                "label": "Kevin Huerter (3 Point FG)",
+                "hdp": 1.5,
+                "over": "2.430",
+                "under": "1.526"
+              },
+              {
+                "label": "Kevin Huerter (3 Point FG)",
+                "hdp": 2.5,
+                "over": "5.510"
+              },
+              {
+                "label": "Kevin Huerter (3 Point FG)",
+                "hdp": 3.5,
+                "over": "12.800"
+              },
+              {
+                "label": "Kevin Huerter (3 Point FG)",
+                "hdp": 4.5,
+                "over": "26.000"
+              },
+              {
+                "label": "Kevin Huerter (Assists)",
+                "hdp": 2.5,
+                "over": "1.680",
+                "under": "2.120"
+              },
+              {
+                "label": "Kevin Huerter (Assists)",
+                "hdp": 3.5,
+                "over": "2.610"
+              },
+              {
+                "label": "Kevin Huerter (Assists)",
+                "hdp": 4.5,
+                "over": "4.500"
+              },
+              {
+                "label": "Kevin Huerter (Assists)",
+                "hdp": 5.5,
+                "over": "8.300"
+              },
+              {
+                "label": "Kevin Huerter (Assists)",
+                "hdp": 6.5,
+                "over": "14.600"
+              },
+              {
+                "label": "Kevin Huerter (Assists)",
+                "hdp": 7.5,
+                "over": "25.000"
+              },
+              {
+                "label": "Kevin Huerter (Double+Double)",
+                "hdp": 0.5,
+                "over": "58.000"
+              },
+              {
+                "label": "Kevin Huerter (Points)",
+                "hdp": 5.5,
+                "over": "1.317"
+              },
+              {
+                "label": "Kevin Huerter (Points)",
+                "hdp": 7.5,
+                "over": "1.637"
+              },
+              {
+                "label": "Kevin Huerter (Points)",
+                "hdp": 8.5,
+                "over": "1.901",
+                "under": "1.870"
+              },
+              {
+                "label": "Kevin Huerter (Points)",
+                "hdp": 9.5,
+                "over": "2.200"
+              },
+              {
+                "label": "Kevin Huerter (Points)",
+                "hdp": 11.5,
+                "over": "3.130"
+              },
+              {
+                "label": "Kevin Huerter (Points)",
+                "hdp": 14.5,
+                "over": "5.770"
+              },
+              {
+                "label": "Kevin Huerter (Points)",
+                "hdp": 17.5,
+                "over": "11.200"
+              },
+              {
+                "label": "Kevin Huerter (Points)",
+                "hdp": 19.5,
+                "over": "17.400"
+              },
+              {
+                "label": "Kevin Huerter (Pts+Asts)",
+                "hdp": 4.5,
+                "over": "1.048"
+              },
+              {
+                "label": "Kevin Huerter (Pts+Asts)",
+                "hdp": 9.5,
+                "over": "1.476"
+              },
+              {
+                "label": "Kevin Huerter (Pts+Asts)",
+                "hdp": 11.5,
+                "over": "1.862",
+                "under": "1.877"
+              },
+              {
+                "label": "Kevin Huerter (Pts+Asts)",
+                "hdp": 14.5,
+                "over": "2.960"
+              },
+              {
+                "label": "Kevin Huerter (Pts+Asts)",
+                "hdp": 19.5,
+                "over": "7.700"
+              },
+              {
+                "label": "Kevin Huerter (Pts+Asts)",
+                "hdp": 24.5,
+                "over": "20.000"
+              },
+              {
+                "label": "Kevin Huerter (Pts+Rebs)",
+                "hdp": 4.5,
+                "over": "1.056"
+              },
+              {
+                "label": "Kevin Huerter (Pts+Rebs)",
+                "hdp": 9.5,
+                "over": "1.488"
+              },
+              {
+                "label": "Kevin Huerter (Pts+Rebs)",
+                "hdp": 11.5,
+                "over": "1.893",
+                "under": "1.855"
+              },
+              {
+                "label": "Kevin Huerter (Pts+Rebs)",
+                "hdp": 14.5,
+                "over": "2.940"
+              },
+              {
+                "label": "Kevin Huerter (Pts+Rebs)",
+                "hdp": 19.5,
+                "over": "7.500"
+              },
+              {
+                "label": "Kevin Huerter (Pts+Rebs)",
+                "hdp": 24.5,
+                "over": "19.000"
+              },
+              {
+                "label": "Kevin Huerter (Pts+Rebs+Asts)",
+                "hdp": 9.5,
+                "over": "1.202"
+              },
+              {
+                "label": "Kevin Huerter (Pts+Rebs+Asts)",
+                "hdp": 14.5,
+                "over": "1.870",
+                "under": "1.877"
+              },
+              {
+                "label": "Kevin Huerter (Pts+Rebs+Asts)",
+                "hdp": 19.5,
+                "over": "3.910"
+              },
+              {
+                "label": "Kevin Huerter (Pts+Rebs+Asts)",
+                "hdp": 24.5,
+                "over": "9.700"
+              },
+              {
+                "label": "Kevin Huerter (Pts+Rebs+Asts)",
+                "hdp": 29.5,
+                "over": "22.000"
+              },
+              {
+                "label": "Kevin Huerter (Rebounds)",
+                "hdp": 2.5,
+                "over": "1.741",
+                "under": "2.030"
+              },
+              {
+                "label": "Kevin Huerter (Rebounds)",
+                "hdp": 3.5,
+                "over": "2.700"
+              },
+              {
+                "label": "Kevin Huerter (Rebounds)",
+                "hdp": 4.5,
+                "over": "4.650"
+              },
+              {
+                "label": "Kevin Huerter (Rebounds)",
+                "hdp": 5.5,
+                "over": "8.300"
+              },
+              {
+                "label": "Kevin Huerter (Rebounds)",
+                "hdp": 6.5,
+                "over": "15.000"
+              },
+              {
+                "label": "Kevin Huerter (Rebounds)",
+                "hdp": 7.5,
+                "over": "25.000"
+              },
+              {
+                "label": "Kevin Huerter (Rebs+Asts)",
+                "hdp": 5.5,
+                "over": "1.800",
+                "under": "1.952"
+              },
+              {
+                "label": "Mitchell Robinson (Double+Double)",
+                "hdp": 0.5,
+                "over": "18.400"
+              },
+              {
+                "label": "Mitchell Robinson (Points)",
+                "hdp": 4.5,
+                "over": "1.877"
+              },
+              {
+                "label": "Mitchell Robinson (Points)",
+                "hdp": 5.5,
+                "over": "2.090"
+              },
+              {
+                "label": "Mitchell Robinson (Points)",
+                "hdp": 7.5,
+                "over": "3.530"
+              },
+              {
+                "label": "Mitchell Robinson (Points)",
+                "hdp": 9.5,
+                "over": "6.420"
+              },
+              {
+                "label": "Mitchell Robinson (Points)",
+                "hdp": 11.5,
+                "over": "12.000"
+              },
+              {
+                "label": "Mitchell Robinson (Points)",
+                "hdp": 14.5,
+                "over": "27.000"
+              },
+              {
+                "label": "Mitchell Robinson (Pts+Rebs)",
+                "hdp": 4.5,
+                "over": "1.067"
+              },
+              {
+                "label": "Mitchell Robinson (Pts+Rebs)",
+                "hdp": 9.5,
+                "over": "1.595"
+              },
+              {
+                "label": "Mitchell Robinson (Pts+Rebs)",
+                "hdp": 10.5,
+                "over": "1.794"
+              },
+              {
+                "label": "Mitchell Robinson (Pts+Rebs)",
+                "hdp": 14.5,
+                "over": "3.420"
+              },
+              {
+                "label": "Mitchell Robinson (Pts+Rebs)",
+                "hdp": 19.5,
+                "over": "9.500"
+              },
+              {
+                "label": "Mitchell Robinson (Pts+Rebs)",
+                "hdp": 24.5,
+                "over": "23.000"
+              },
+              {
+                "label": "Mitchell Robinson (Rebounds)",
+                "hdp": 2.5,
+                "over": "1.098"
+              },
+              {
+                "label": "Mitchell Robinson (Rebounds)",
+                "hdp": 3.5,
+                "over": "1.229"
+              },
+              {
+                "label": "Mitchell Robinson (Rebounds)",
+                "hdp": 4.5,
+                "over": "1.435"
+              },
+              {
+                "label": "Mitchell Robinson (Rebounds)",
+                "hdp": 5.5,
+                "over": "1.758",
+                "under": "2.010"
+              },
+              {
+                "label": "Mitchell Robinson (Rebounds)",
+                "hdp": 6.5,
+                "over": "2.240"
+              },
+              {
+                "label": "Mitchell Robinson (Rebounds)",
+                "hdp": 7.5,
+                "over": "3.000"
+              },
+              {
+                "label": "Mitchell Robinson (Rebounds)",
+                "hdp": 8.5,
+                "over": "4.130"
+              },
+              {
+                "label": "Mitchell Robinson (Rebounds)",
+                "hdp": 9.5,
+                "over": "5.860"
+              },
+              {
+                "label": "Mitchell Robinson (Rebounds)",
+                "hdp": 10.5,
+                "over": "8.300"
+              },
+              {
+                "label": "Mitchell Robinson (Rebounds)",
+                "hdp": 11.5,
+                "over": "12.200"
+              },
+              {
+                "label": "Mitchell Robinson (Rebounds)",
+                "hdp": 12.5,
+                "over": "16.800"
+              },
+              {
+                "label": "Mitchell Robinson (Rebounds)",
+                "hdp": 13.5,
+                "over": "23.000"
+              },
+              {
+                "label": "Mitchell Robinson (Rebounds)",
+                "hdp": 14.5,
+                "over": "30.000"
+              },
+              {
+                "label": "Neemias Queta (Assists)",
+                "hdp": 1.5,
+                "over": "1.595"
+              },
+              {
+                "label": "Neemias Queta (Assists)",
+                "hdp": 2.5,
+                "over": "2.740"
+              },
+              {
+                "label": "Neemias Queta (Assists)",
+                "hdp": 3.5,
+                "over": "5.420"
+              },
+              {
+                "label": "Neemias Queta (Assists)",
+                "hdp": 4.5,
+                "over": "11.200"
+              },
+              {
+                "label": "Neemias Queta (Assists)",
+                "hdp": 5.5,
+                "over": "22.000"
+              },
+              {
+                "label": "Neemias Queta (Blocks)",
+                "hdp": 0.5,
+                "over": "1.403"
+              },
+              {
+                "label": "Neemias Queta (Blocks)",
+                "hdp": 1.5,
+                "over": "2.730",
+                "under": "1.427"
+              },
+              {
+                "label": "Neemias Queta (Blocks)",
+                "hdp": 2.5,
+                "over": "6.470"
+              },
+              {
+                "label": "Neemias Queta (Blocks)",
+                "hdp": 3.5,
+                "over": "15.200"
+              },
+              {
+                "label": "Neemias Queta (Double+Double)",
+                "hdp": 0.5,
+                "over": "6.370"
+              },
+              {
+                "label": "Neemias Queta (Points)",
+                "hdp": 5.5,
+                "over": "1.231"
+              },
+              {
+                "label": "Neemias Queta (Points)",
+                "hdp": 7.5,
+                "over": "1.524"
+              },
+              {
+                "label": "Neemias Queta (Points)",
+                "hdp": 8.5,
+                "over": "1.800",
+                "under": "1.980"
+              },
+              {
+                "label": "Neemias Queta (Points)",
+                "hdp": 9.5,
+                "over": "2.040"
+              },
+              {
+                "label": "Neemias Queta (Points)",
+                "hdp": 11.5,
+                "over": "2.940"
+              },
+              {
+                "label": "Neemias Queta (Points)",
+                "hdp": 14.5,
+                "over": "5.790"
+              },
+              {
+                "label": "Neemias Queta (Points)",
+                "hdp": 17.5,
+                "over": "11.400"
+              },
+              {
+                "label": "Neemias Queta (Points)",
+                "hdp": 19.5,
+                "over": "18.200"
+              },
+              {
+                "label": "Neemias Queta (Points 1Q)",
+                "hdp": 1.5,
+                "over": "1.355"
+              },
+              {
+                "label": "Neemias Queta (Points 1Q)",
+                "hdp": 2.5,
+                "over": "2.260"
+              },
+              {
+                "label": "Neemias Queta (Points 1Q)",
+                "hdp": 3.5,
+                "over": "2.570"
+              },
+              {
+                "label": "Neemias Queta (Points 1Q)",
+                "hdp": 4.5,
+                "over": "4.740"
+              },
+              {
+                "label": "Neemias Queta (Points 1Q)",
+                "hdp": 5.5,
+                "over": "6.310"
+              },
+              {
+                "label": "Neemias Queta (Pts+Asts)",
+                "hdp": 4.5,
+                "over": "1.052"
+              },
+              {
+                "label": "Neemias Queta (Pts+Asts)",
+                "hdp": 9.5,
+                "over": "1.556"
+              },
+              {
+                "label": "Neemias Queta (Pts+Asts)",
+                "hdp": 10.5,
+                "over": "1.775",
+                "under": "1.980"
+              },
+              {
+                "label": "Neemias Queta (Pts+Asts)",
+                "hdp": 14.5,
+                "over": "3.370"
+              },
+              {
+                "label": "Neemias Queta (Pts+Asts)",
+                "hdp": 19.5,
+                "over": "9.800"
+              },
+              {
+                "label": "Neemias Queta (Pts+Asts)",
+                "hdp": 24.5,
+                "over": "23.000"
+              },
+              {
+                "label": "Neemias Queta (Pts+Rebs)",
+                "hdp": 9.5,
+                "over": "1.119"
+              },
+              {
+                "label": "Neemias Queta (Pts+Rebs)",
+                "hdp": 14.5,
+                "over": "1.599"
+              },
+              {
+                "label": "Neemias Queta (Pts+Rebs)",
+                "hdp": 15.5,
+                "over": "1.781",
+                "under": "1.980"
+              },
+              {
+                "label": "Neemias Queta (Pts+Rebs)",
+                "hdp": 19.5,
+                "over": "2.980"
+              },
+              {
+                "label": "Neemias Queta (Pts+Rebs)",
+                "hdp": 24.5,
+                "over": "6.980"
+              },
+              {
+                "label": "Neemias Queta (Pts+Rebs)",
+                "hdp": 29.5,
+                "over": "16.200"
+              },
+              {
+                "label": "Neemias Queta (Pts+Rebs+Asts)",
+                "hdp": 9.5,
+                "over": "1.060"
+              },
+              {
+                "label": "Neemias Queta (Pts+Rebs+Asts)",
+                "hdp": 14.5,
+                "over": "1.360"
+              },
+              {
+                "label": "Neemias Queta (Pts+Rebs+Asts)",
+                "hdp": 18.5,
+                "over": "1.971",
+                "under": "1.781"
+              },
+              {
+                "label": "Neemias Queta (Pts+Rebs+Asts)",
+                "hdp": 19.5,
+                "over": "2.210"
+              },
+              {
+                "label": "Neemias Queta (Pts+Rebs+Asts)",
+                "hdp": 24.5,
+                "over": "4.530"
+              },
+              {
+                "label": "Neemias Queta (Pts+Rebs+Asts)",
+                "hdp": 29.5,
+                "over": "10.600"
+              },
+              {
+                "label": "Neemias Queta (Pts+Rebs+Asts)",
+                "hdp": 34.5,
+                "over": "22.000"
+              },
+              {
+                "label": "Neemias Queta (Rebounds)",
+                "hdp": 2.5,
+                "over": "1.025"
+              },
+              {
+                "label": "Neemias Queta (Rebounds)",
+                "hdp": 3.5,
+                "over": "1.098"
+              },
+              {
+                "label": "Neemias Queta (Rebounds)",
+                "hdp": 4.5,
+                "over": "1.219"
+              },
+              {
+                "label": "Neemias Queta (Rebounds)",
+                "hdp": 5.5,
+                "over": "1.417"
+              },
+              {
+                "label": "Neemias Queta (Rebounds)",
+                "hdp": 6.5,
+                "over": "1.714",
+                "under": "2.060"
+              },
+              {
+                "label": "Neemias Queta (Rebounds)",
+                "hdp": 7.5,
+                "over": "2.200"
+              },
+              {
+                "label": "Neemias Queta (Rebounds)",
+                "hdp": 8.5,
+                "over": "2.950"
+              },
+              {
+                "label": "Neemias Queta (Rebounds)",
+                "hdp": 9.5,
+                "over": "4.140"
+              },
+              {
+                "label": "Neemias Queta (Rebounds)",
+                "hdp": 10.5,
+                "over": "5.870"
+              },
+              {
+                "label": "Neemias Queta (Rebounds)",
+                "hdp": 11.5,
+                "over": "8.600"
+              },
+              {
+                "label": "Neemias Queta (Rebounds)",
+                "hdp": 12.5,
+                "over": "12.400"
+              },
+              {
+                "label": "Neemias Queta (Rebounds)",
+                "hdp": 13.5,
+                "over": "17.400"
+              },
+              {
+                "label": "Neemias Queta (Rebounds)",
+                "hdp": 14.5,
+                "over": "23.000"
+              },
+              {
+                "label": "Neemias Queta (Rebounds 1Q)",
+                "hdp": 1.5,
+                "over": "1.559"
+              },
+              {
+                "label": "Neemias Queta (Rebounds 1Q)",
+                "hdp": 2.5,
+                "over": "2.620"
+              },
+              {
+                "label": "Neemias Queta (Rebounds 1Q)",
+                "hdp": 3.5,
+                "over": "5.230"
+              },
+              {
+                "label": "Neemias Queta (Rebounds 1Q)",
+                "hdp": 4.5,
+                "over": "12.000"
+              },
+              {
+                "label": "Neemias Queta (Rebs+Asts)",
+                "hdp": 4.5,
+                "over": "1.071"
+              },
+              {
+                "label": "Neemias Queta (Rebs+Asts)",
+                "hdp": 7.5,
+                "over": "1.465"
+              },
+              {
+                "label": "Neemias Queta (Rebs+Asts)",
+                "hdp": 8.5,
+                "over": "1.741",
+                "under": "2.030"
+              },
+              {
+                "label": "Neemias Queta (Rebs+Asts)",
+                "hdp": 9.5,
+                "over": "2.150"
+              },
+              {
+                "label": "Neemias Queta (Rebs+Asts)",
+                "hdp": 11.5,
+                "over": "3.500"
+              },
+              {
+                "label": "Neemias Queta (Rebs+Asts)",
+                "hdp": 14.5,
+                "over": "8.500"
+              },
+              {
+                "label": "Neemias Queta (Rebs+Asts)",
+                "hdp": 17.5,
+                "over": "21.000"
+              },
+              {
+                "label": "Paul George (3 Point FG)",
+                "hdp": 0.5,
+                "over": "1.034"
+              },
+              {
+                "label": "Paul George (3 Point FG)",
+                "hdp": 1.5,
+                "over": "1.236"
+              },
+              {
+                "label": "Paul George (3 Point FG)",
+                "hdp": 2.5,
+                "over": "1.709",
+                "under": "2.070"
+              },
+              {
+                "label": "Paul George (3 Point FG)",
+                "hdp": 3.5,
+                "over": "2.740"
+              },
+              {
+                "label": "Paul George (3 Point FG)",
+                "hdp": 4.5,
+                "over": "4.910"
+              },
+              {
+                "label": "Paul George (3 Point FG)",
+                "hdp": 5.5,
+                "over": "9.100"
+              },
+              {
+                "label": "Paul George (3 Point FG)",
+                "hdp": 6.5,
+                "over": "17.800"
+              },
+              {
+                "label": "Paul George (3 Point FG)",
+                "hdp": 7.5,
+                "over": "29.000"
+              },
+              {
+                "label": "Paul George (Assists)",
+                "hdp": 2.5,
+                "over": "1.366"
+              },
+              {
+                "label": "Paul George (Assists)",
+                "hdp": 3.5,
+                "over": "1.917",
+                "under": "1.833"
+              },
+              {
+                "label": "Paul George (Assists)",
+                "hdp": 4.5,
+                "over": "2.980"
+              },
+              {
+                "label": "Paul George (Assists)",
+                "hdp": 5.5,
+                "over": "5.150"
+              },
+              {
+                "label": "Paul George (Assists)",
+                "hdp": 6.5,
+                "over": "9.500"
+              },
+              {
+                "label": "Paul George (Assists)",
+                "hdp": 7.5,
+                "over": "17.200"
+              },
+              {
+                "label": "Paul George (Assists)",
+                "hdp": 8.5,
+                "over": "26.000"
+              },
+              {
+                "label": "Paul George (Double+Double)",
+                "hdp": 0.5,
+                "over": "15.400"
+              },
+              {
+                "label": "Paul George (Points)",
+                "hdp": 9.5,
+                "over": "1.088"
+              },
+              {
+                "label": "Paul George (Points)",
+                "hdp": 11.5,
+                "over": "1.180"
+              },
+              {
+                "label": "Paul George (Points)",
+                "hdp": 14.5,
+                "over": "1.426"
+              },
+              {
+                "label": "Paul George (Points)",
+                "hdp": 17.5,
+                "over": "1.877",
+                "under": "1.901"
+              },
+              {
+                "label": "Paul George (Points)",
+                "hdp": 19.5,
+                "over": "2.350"
+              },
+              {
+                "label": "Paul George (Points)",
+                "hdp": 24.5,
+                "over": "4.820"
+              },
+              {
+                "label": "Paul George (Points)",
+                "hdp": 29.5,
+                "over": "11.400"
+              },
+              {
+                "label": "Paul George (Points)",
+                "hdp": 34.5,
+                "over": "24.000"
+              },
+              {
+                "label": "Paul George (Points 1Q)",
+                "hdp": 1.5,
+                "over": "1.164"
+              },
+              {
+                "label": "Paul George (Points 1Q)",
+                "hdp": 2.5,
+                "over": "1.415"
+              },
+              {
+                "label": "Paul George (Points 1Q)",
+                "hdp": 3.5,
+                "over": "1.725"
+              },
+              {
+                "label": "Paul George (Points 1Q)",
+                "hdp": 4.5,
+                "over": "2.040"
+              },
+              {
+                "label": "Paul George (Points 1Q)",
+                "hdp": 5.5,
+                "over": "2.800"
+              },
+              {
+                "label": "Paul George (Points 1Q)",
+                "hdp": 6.5,
+                "over": "3.740"
+              },
+              {
+                "label": "Paul George (Points 1Q)",
+                "hdp": 7.5,
+                "over": "4.980"
+              },
+              {
+                "label": "Paul George (Points 1Q)",
+                "hdp": 8.5,
+                "over": "7.300"
+              },
+              {
+                "label": "Paul George (Points 1Q)",
+                "hdp": 9.5,
+                "over": "10.500"
+              },
+              {
+                "label": "Paul George (Pts+Asts)",
+                "hdp": 14.5,
+                "over": "1.159"
+              },
+              {
+                "label": "Paul George (Pts+Asts)",
+                "hdp": 19.5,
+                "over": "1.578"
+              },
+              {
+                "label": "Paul George (Pts+Asts)",
+                "hdp": 21.5,
+                "over": "1.901",
+                "under": "1.847"
+              },
+              {
+                "label": "Paul George (Pts+Asts)",
+                "hdp": 24.5,
+                "over": "2.660"
+              },
+              {
+                "label": "Paul George (Pts+Asts)",
+                "hdp": 29.5,
+                "over": "5.540"
+              },
+              {
+                "label": "Paul George (Pts+Asts)",
+                "hdp": 34.5,
+                "over": "12.600"
+              },
+              {
+                "label": "Paul George (Pts+Asts)",
+                "hdp": 39.5,
+                "over": "25.000"
+              },
+              {
+                "label": "Paul George (Pts+Rebs)",
+                "hdp": 14.5,
+                "over": "1.115"
+              },
+              {
+                "label": "Paul George (Pts+Rebs)",
+                "hdp": 19.5,
+                "over": "1.441"
+              },
+              {
+                "label": "Paul George (Pts+Rebs)",
+                "hdp": 22.5,
+                "over": "1.840",
+                "under": "1.901"
+              },
+              {
+                "label": "Paul George (Pts+Rebs)",
+                "hdp": 24.5,
+                "over": "2.270"
+              },
+              {
+                "label": "Paul George (Pts+Rebs)",
+                "hdp": 29.5,
+                "over": "4.360"
+              },
+              {
+                "label": "Paul George (Pts+Rebs)",
+                "hdp": 34.5,
+                "over": "9.200"
+              },
+              {
+                "label": "Paul George (Pts+Rebs)",
+                "hdp": 39.5,
+                "over": "18.600"
+              },
+              {
+                "label": "Paul George (Pts+Rebs+Asts)",
+                "hdp": 14.5,
+                "over": "1.033"
+              },
+              {
+                "label": "Paul George (Pts+Rebs+Asts)",
+                "hdp": 19.5,
+                "over": "1.193"
+              },
+              {
+                "label": "Paul George (Pts+Rebs+Asts)",
+                "hdp": 24.5,
+                "over": "1.602"
+              },
+              {
+                "label": "Paul George (Pts+Rebs+Asts)",
+                "hdp": 26.5,
+                "over": "1.901",
+                "under": "1.847"
+              },
+              {
+                "label": "Paul George (Pts+Rebs+Asts)",
+                "hdp": 29.5,
+                "over": "2.600"
+              },
+              {
+                "label": "Paul George (Pts+Rebs+Asts)",
+                "hdp": 34.5,
+                "over": "4.970"
+              },
+              {
+                "label": "Paul George (Pts+Rebs+Asts)",
+                "hdp": 39.5,
+                "over": "10.900"
+              },
+              {
+                "label": "Paul George (Pts+Rebs+Asts)",
+                "hdp": 44.5,
+                "over": "21.000"
+              },
+              {
+                "label": "Paul George (Rebounds)",
+                "hdp": 2.5,
+                "over": "1.130"
+              },
+              {
+                "label": "Paul George (Rebounds)",
+                "hdp": 3.5,
+                "over": "1.338"
+              },
+              {
+                "label": "Paul George (Rebounds)",
+                "hdp": 4.5,
+                "over": "1.730",
+                "under": "2.040"
+              },
+              {
+                "label": "Paul George (Rebounds)",
+                "hdp": 5.5,
+                "over": "2.410"
+              },
+              {
+                "label": "Paul George (Rebounds)",
+                "hdp": 6.5,
+                "over": "3.610"
+              },
+              {
+                "label": "Paul George (Rebounds)",
+                "hdp": 7.5,
+                "over": "5.810"
+              },
+              {
+                "label": "Paul George (Rebounds)",
+                "hdp": 8.5,
+                "over": "9.700"
+              },
+              {
+                "label": "Paul George (Rebounds)",
+                "hdp": 9.5,
+                "over": "15.400"
+              },
+              {
+                "label": "Paul George (Rebounds)",
+                "hdp": 10.5,
+                "over": "23.000"
+              },
+              {
+                "label": "Paul George (Rebounds 1Q)",
+                "hdp": 1.5,
+                "over": "2.290"
+              },
+              {
+                "label": "Paul George (Rebounds 1Q)",
+                "hdp": 2.5,
+                "over": "5.280"
+              },
+              {
+                "label": "Paul George (Rebs+Asts)",
+                "hdp": 4.5,
+                "over": "1.063"
+              },
+              {
+                "label": "Paul George (Rebs+Asts)",
+                "hdp": 7.5,
+                "over": "1.541"
+              },
+              {
+                "label": "Paul George (Rebs+Asts)",
+                "hdp": 8.5,
+                "over": "1.926",
+                "under": "1.826"
+              },
+              {
+                "label": "Paul George (Rebs+Asts)",
+                "hdp": 9.5,
+                "over": "2.450"
+              },
+              {
+                "label": "Paul George (Rebs+Asts)",
+                "hdp": 11.5,
+                "over": "4.700"
+              },
+              {
+                "label": "Paul George (Rebs+Asts)",
+                "hdp": 14.5,
+                "over": "14.000"
+              },
+              {
+                "label": "Paul George (Steals)",
+                "hdp": 0.5,
+                "over": "1.208"
+              },
+              {
+                "label": "Paul George (Steals)",
+                "hdp": 1.5,
+                "over": "1.971",
+                "under": "1.781"
+              },
+              {
+                "label": "Paul George (Steals)",
+                "hdp": 2.5,
+                "over": "4.040"
+              },
+              {
+                "label": "Paul George (Steals)",
+                "hdp": 3.5,
+                "over": "9.200"
+              },
+              {
+                "label": "Paul George (Steals)",
+                "hdp": 4.5,
+                "over": "19.200"
+              },
+              {
+                "label": "Paul George (Triple+Double)",
+                "hdp": 0.5,
+                "over": "93.000"
+              },
+              {
+                "label": "Paul Reed (3 Point FG)",
+                "hdp": 0.5,
+                "over": "3.380"
+              },
+              {
+                "label": "Paul Reed (3 Point FG)",
+                "hdp": 1.5,
+                "over": "14.600"
+              },
+              {
+                "label": "Paul Reed (Assists)",
+                "hdp": 1.5,
+                "over": "1.654"
+              },
+              {
+                "label": "Paul Reed (Assists)",
+                "hdp": 2.5,
+                "over": "2.730"
+              },
+              {
+                "label": "Paul Reed (Assists)",
+                "hdp": 3.5,
+                "over": "4.950"
+              },
+              {
+                "label": "Paul Reed (Assists)",
+                "hdp": 4.5,
+                "over": "9.300"
+              },
+              {
+                "label": "Paul Reed (Assists)",
+                "hdp": 5.5,
+                "over": "17.600"
+              },
+              {
+                "label": "Paul Reed (Assists)",
+                "hdp": 6.5,
+                "over": "29.000"
+              },
+              {
+                "label": "Paul Reed (Double+Double)",
+                "hdp": 0.5,
+                "over": "7.300"
+              },
+              {
+                "label": "Paul Reed (Points)",
+                "hdp": 5.5,
+                "over": "1.213"
+              },
+              {
+                "label": "Paul Reed (Points)",
+                "hdp": 7.5,
+                "over": "1.483"
+              },
+              {
+                "label": "Paul Reed (Points)",
+                "hdp": 9.5,
+                "over": "1.952",
+                "under": "1.820"
+              },
+              {
+                "label": "Paul Reed (Points)",
+                "hdp": 11.5,
+                "over": "2.680"
+              },
+              {
+                "label": "Paul Reed (Points)",
+                "hdp": 14.5,
+                "over": "4.950"
+              },
+              {
+                "label": "Paul Reed (Points)",
+                "hdp": 17.5,
+                "over": "9.400"
+              },
+              {
+                "label": "Paul Reed (Points)",
+                "hdp": 19.5,
+                "over": "14.400"
+              },
+              {
+                "label": "Paul Reed (Pts+Asts)",
+                "hdp": 4.5,
+                "over": "1.054"
+              },
+              {
+                "label": "Paul Reed (Pts+Asts)",
+                "hdp": 9.5,
+                "over": "1.505"
+              },
+              {
+                "label": "Paul Reed (Pts+Asts)",
+                "hdp": 11.5,
+                "over": "1.917",
+                "under": "1.826"
+              },
+              {
+                "label": "Paul Reed (Pts+Asts)",
+                "hdp": 14.5,
+                "over": "3.070"
+              },
+              {
+                "label": "Paul Reed (Pts+Asts)",
+                "hdp": 19.5,
+                "over": "8.100"
+              },
+              {
+                "label": "Paul Reed (Pts+Asts)",
+                "hdp": 24.5,
+                "over": "21.000"
+              },
+              {
+                "label": "Paul Reed (Pts+Rebs)",
+                "hdp": 9.5,
+                "over": "1.156"
+              },
+              {
+                "label": "Paul Reed (Pts+Rebs)",
+                "hdp": 14.5,
+                "over": "1.649"
+              },
+              {
+                "label": "Paul Reed (Pts+Rebs)",
+                "hdp": 15.5,
+                "over": "1.855",
+                "under": "1.893"
+              },
+              {
+                "label": "Paul Reed (Pts+Rebs)",
+                "hdp": 19.5,
+                "over": "3.030"
+              },
+              {
+                "label": "Paul Reed (Pts+Rebs)",
+                "hdp": 24.5,
+                "over": "6.720"
+              },
+              {
+                "label": "Paul Reed (Pts+Rebs)",
+                "hdp": 29.5,
+                "over": "15.400"
+              },
+              {
+                "label": "Paul Reed (Pts+Rebs+Asts)",
+                "hdp": 9.5,
+                "over": "1.088"
+              },
+              {
+                "label": "Paul Reed (Pts+Rebs+Asts)",
+                "hdp": 14.5,
+                "over": "1.418"
+              },
+              {
+                "label": "Paul Reed (Pts+Rebs+Asts)",
+                "hdp": 17.5,
+                "over": "1.826",
+                "under": "1.917"
+              },
+              {
+                "label": "Paul Reed (Pts+Rebs+Asts)",
+                "hdp": 19.5,
+                "over": "2.270"
+              },
+              {
+                "label": "Paul Reed (Pts+Rebs+Asts)",
+                "hdp": 24.5,
+                "over": "4.560"
+              },
+              {
+                "label": "Paul Reed (Pts+Rebs+Asts)",
+                "hdp": 29.5,
+                "over": "10.000"
+              },
+              {
+                "label": "Paul Reed (Pts+Rebs+Asts)",
+                "hdp": 34.5,
+                "over": "21.000"
+              },
+              {
+                "label": "Paul Reed (Rebounds)",
+                "hdp": 2.5,
+                "over": "1.063"
+              },
+              {
+                "label": "Paul Reed (Rebounds)",
+                "hdp": 3.5,
+                "over": "1.170"
+              },
+              {
+                "label": "Paul Reed (Rebounds)",
+                "hdp": 4.5,
+                "over": "1.342"
+              },
+              {
+                "label": "Paul Reed (Rebounds)",
+                "hdp": 5.5,
+                "over": "1.617"
+              },
+              {
+                "label": "Paul Reed (Rebounds)",
+                "hdp": 6.5,
+                "over": "2.080",
+                "under": "1.699"
+              },
+              {
+                "label": "Paul Reed (Rebounds)",
+                "hdp": 7.5,
+                "over": "2.750"
+              },
+              {
+                "label": "Paul Reed (Rebounds)",
+                "hdp": 8.5,
+                "over": "3.770"
+              },
+              {
+                "label": "Paul Reed (Rebounds)",
+                "hdp": 9.5,
+                "over": "5.410"
+              },
+              {
+                "label": "Paul Reed (Rebounds)",
+                "hdp": 10.5,
+                "over": "7.900"
+              },
+              {
+                "label": "Paul Reed (Rebounds)",
+                "hdp": 11.5,
+                "over": "11.800"
+              },
+              {
+                "label": "Paul Reed (Rebounds)",
+                "hdp": 12.5,
+                "over": "16.800"
+              },
+              {
+                "label": "Paul Reed (Rebounds)",
+                "hdp": 13.5,
+                "over": "23.000"
+              },
+              {
+                "label": "Paul Reed (Rebounds)",
+                "hdp": 14.5,
+                "over": "30.000"
+              },
+              {
+                "label": "Paul Reed (Rebs+Asts)",
+                "hdp": 4.5,
+                "over": "1.133"
+              },
+              {
+                "label": "Paul Reed (Rebs+Asts)",
+                "hdp": 7.5,
+                "over": "1.667"
+              },
+              {
+                "label": "Paul Reed (Rebs+Asts)",
+                "hdp": 8.5,
+                "over": "2.010",
+                "under": "1.752"
+              },
+              {
+                "label": "Paul Reed (Rebs+Asts)",
+                "hdp": 9.5,
+                "over": "2.550"
+              },
+              {
+                "label": "Paul Reed (Rebs+Asts)",
+                "hdp": 11.5,
+                "over": "4.300"
+              },
+              {
+                "label": "Paul Reed (Rebs+Asts)",
+                "hdp": 14.5,
+                "over": "10.500"
+              },
+              {
+                "label": "Paul Reed (Rebs+Asts)",
+                "hdp": 17.5,
+                "over": "23.000"
+              },
+              {
+                "label": "Paul Reed (Steals)",
+                "hdp": 0.5,
+                "over": "1.505"
+              },
+              {
+                "label": "Paul Reed (Steals)",
+                "hdp": 1.5,
+                "over": "3.250"
+              },
+              {
+                "label": "Paul Reed (Steals)",
+                "hdp": 2.5,
+                "over": "8.300"
+              },
+              {
+                "label": "Paul Reed (Steals)",
+                "hdp": 3.5,
+                "over": "19.000"
+              },
+              {
+                "label": "Payton Pritchard (3 Point FG)",
+                "hdp": 0.5,
+                "over": "1.089"
+              },
+              {
+                "label": "Payton Pritchard (3 Point FG)",
+                "hdp": 1.5,
+                "over": "1.426"
+              },
+              {
+                "label": "Payton Pritchard (3 Point FG)",
+                "hdp": 2.5,
+                "over": "2.230",
+                "under": "1.613"
+              },
+              {
+                "label": "Payton Pritchard (3 Point FG)",
+                "hdp": 3.5,
+                "over": "3.950"
+              },
+              {
+                "label": "Payton Pritchard (3 Point FG)",
+                "hdp": 4.5,
+                "over": "7.800"
+              },
+              {
+                "label": "Payton Pritchard (3 Point FG)",
+                "hdp": 5.5,
+                "over": "15.000"
+              },
+              {
+                "label": "Payton Pritchard (3 Point FG)",
+                "hdp": 6.5,
+                "over": "26.000"
+              },
+              {
+                "label": "Payton Pritchard (Assists)",
+                "hdp": 2.5,
+                "over": "1.346"
+              },
+              {
+                "label": "Payton Pritchard (Assists)",
+                "hdp": 3.5,
+                "over": "1.840",
+                "under": "1.909"
+              },
+              {
+                "label": "Payton Pritchard (Assists)",
+                "hdp": 4.5,
+                "over": "2.780"
+              },
+              {
+                "label": "Payton Pritchard (Assists)",
+                "hdp": 5.5,
+                "over": "4.650"
+              },
+              {
+                "label": "Payton Pritchard (Assists)",
+                "hdp": 6.5,
+                "over": "8.300"
+              },
+              {
+                "label": "Payton Pritchard (Assists)",
+                "hdp": 7.5,
+                "over": "15.000"
+              },
+              {
+                "label": "Payton Pritchard (Assists)",
+                "hdp": 8.5,
+                "over": "24.000"
+              },
+              {
+                "label": "Payton Pritchard (Double+Double)",
+                "hdp": 0.5,
+                "over": "41.000"
+              },
+              {
+                "label": "Payton Pritchard (Points)",
+                "hdp": 5.5,
+                "over": "1.101"
+              },
+              {
+                "label": "Payton Pritchard (Points)",
+                "hdp": 7.5,
+                "over": "1.220"
+              },
+              {
+                "label": "Payton Pritchard (Points)",
+                "hdp": 9.5,
+                "over": "1.424"
+              },
+              {
+                "label": "Payton Pritchard (Points)",
+                "hdp": 11.5,
+                "over": "1.746"
+              },
+              {
+                "label": "Payton Pritchard (Points)",
+                "hdp": 12.5,
+                "over": "1.980",
+                "under": "1.800"
+              },
+              {
+                "label": "Payton Pritchard (Points)",
+                "hdp": 14.5,
+                "over": "2.570"
+              },
+              {
+                "label": "Payton Pritchard (Points)",
+                "hdp": 17.5,
+                "over": "4.210"
+              },
+              {
+                "label": "Payton Pritchard (Points)",
+                "hdp": 19.5,
+                "over": "6.060"
+              },
+              {
+                "label": "Payton Pritchard (Points)",
+                "hdp": 24.5,
+                "over": "15.600"
+              },
+              {
+                "label": "Payton Pritchard (Pts+Asts)",
+                "hdp": 9.5,
+                "over": "1.135"
+              },
+              {
+                "label": "Payton Pritchard (Pts+Asts)",
+                "hdp": 14.5,
+                "over": "1.606"
+              },
+              {
+                "label": "Payton Pritchard (Pts+Asts)",
+                "hdp": 16.5,
+                "over": "1.980",
+                "under": "1.775"
+              },
+              {
+                "label": "Payton Pritchard (Pts+Asts)",
+                "hdp": 19.5,
+                "over": "2.950"
+              },
+              {
+                "label": "Payton Pritchard (Pts+Asts)",
+                "hdp": 24.5,
+                "over": "6.750"
+              },
+              {
+                "label": "Payton Pritchard (Pts+Asts)",
+                "hdp": 29.5,
+                "over": "15.800"
+              },
+              {
+                "label": "Payton Pritchard (Pts+Rebs)",
+                "hdp": 9.5,
+                "over": "1.183"
+              },
+              {
+                "label": "Payton Pritchard (Pts+Rebs)",
+                "hdp": 14.5,
+                "over": "1.752"
+              },
+              {
+                "label": "Payton Pritchard (Pts+Rebs)",
+                "hdp": 15.5,
+                "over": "1.980",
+                "under": "1.775"
+              },
+              {
+                "label": "Payton Pritchard (Pts+Rebs)",
+                "hdp": 19.5,
+                "over": "3.370"
+              },
+              {
+                "label": "Payton Pritchard (Pts+Rebs)",
+                "hdp": 24.5,
+                "over": "7.700"
+              },
+              {
+                "label": "Payton Pritchard (Pts+Rebs)",
+                "hdp": 29.5,
+                "over": "17.400"
+              },
+              {
+                "label": "Payton Pritchard (Pts+Rebs+Asts)",
+                "hdp": 9.5,
+                "over": "1.053"
+              },
+              {
+                "label": "Payton Pritchard (Pts+Rebs+Asts)",
+                "hdp": 14.5,
+                "over": "1.296"
+              },
+              {
+                "label": "Payton Pritchard (Pts+Rebs+Asts)",
+                "hdp": 19.5,
+                "over": "1.962",
+                "under": "1.787"
+              },
+              {
+                "label": "Payton Pritchard (Pts+Rebs+Asts)",
+                "hdp": 24.5,
+                "over": "3.800"
+              },
+              {
+                "label": "Payton Pritchard (Pts+Rebs+Asts)",
+                "hdp": 29.5,
+                "over": "8.400"
+              },
+              {
+                "label": "Payton Pritchard (Pts+Rebs+Asts)",
+                "hdp": 34.5,
+                "over": "18.000"
+              },
+              {
+                "label": "Payton Pritchard (Rebounds)",
+                "hdp": 2.5,
+                "over": "1.704",
+                "under": "2.080"
+              },
+              {
+                "label": "Payton Pritchard (Rebounds)",
+                "hdp": 3.5,
+                "over": "2.650"
+              },
+              {
+                "label": "Payton Pritchard (Rebounds)",
+                "hdp": 4.5,
+                "over": "4.480"
+              },
+              {
+                "label": "Payton Pritchard (Rebounds)",
+                "hdp": 5.5,
+                "over": "8.200"
+              },
+              {
+                "label": "Payton Pritchard (Rebounds)",
+                "hdp": 6.5,
+                "over": "14.600"
+              },
+              {
+                "label": "Payton Pritchard (Rebounds)",
+                "hdp": 7.5,
+                "over": "24.000"
+              },
+              {
+                "label": "Payton Pritchard (Rebs+Asts)",
+                "hdp": 4.5,
+                "over": "1.256"
+              },
+              {
+                "label": "Payton Pritchard (Rebs+Asts)",
+                "hdp": 6.5,
+                "over": "1.877",
+                "under": "1.870"
+              },
+              {
+                "label": "Payton Pritchard (Rebs+Asts)",
+                "hdp": 7.5,
+                "over": "2.450"
+              },
+              {
+                "label": "Payton Pritchard (Rebs+Asts)",
+                "hdp": 9.5,
+                "over": "5.000"
+              },
+              {
+                "label": "Payton Pritchard (Rebs+Asts)",
+                "hdp": 11.5,
+                "over": "11.000"
+              },
+              {
+                "label": "Sam Hauser (3 Point FG)",
+                "hdp": 0.5,
+                "over": "1.143"
+              },
+              {
+                "label": "Sam Hauser (3 Point FG)",
+                "hdp": 1.5,
+                "over": "1.649",
+                "under": "2.170"
+              },
+              {
+                "label": "Sam Hauser (3 Point FG)",
+                "hdp": 2.5,
+                "over": "2.790"
+              },
+              {
+                "label": "Sam Hauser (3 Point FG)",
+                "hdp": 3.5,
+                "over": "5.400"
+              },
+              {
+                "label": "Sam Hauser (3 Point FG)",
+                "hdp": 4.5,
+                "over": "11.000"
+              },
+              {
+                "label": "Sam Hauser (3 Point FG)",
+                "hdp": 5.5,
+                "over": "21.000"
+              },
+              {
+                "label": "Sam Hauser (Double+Double)",
+                "hdp": 0.5,
+                "over": "64.000"
+              },
+              {
+                "label": "Sam Hauser (Points)",
+                "hdp": 5.5,
+                "over": "1.543"
+              },
+              {
+                "label": "Sam Hauser (Points)",
+                "hdp": 6.5,
+                "over": "1.980",
+                "under": "1.800"
+              },
+              {
+                "label": "Sam Hauser (Points)",
+                "hdp": 7.5,
+                "over": "2.090"
+              },
+              {
+                "label": "Sam Hauser (Points)",
+                "hdp": 9.5,
+                "over": "3.320"
+              },
+              {
+                "label": "Sam Hauser (Points)",
+                "hdp": 11.5,
+                "over": "4.580"
+              },
+              {
+                "label": "Sam Hauser (Points)",
+                "hdp": 14.5,
+                "over": "9.100"
+              },
+              {
+                "label": "Sam Hauser (Points)",
+                "hdp": 17.5,
+                "over": "17.400"
+              },
+              {
+                "label": "Sam Hauser (Points)",
+                "hdp": 19.5,
+                "over": "24.000"
+              },
+              {
+                "label": "Sam Hauser (Pts+Rebs)",
+                "hdp": 4.5,
+                "over": "1.143"
+              },
+              {
+                "label": "Sam Hauser (Pts+Rebs)",
+                "hdp": 9.5,
+                "over": "1.862",
+                "under": "1.885"
+              },
+              {
+                "label": "Sam Hauser (Pts+Rebs)",
+                "hdp": 14.5,
+                "over": "4.050"
+              },
+              {
+                "label": "Sam Hauser (Pts+Rebs)",
+                "hdp": 19.5,
+                "over": "10.800"
+              },
+              {
+                "label": "Sam Hauser (Pts+Rebs)",
+                "hdp": 24.5,
+                "over": "24.000"
+              },
+              {
+                "label": "Sam Hauser (Pts+Rebs+Asts)",
+                "hdp": 4.5,
+                "over": "1.093"
+              },
+              {
+                "label": "Sam Hauser (Pts+Rebs+Asts)",
+                "hdp": 9.5,
+                "over": "1.633"
+              },
+              {
+                "label": "Sam Hauser (Pts+Rebs+Asts)",
+                "hdp": 10.5,
+                "over": "1.840"
+              },
+              {
+                "label": "Sam Hauser (Pts+Rebs+Asts)",
+                "hdp": 14.5,
+                "over": "3.280"
+              },
+              {
+                "label": "Sam Hauser (Pts+Rebs+Asts)",
+                "hdp": 19.5,
+                "over": "8.300"
+              },
+              {
+                "label": "Sam Hauser (Pts+Rebs+Asts)",
+                "hdp": 24.5,
+                "over": "20.200"
+              },
+              {
+                "label": "Sam Hauser (Rebounds)",
+                "hdp": 2.5,
+                "over": "1.735",
+                "under": "2.030"
+              },
+              {
+                "label": "Sam Hauser (Rebounds)",
+                "hdp": 3.5,
+                "over": "2.680"
+              },
+              {
+                "label": "Sam Hauser (Rebounds)",
+                "hdp": 4.5,
+                "over": "4.460"
+              },
+              {
+                "label": "Sam Hauser (Rebounds)",
+                "hdp": 5.5,
+                "over": "7.800"
+              },
+              {
+                "label": "Sam Hauser (Rebounds)",
+                "hdp": 6.5,
+                "over": "13.400"
+              },
+              {
+                "label": "Sam Hauser (Rebounds)",
+                "hdp": 7.5,
+                "over": "23.000"
+              }
+            ]
           }
         },
         "advanced": {
           "blowout_risk": 0.11853559847642359,
-          "recommended_bet": 5.620427690752165,
-          "market_edge": 0.030886061577895585,
+          "recommended_bet": 29.638663511590593,
+          "market_edge": 0.09047005022589383,
           "latent_strength_A": 7.5024314190974115,
           "latent_strength_B": 7.091850752870968,
           "form_state_A": 0,
-          "form_state_B": 0,
+          "form_state_B": 2,
           "entropy_A": 3.321928094887362
         },
         "halves": {
@@ -34477,7 +27395,10 @@ const analyticsData = {
             "proj_ast": 3.93263817090945,
             "status": "Active",
             "injury": "",
-            "market_line": null
+            "market_line": null,
+            "market_ast": 11.5,
+            "market_pts": 24.5,
+            "market_reb": 15.5
           },
           {
             "player": "Bobi Klintman",
@@ -34537,7 +27458,10 @@ const analyticsData = {
             "proj_ast": 3.6376903080912415,
             "status": "Active",
             "injury": "",
-            "market_line": null
+            "market_line": null,
+            "market_ast": 10.5,
+            "market_pts": 29.5,
+            "market_reb": 9.5
           },
           {
             "player": "Duncan Robinson",
@@ -34547,7 +27471,10 @@ const analyticsData = {
             "proj_ast": 2.6545307653638788,
             "status": "Active",
             "injury": "",
-            "market_line": null
+            "market_line": null,
+            "market_ast": 5.5,
+            "market_pts": 29.5,
+            "market_reb": 6.5
           },
           {
             "player": "Isaac Jones",
@@ -34607,7 +27534,10 @@ const analyticsData = {
             "proj_ast": 2.0646350397274613,
             "status": "Active",
             "injury": "",
-            "market_line": null
+            "market_line": null,
+            "market_ast": 7.5,
+            "market_pts": 19.5,
+            "market_reb": 7.5
           },
           {
             "player": "Marcus Sasser",
@@ -34627,7 +27557,10 @@ const analyticsData = {
             "proj_ast": 0.39326381709094504,
             "status": "Active",
             "injury": "",
-            "market_line": null
+            "market_line": null,
+            "market_ast": 6.5,
+            "market_pts": 19.5,
+            "market_reb": 14.5
           },
           {
             "player": "Ronald Holland II",
@@ -34727,7 +27660,10 @@ const analyticsData = {
             "proj_ast": 5.505693439273229,
             "status": "Active",
             "injury": "",
-            "market_line": null
+            "market_line": null,
+            "market_ast": 9.5,
+            "market_pts": 24.5,
+            "market_reb": 7.5
           },
           {
             "player": "Hugo Gonz\u00e1lez",
@@ -34757,7 +27693,10 @@ const analyticsData = {
             "proj_ast": 4.325901988000395,
             "status": "Active",
             "injury": "",
-            "market_line": null
+            "market_line": null,
+            "market_ast": 12.5,
+            "market_pts": 44.5,
+            "market_reb": 15.5
           },
           {
             "player": "John Tonje",
@@ -34817,7 +27756,10 @@ const analyticsData = {
             "proj_ast": 1.4747393140910439,
             "status": "Active",
             "injury": "",
-            "market_line": null
+            "market_line": null,
+            "market_ast": 5.5,
+            "market_pts": 19.5,
+            "market_reb": 14.5
           },
           {
             "player": "Nikola Vu\u010devi\u0107",
@@ -34837,7 +27779,10 @@ const analyticsData = {
             "proj_ast": 4.915797713636812,
             "status": "Active",
             "injury": "",
-            "market_line": null
+            "market_line": null,
+            "market_ast": 8.5,
+            "market_pts": 24.5,
+            "market_reb": 7.5
           },
           {
             "player": "Ron Harper Jr.",
@@ -34857,7 +27802,9 @@ const analyticsData = {
             "proj_ast": 1.3764233598183073,
             "status": "Active",
             "injury": "",
-            "market_line": null
+            "market_line": null,
+            "market_pts": 19.5,
+            "market_reb": 7.5
           },
           {
             "player": "Xavier Tillman",
@@ -34898,9 +27845,9 @@ const analyticsData = {
           }
         },
         "margins": {
-          "1-5": 0.15438383502134082,
-          "6-10": 0.0651407568306248,
-          "11+": 0.09751606922638417
+          "1-5": 0.13241972092772827,
+          "6-10": 0.056112440751878864,
+          "11+": 0.0859312774531048
         },
         "formA": [
           {
@@ -35256,7 +28203,7 @@ const analyticsData = {
         "time": "TBD"
       },
       "ml_prob_A": 0.5153659836123151,
-      "mc_win_A": 0.429,
+      "mc_win_A": 0.4408,
       "shap_explanation": {
         "adj_ortg_10": 0.03692021113195608,
         "adj_drtg_10": 0.010444504278522402,
@@ -35299,40 +28246,4379 @@ const analyticsData = {
       "is_odds_fallback": true,
       "prediction": {
         "main": {
-          "ptsA": 119.84675095560712,
-          "ptsB": 112.93109528712014,
+          "ptsA": 120.07425095560713,
+          "ptsB": 112.70359528712014,
           "total": 232.77784624272726,
-          "spread": -6.915655668486983,
-          "win_prob_A": 59.044230645726095,
+          "spread": -7.370655668486994,
+          "win_prob_A": 57.90613920452966,
           "ml_prob_A": 0.5718896634503379,
-          "mc_win_A": 0.5478,
-          "base_win_prob_A": 0.7091507673917653,
-          "market_prob_A": 0.6455454978561219,
+          "mc_win_A": 0.5428,
+          "base_win_prob_A": 0.7208785764643213,
+          "market_prob_A": 0.617314313821938,
           "market": {
             "ml": {
-              "home": "1.488",
-              "away": "2.710"
+              "home": "1.556",
+              "away": "2.510"
             },
             "spread": {
               "hdp": -4.5,
-              "home": "1.870",
-              "away": "1.952"
+              "home": "1.980",
+              "away": "1.847"
             },
             "total": {
               "hdp": 224.5,
-              "over": "1.893",
-              "under": "1.926"
+              "over": "1.943",
+              "under": "1.870"
             },
-            "props": []
+            "props": [
+              {
+                "label": "Cam Spencer (3 Point FG)",
+                "hdp": 0.5,
+                "over": "1.164"
+              },
+              {
+                "label": "Cam Spencer (3 Point FG)",
+                "hdp": 1.5,
+                "over": "1.704",
+                "under": "2.080"
+              },
+              {
+                "label": "Cam Spencer (3 Point FG)",
+                "hdp": 2.5,
+                "over": "2.980"
+              },
+              {
+                "label": "Cam Spencer (3 Point FG)",
+                "hdp": 3.5,
+                "over": "6.060"
+              },
+              {
+                "label": "Cam Spencer (3 Point FG)",
+                "hdp": 4.5,
+                "over": "12.600"
+              },
+              {
+                "label": "Cam Spencer (3 Point FG)",
+                "hdp": 5.5,
+                "over": "23.000"
+              },
+              {
+                "label": "Cam Spencer (Assists)",
+                "hdp": 2.5,
+                "over": "1.120"
+              },
+              {
+                "label": "Cam Spencer (Assists)",
+                "hdp": 3.5,
+                "over": "1.303"
+              },
+              {
+                "label": "Cam Spencer (Assists)",
+                "hdp": 4.5,
+                "over": "1.649",
+                "under": "2.170"
+              },
+              {
+                "label": "Cam Spencer (Assists)",
+                "hdp": 5.5,
+                "over": "2.250"
+              },
+              {
+                "label": "Cam Spencer (Assists)",
+                "hdp": 6.5,
+                "over": "3.270"
+              },
+              {
+                "label": "Cam Spencer (Assists)",
+                "hdp": 7.5,
+                "over": "5.180"
+              },
+              {
+                "label": "Cam Spencer (Assists)",
+                "hdp": 8.5,
+                "over": "8.400"
+              },
+              {
+                "label": "Cam Spencer (Assists)",
+                "hdp": 9.5,
+                "over": "14.000"
+              },
+              {
+                "label": "Cam Spencer (Assists)",
+                "hdp": 10.5,
+                "over": "22.000"
+              },
+              {
+                "label": "Cam Spencer (Double+Double)",
+                "hdp": 0.5,
+                "over": "15.800"
+              },
+              {
+                "label": "Cam Spencer (Points)",
+                "hdp": 5.5,
+                "over": "1.082"
+              },
+              {
+                "label": "Cam Spencer (Points)",
+                "hdp": 7.5,
+                "over": "1.200"
+              },
+              {
+                "label": "Cam Spencer (Points)",
+                "hdp": 9.5,
+                "over": "1.383"
+              },
+              {
+                "label": "Cam Spencer (Points)",
+                "hdp": 11.5,
+                "over": "1.685"
+              },
+              {
+                "label": "Cam Spencer (Points)",
+                "hdp": 12.5,
+                "over": "1.885",
+                "under": "1.885"
+              },
+              {
+                "label": "Cam Spencer (Points)",
+                "hdp": 14.5,
+                "over": "2.460"
+              },
+              {
+                "label": "Cam Spencer (Points)",
+                "hdp": 17.5,
+                "over": "4.010"
+              },
+              {
+                "label": "Cam Spencer (Points)",
+                "hdp": 19.5,
+                "over": "5.770"
+              },
+              {
+                "label": "Cam Spencer (Points)",
+                "hdp": 24.5,
+                "over": "14.800"
+              },
+              {
+                "label": "Cam Spencer (Pts+Asts)",
+                "hdp": 9.5,
+                "over": "1.072"
+              },
+              {
+                "label": "Cam Spencer (Pts+Asts)",
+                "hdp": 14.5,
+                "over": "1.394"
+              },
+              {
+                "label": "Cam Spencer (Pts+Asts)",
+                "hdp": 17.5,
+                "over": "1.833",
+                "under": "1.917"
+              },
+              {
+                "label": "Cam Spencer (Pts+Asts)",
+                "hdp": 19.5,
+                "over": "2.330"
+              },
+              {
+                "label": "Cam Spencer (Pts+Asts)",
+                "hdp": 24.5,
+                "over": "4.820"
+              },
+              {
+                "label": "Cam Spencer (Pts+Asts)",
+                "hdp": 29.5,
+                "over": "11.400"
+              },
+              {
+                "label": "Cam Spencer (Pts+Asts)",
+                "hdp": 34.5,
+                "over": "24.000"
+              },
+              {
+                "label": "Cam Spencer (Pts+Rebs)",
+                "hdp": 9.5,
+                "over": "1.145"
+              },
+              {
+                "label": "Cam Spencer (Pts+Rebs)",
+                "hdp": 14.5,
+                "over": "1.633"
+              },
+              {
+                "label": "Cam Spencer (Pts+Rebs)",
+                "hdp": 15.5,
+                "over": "1.820",
+                "under": "1.926"
+              },
+              {
+                "label": "Cam Spencer (Pts+Rebs)",
+                "hdp": 19.5,
+                "over": "2.970"
+              },
+              {
+                "label": "Cam Spencer (Pts+Rebs)",
+                "hdp": 24.5,
+                "over": "6.540"
+              },
+              {
+                "label": "Cam Spencer (Pts+Rebs)",
+                "hdp": 29.5,
+                "over": "14.800"
+              },
+              {
+                "label": "Cam Spencer (Pts+Rebs+Asts)",
+                "hdp": 14.5,
+                "over": "1.177"
+              },
+              {
+                "label": "Cam Spencer (Pts+Rebs+Asts)",
+                "hdp": 19.5,
+                "over": "1.629"
+              },
+              {
+                "label": "Cam Spencer (Pts+Rebs+Asts)",
+                "hdp": 21.5,
+                "over": "1.971",
+                "under": "1.787"
+              },
+              {
+                "label": "Cam Spencer (Pts+Rebs+Asts)",
+                "hdp": 24.5,
+                "over": "2.750"
+              },
+              {
+                "label": "Cam Spencer (Pts+Rebs+Asts)",
+                "hdp": 29.5,
+                "over": "5.580"
+              },
+              {
+                "label": "Cam Spencer (Pts+Rebs+Asts)",
+                "hdp": 34.5,
+                "over": "12.600"
+              },
+              {
+                "label": "Cam Spencer (Pts+Rebs+Asts)",
+                "hdp": 39.5,
+                "over": "24.000"
+              },
+              {
+                "label": "Cam Spencer (Rebounds)",
+                "hdp": 2.5,
+                "over": "1.532"
+              },
+              {
+                "label": "Cam Spencer (Rebounds)",
+                "hdp": 3.5,
+                "over": "2.250",
+                "under": "1.602"
+              },
+              {
+                "label": "Cam Spencer (Rebounds)",
+                "hdp": 4.5,
+                "over": "3.590"
+              },
+              {
+                "label": "Cam Spencer (Rebounds)",
+                "hdp": 5.5,
+                "over": "6.150"
+              },
+              {
+                "label": "Cam Spencer (Rebounds)",
+                "hdp": 6.5,
+                "over": "11.000"
+              },
+              {
+                "label": "Cam Spencer (Rebounds)",
+                "hdp": 7.5,
+                "over": "19.400"
+              },
+              {
+                "label": "Cam Spencer (Rebounds)",
+                "hdp": 8.5,
+                "over": "29.000"
+              },
+              {
+                "label": "Cam Spencer (Rebs+Asts)",
+                "hdp": 4.5,
+                "over": "1.091"
+              },
+              {
+                "label": "Cam Spencer (Rebs+Asts)",
+                "hdp": 7.5,
+                "over": "1.606"
+              },
+              {
+                "label": "Cam Spencer (Rebs+Asts)",
+                "hdp": 8.5,
+                "over": "1.990",
+                "under": "1.769"
+              },
+              {
+                "label": "Cam Spencer (Rebs+Asts)",
+                "hdp": 9.5,
+                "over": "2.550"
+              },
+              {
+                "label": "Cam Spencer (Rebs+Asts)",
+                "hdp": 11.5,
+                "over": "4.800"
+              },
+              {
+                "label": "Cam Spencer (Rebs+Asts)",
+                "hdp": 14.5,
+                "over": "13.000"
+              },
+              {
+                "label": "Cedric Coward (3 Point FG)",
+                "hdp": 0.5,
+                "over": "1.085"
+              },
+              {
+                "label": "Cedric Coward (3 Point FG)",
+                "hdp": 1.5,
+                "over": "1.441"
+              },
+              {
+                "label": "Cedric Coward (3 Point FG)",
+                "hdp": 2.5,
+                "over": "2.290",
+                "under": "1.588"
+              },
+              {
+                "label": "Cedric Coward (3 Point FG)",
+                "hdp": 3.5,
+                "over": "4.260"
+              },
+              {
+                "label": "Cedric Coward (3 Point FG)",
+                "hdp": 4.5,
+                "over": "8.800"
+              },
+              {
+                "label": "Cedric Coward (3 Point FG)",
+                "hdp": 5.5,
+                "over": "17.200"
+              },
+              {
+                "label": "Cedric Coward (3 Point FG)",
+                "hdp": 6.5,
+                "over": "29.000"
+              },
+              {
+                "label": "Cedric Coward (Assists)",
+                "hdp": 2.5,
+                "over": "1.345"
+              },
+              {
+                "label": "Cedric Coward (Assists)",
+                "hdp": 3.5,
+                "over": "1.847",
+                "under": "1.901"
+              },
+              {
+                "label": "Cedric Coward (Assists)",
+                "hdp": 4.5,
+                "over": "2.850"
+              },
+              {
+                "label": "Cedric Coward (Assists)",
+                "hdp": 5.5,
+                "over": "4.970"
+              },
+              {
+                "label": "Cedric Coward (Assists)",
+                "hdp": 6.5,
+                "over": "9.000"
+              },
+              {
+                "label": "Cedric Coward (Assists)",
+                "hdp": 7.5,
+                "over": "16.400"
+              },
+              {
+                "label": "Cedric Coward (Assists)",
+                "hdp": 8.5,
+                "over": "27.000"
+              },
+              {
+                "label": "Cedric Coward (Double+Double)",
+                "hdp": 0.5,
+                "over": "4.050"
+              },
+              {
+                "label": "Cedric Coward (Points)",
+                "hdp": 9.5,
+                "over": "1.089"
+              },
+              {
+                "label": "Cedric Coward (Points)",
+                "hdp": 11.5,
+                "over": "1.184"
+              },
+              {
+                "label": "Cedric Coward (Points)",
+                "hdp": 14.5,
+                "over": "1.427"
+              },
+              {
+                "label": "Cedric Coward (Points)",
+                "hdp": 17.5,
+                "over": "1.901",
+                "under": "1.877"
+              },
+              {
+                "label": "Cedric Coward (Points)",
+                "hdp": 19.5,
+                "over": "2.390"
+              },
+              {
+                "label": "Cedric Coward (Points)",
+                "hdp": 24.5,
+                "over": "5.020"
+              },
+              {
+                "label": "Cedric Coward (Points)",
+                "hdp": 29.5,
+                "over": "12.400"
+              },
+              {
+                "label": "Cedric Coward (Points)",
+                "hdp": 34.5,
+                "over": "27.000"
+              },
+              {
+                "label": "Cedric Coward (Points 1Q)",
+                "hdp": 1.5,
+                "over": "1.110"
+              },
+              {
+                "label": "Cedric Coward (Points 1Q)",
+                "hdp": 2.5,
+                "over": "1.317"
+              },
+              {
+                "label": "Cedric Coward (Points 1Q)",
+                "hdp": 3.5,
+                "over": "1.521"
+              },
+              {
+                "label": "Cedric Coward (Points 1Q)",
+                "hdp": 4.5,
+                "over": "1.813"
+              },
+              {
+                "label": "Cedric Coward (Points 1Q)",
+                "hdp": 5.5,
+                "over": "2.350"
+              },
+              {
+                "label": "Cedric Coward (Points 1Q)",
+                "hdp": 6.5,
+                "over": "2.970"
+              },
+              {
+                "label": "Cedric Coward (Points 1Q)",
+                "hdp": 7.5,
+                "over": "4.010"
+              },
+              {
+                "label": "Cedric Coward (Points 1Q)",
+                "hdp": 8.5,
+                "over": "5.560"
+              },
+              {
+                "label": "Cedric Coward (Points 1Q)",
+                "hdp": 9.5,
+                "over": "7.700"
+              },
+              {
+                "label": "Cedric Coward (Points 1Q)",
+                "hdp": 10.5,
+                "over": "11.000"
+              },
+              {
+                "label": "Cedric Coward (Pts+Asts)",
+                "hdp": 14.5,
+                "over": "1.159"
+              },
+              {
+                "label": "Cedric Coward (Pts+Asts)",
+                "hdp": 19.5,
+                "over": "1.595"
+              },
+              {
+                "label": "Cedric Coward (Pts+Asts)",
+                "hdp": 21.5,
+                "over": "1.917",
+                "under": "1.826"
+              },
+              {
+                "label": "Cedric Coward (Pts+Asts)",
+                "hdp": 24.5,
+                "over": "2.750"
+              },
+              {
+                "label": "Cedric Coward (Pts+Asts)",
+                "hdp": 29.5,
+                "over": "5.800"
+              },
+              {
+                "label": "Cedric Coward (Pts+Asts)",
+                "hdp": 34.5,
+                "over": "13.400"
+              },
+              {
+                "label": "Cedric Coward (Pts+Asts)",
+                "hdp": 39.5,
+                "over": "26.000"
+              },
+              {
+                "label": "Cedric Coward (Pts+Rebs)",
+                "hdp": 14.5,
+                "over": "1.063"
+              },
+              {
+                "label": "Cedric Coward (Pts+Rebs)",
+                "hdp": 19.5,
+                "over": "1.272"
+              },
+              {
+                "label": "Cedric Coward (Pts+Rebs)",
+                "hdp": 24.5,
+                "over": "1.826",
+                "under": "1.926"
+              },
+              {
+                "label": "Cedric Coward (Pts+Rebs)",
+                "hdp": 29.5,
+                "over": "3.150"
+              },
+              {
+                "label": "Cedric Coward (Pts+Rebs)",
+                "hdp": 34.5,
+                "over": "6.400"
+              },
+              {
+                "label": "Cedric Coward (Pts+Rebs)",
+                "hdp": 39.5,
+                "over": "13.600"
+              },
+              {
+                "label": "Cedric Coward (Pts+Rebs)",
+                "hdp": 44.5,
+                "over": "25.000"
+              },
+              {
+                "label": "Cedric Coward (Pts+Rebs+Asts)",
+                "hdp": 19.5,
+                "over": "1.114"
+              },
+              {
+                "label": "Cedric Coward (Pts+Rebs+Asts)",
+                "hdp": 24.5,
+                "over": "1.379"
+              },
+              {
+                "label": "Cedric Coward (Pts+Rebs+Asts)",
+                "hdp": 28.5,
+                "over": "1.847",
+                "under": "1.901"
+              },
+              {
+                "label": "Cedric Coward (Pts+Rebs+Asts)",
+                "hdp": 29.5,
+                "over": "2.010"
+              },
+              {
+                "label": "Cedric Coward (Pts+Rebs+Asts)",
+                "hdp": 34.5,
+                "over": "3.600"
+              },
+              {
+                "label": "Cedric Coward (Pts+Rebs+Asts)",
+                "hdp": 39.5,
+                "over": "7.200"
+              },
+              {
+                "label": "Cedric Coward (Pts+Rebs+Asts)",
+                "hdp": 44.5,
+                "over": "15.600"
+              },
+              {
+                "label": "Cedric Coward (Pts+Rebs+Asts)",
+                "hdp": 49.5,
+                "over": "27.000"
+              },
+              {
+                "label": "Cedric Coward (Rebounds)",
+                "hdp": 3.5,
+                "over": "1.061"
+              },
+              {
+                "label": "Cedric Coward (Rebounds)",
+                "hdp": 4.5,
+                "over": "1.161"
+              },
+              {
+                "label": "Cedric Coward (Rebounds)",
+                "hdp": 5.5,
+                "over": "1.336"
+              },
+              {
+                "label": "Cedric Coward (Rebounds)",
+                "hdp": 6.5,
+                "over": "1.621"
+              },
+              {
+                "label": "Cedric Coward (Rebounds)",
+                "hdp": 7.5,
+                "over": "2.080",
+                "under": "1.699"
+              },
+              {
+                "label": "Cedric Coward (Rebounds)",
+                "hdp": 8.5,
+                "over": "2.800"
+              },
+              {
+                "label": "Cedric Coward (Rebounds)",
+                "hdp": 9.5,
+                "over": "4.000"
+              },
+              {
+                "label": "Cedric Coward (Rebounds)",
+                "hdp": 10.5,
+                "over": "6.000"
+              },
+              {
+                "label": "Cedric Coward (Rebounds)",
+                "hdp": 11.5,
+                "over": "9.000"
+              },
+              {
+                "label": "Cedric Coward (Rebounds)",
+                "hdp": 12.5,
+                "over": "13.600"
+              },
+              {
+                "label": "Cedric Coward (Rebounds)",
+                "hdp": 13.5,
+                "over": "19.800"
+              },
+              {
+                "label": "Cedric Coward (Rebounds)",
+                "hdp": 14.5,
+                "over": "27.000"
+              },
+              {
+                "label": "Cedric Coward (Rebounds 1Q)",
+                "hdp": 1.5,
+                "over": "1.592"
+              },
+              {
+                "label": "Cedric Coward (Rebounds 1Q)",
+                "hdp": 2.5,
+                "over": "2.790"
+              },
+              {
+                "label": "Cedric Coward (Rebounds 1Q)",
+                "hdp": 3.5,
+                "over": "5.920"
+              },
+              {
+                "label": "Cedric Coward (Rebounds 1Q)",
+                "hdp": 4.5,
+                "over": "13.800"
+              },
+              {
+                "label": "Cedric Coward (Rebs+Asts)",
+                "hdp": 7.5,
+                "over": "1.154"
+              },
+              {
+                "label": "Cedric Coward (Rebs+Asts)",
+                "hdp": 9.5,
+                "over": "1.476"
+              },
+              {
+                "label": "Cedric Coward (Rebs+Asts)",
+                "hdp": 10.5,
+                "over": "1.752",
+                "under": "2.010"
+              },
+              {
+                "label": "Cedric Coward (Rebs+Asts)",
+                "hdp": 11.5,
+                "over": "2.150"
+              },
+              {
+                "label": "Cedric Coward (Rebs+Asts)",
+                "hdp": 14.5,
+                "over": "4.900"
+              },
+              {
+                "label": "Cedric Coward (Rebs+Asts)",
+                "hdp": 17.5,
+                "over": "13.000"
+              },
+              {
+                "label": "Cedric Coward (Rebs+Asts)",
+                "hdp": 19.5,
+                "over": "23.000"
+              },
+              {
+                "label": "Cedric Coward (Steals)",
+                "hdp": 0.5,
+                "over": "1.442"
+              },
+              {
+                "label": "Cedric Coward (Steals)",
+                "hdp": 1.5,
+                "over": "3.080"
+              },
+              {
+                "label": "Cedric Coward (Steals)",
+                "hdp": 2.5,
+                "over": "7.900"
+              },
+              {
+                "label": "Cedric Coward (Steals)",
+                "hdp": 3.5,
+                "over": "18.600"
+              },
+              {
+                "label": "Deni Avdija (3 Point FG)",
+                "hdp": 0.5,
+                "over": "1.109"
+              },
+              {
+                "label": "Deni Avdija (3 Point FG)",
+                "hdp": 1.5,
+                "over": "1.546",
+                "under": "2.380"
+              },
+              {
+                "label": "Deni Avdija (3 Point FG)",
+                "hdp": 2.5,
+                "over": "2.620"
+              },
+              {
+                "label": "Deni Avdija (3 Point FG)",
+                "hdp": 3.5,
+                "over": "5.150"
+              },
+              {
+                "label": "Deni Avdija (3 Point FG)",
+                "hdp": 4.5,
+                "over": "10.800"
+              },
+              {
+                "label": "Deni Avdija (3 Point FG)",
+                "hdp": 5.5,
+                "over": "20.800"
+              },
+              {
+                "label": "Deni Avdija (Assists)",
+                "hdp": 2.5,
+                "over": "1.059"
+              },
+              {
+                "label": "Deni Avdija (Assists)",
+                "hdp": 3.5,
+                "over": "1.161"
+              },
+              {
+                "label": "Deni Avdija (Assists)",
+                "hdp": 4.5,
+                "over": "1.345"
+              },
+              {
+                "label": "Deni Avdija (Assists)",
+                "hdp": 5.5,
+                "over": "1.645"
+              },
+              {
+                "label": "Deni Avdija (Assists)",
+                "hdp": 6.5,
+                "over": "2.160",
+                "under": "1.654"
+              },
+              {
+                "label": "Deni Avdija (Assists)",
+                "hdp": 7.5,
+                "over": "2.980"
+              },
+              {
+                "label": "Deni Avdija (Assists)",
+                "hdp": 8.5,
+                "over": "4.350"
+              },
+              {
+                "label": "Deni Avdija (Assists)",
+                "hdp": 9.5,
+                "over": "6.540"
+              },
+              {
+                "label": "Deni Avdija (Assists)",
+                "hdp": 10.5,
+                "over": "9.600"
+              },
+              {
+                "label": "Deni Avdija (Assists)",
+                "hdp": 11.5,
+                "over": "14.800"
+              },
+              {
+                "label": "Deni Avdija (Assists)",
+                "hdp": 12.5,
+                "over": "22.000"
+              },
+              {
+                "label": "Deni Avdija (Assists)",
+                "hdp": 13.5,
+                "over": "30.000"
+              },
+              {
+                "label": "Deni Avdija (Assists 1Q)",
+                "hdp": 1.5,
+                "over": "1.820"
+              },
+              {
+                "label": "Deni Avdija (Assists 1Q)",
+                "hdp": 2.5,
+                "over": "3.210"
+              },
+              {
+                "label": "Deni Avdija (Assists 1Q)",
+                "hdp": 3.5,
+                "over": "6.520"
+              },
+              {
+                "label": "Deni Avdija (Double+Double)",
+                "hdp": 0.5,
+                "over": "2.860"
+              },
+              {
+                "label": "Deni Avdija (Points)",
+                "hdp": 14.5,
+                "over": "1.054"
+              },
+              {
+                "label": "Deni Avdija (Points)",
+                "hdp": 17.5,
+                "over": "1.147"
+              },
+              {
+                "label": "Deni Avdija (Points)",
+                "hdp": 19.5,
+                "over": "1.247"
+              },
+              {
+                "label": "Deni Avdija (Points)",
+                "hdp": 24.5,
+                "over": "1.752"
+              },
+              {
+                "label": "Deni Avdija (Points)",
+                "hdp": 25.5,
+                "over": "1.893",
+                "under": "1.877"
+              },
+              {
+                "label": "Deni Avdija (Points)",
+                "hdp": 29.5,
+                "over": "2.990"
+              },
+              {
+                "label": "Deni Avdija (Points)",
+                "hdp": 34.5,
+                "over": "6.120"
+              },
+              {
+                "label": "Deni Avdija (Points)",
+                "hdp": 39.5,
+                "over": "13.800"
+              },
+              {
+                "label": "Deni Avdija (Points)",
+                "hdp": 44.5,
+                "over": "28.000"
+              },
+              {
+                "label": "Deni Avdija (Points 1Q)",
+                "hdp": 2.5,
+                "over": "1.104"
+              },
+              {
+                "label": "Deni Avdija (Points 1Q)",
+                "hdp": 3.5,
+                "over": "1.154"
+              },
+              {
+                "label": "Deni Avdija (Points 1Q)",
+                "hdp": 4.5,
+                "over": "1.299"
+              },
+              {
+                "label": "Deni Avdija (Points 1Q)",
+                "hdp": 5.5,
+                "over": "1.446"
+              },
+              {
+                "label": "Deni Avdija (Points 1Q)",
+                "hdp": 6.5,
+                "over": "1.690"
+              },
+              {
+                "label": "Deni Avdija (Points 1Q)",
+                "hdp": 7.5,
+                "over": "2.010"
+              },
+              {
+                "label": "Deni Avdija (Points 1Q)",
+                "hdp": 8.5,
+                "over": "2.450"
+              },
+              {
+                "label": "Deni Avdija (Points 1Q)",
+                "hdp": 9.5,
+                "over": "3.100"
+              },
+              {
+                "label": "Deni Avdija (Points 1Q)",
+                "hdp": 10.5,
+                "over": "3.950"
+              },
+              {
+                "label": "Deni Avdija (Points 1Q)",
+                "hdp": 11.5,
+                "over": "5.180"
+              },
+              {
+                "label": "Deni Avdija (Points 1Q)",
+                "hdp": 12.5,
+                "over": "7.000"
+              },
+              {
+                "label": "Deni Avdija (Points 1Q)",
+                "hdp": 13.5,
+                "over": "9.400"
+              },
+              {
+                "label": "Deni Avdija (Pts+Asts)",
+                "hdp": 19.5,
+                "over": "1.042"
+              },
+              {
+                "label": "Deni Avdija (Pts+Asts)",
+                "hdp": 24.5,
+                "over": "1.196"
+              },
+              {
+                "label": "Deni Avdija (Pts+Asts)",
+                "hdp": 29.5,
+                "over": "1.575"
+              },
+              {
+                "label": "Deni Avdija (Pts+Asts)",
+                "hdp": 31.5,
+                "over": "1.847",
+                "under": "1.901"
+              },
+              {
+                "label": "Deni Avdija (Pts+Asts)",
+                "hdp": 34.5,
+                "over": "2.470"
+              },
+              {
+                "label": "Deni Avdija (Pts+Asts)",
+                "hdp": 39.5,
+                "over": "4.620"
+              },
+              {
+                "label": "Deni Avdija (Pts+Asts)",
+                "hdp": 44.5,
+                "over": "9.800"
+              },
+              {
+                "label": "Deni Avdija (Pts+Asts)",
+                "hdp": 49.5,
+                "over": "19.600"
+              },
+              {
+                "label": "Deni Avdija (Pts+Rebs)",
+                "hdp": 19.5,
+                "over": "1.036"
+              },
+              {
+                "label": "Deni Avdija (Pts+Rebs)",
+                "hdp": 24.5,
+                "over": "1.176"
+              },
+              {
+                "label": "Deni Avdija (Pts+Rebs)",
+                "hdp": 29.5,
+                "over": "1.493"
+              },
+              {
+                "label": "Deni Avdija (Pts+Rebs)",
+                "hdp": 32.5,
+                "over": "1.840",
+                "under": "1.909"
+              },
+              {
+                "label": "Deni Avdija (Pts+Rebs)",
+                "hdp": 34.5,
+                "over": "2.200"
+              },
+              {
+                "label": "Deni Avdija (Pts+Rebs)",
+                "hdp": 39.5,
+                "over": "3.820"
+              },
+              {
+                "label": "Deni Avdija (Pts+Rebs)",
+                "hdp": 44.5,
+                "over": "7.400"
+              },
+              {
+                "label": "Deni Avdija (Pts+Rebs)",
+                "hdp": 49.5,
+                "over": "14.800"
+              },
+              {
+                "label": "Deni Avdija (Pts+Rebs)",
+                "hdp": 54.5,
+                "over": "25.000"
+              },
+              {
+                "label": "Deni Avdija (Pts+Rebs+Asts)",
+                "hdp": 24.5,
+                "over": "1.033"
+              },
+              {
+                "label": "Deni Avdija (Pts+Rebs+Asts)",
+                "hdp": 29.5,
+                "over": "1.147"
+              },
+              {
+                "label": "Deni Avdija (Pts+Rebs+Asts)",
+                "hdp": 34.5,
+                "over": "1.403"
+              },
+              {
+                "label": "Deni Avdija (Pts+Rebs+Asts)",
+                "hdp": 38.5,
+                "over": "1.806",
+                "under": "1.943"
+              },
+              {
+                "label": "Deni Avdija (Pts+Rebs+Asts)",
+                "hdp": 39.5,
+                "over": "1.952"
+              },
+              {
+                "label": "Deni Avdija (Pts+Rebs+Asts)",
+                "hdp": 44.5,
+                "over": "3.170"
+              },
+              {
+                "label": "Deni Avdija (Pts+Rebs+Asts)",
+                "hdp": 49.5,
+                "over": "5.770"
+              },
+              {
+                "label": "Deni Avdija (Pts+Rebs+Asts)",
+                "hdp": 54.5,
+                "over": "11.200"
+              },
+              {
+                "label": "Deni Avdija (Pts+Rebs+Asts)",
+                "hdp": 59.5,
+                "over": "21.000"
+              },
+              {
+                "label": "Deni Avdija (Rebounds)",
+                "hdp": 3.5,
+                "over": "1.079"
+              },
+              {
+                "label": "Deni Avdija (Rebounds)",
+                "hdp": 4.5,
+                "over": "1.190"
+              },
+              {
+                "label": "Deni Avdija (Rebounds)",
+                "hdp": 5.5,
+                "over": "1.373"
+              },
+              {
+                "label": "Deni Avdija (Rebounds)",
+                "hdp": 6.5,
+                "over": "1.667"
+              },
+              {
+                "label": "Deni Avdija (Rebounds)",
+                "hdp": 7.5,
+                "over": "2.110",
+                "under": "1.680"
+              },
+              {
+                "label": "Deni Avdija (Rebounds)",
+                "hdp": 8.5,
+                "over": "2.830"
+              },
+              {
+                "label": "Deni Avdija (Rebounds)",
+                "hdp": 9.5,
+                "over": "3.920"
+              },
+              {
+                "label": "Deni Avdija (Rebounds)",
+                "hdp": 10.5,
+                "over": "5.570"
+              },
+              {
+                "label": "Deni Avdija (Rebounds)",
+                "hdp": 11.5,
+                "over": "8.000"
+              },
+              {
+                "label": "Deni Avdija (Rebounds)",
+                "hdp": 12.5,
+                "over": "11.600"
+              },
+              {
+                "label": "Deni Avdija (Rebounds)",
+                "hdp": 13.5,
+                "over": "16.800"
+              },
+              {
+                "label": "Deni Avdija (Rebounds)",
+                "hdp": 14.5,
+                "over": "23.000"
+              },
+              {
+                "label": "Deni Avdija (Rebounds)",
+                "hdp": 15.5,
+                "over": "30.000"
+              },
+              {
+                "label": "Deni Avdija (Rebounds 1Q)",
+                "hdp": 1.5,
+                "over": "1.588"
+              },
+              {
+                "label": "Deni Avdija (Rebounds 1Q)",
+                "hdp": 2.5,
+                "over": "2.580"
+              },
+              {
+                "label": "Deni Avdija (Rebounds 1Q)",
+                "hdp": 3.5,
+                "over": "4.820"
+              },
+              {
+                "label": "Deni Avdija (Rebounds 1Q)",
+                "hdp": 4.5,
+                "over": "9.900"
+              },
+              {
+                "label": "Deni Avdija (Rebs+Asts)",
+                "hdp": 7.5,
+                "over": "1.056"
+              },
+              {
+                "label": "Deni Avdija (Rebs+Asts)",
+                "hdp": 9.5,
+                "over": "1.182"
+              },
+              {
+                "label": "Deni Avdija (Rebs+Asts)",
+                "hdp": 11.5,
+                "over": "1.444"
+              },
+              {
+                "label": "Deni Avdija (Rebs+Asts)",
+                "hdp": 13.5,
+                "over": "1.962",
+                "under": "1.794"
+              },
+              {
+                "label": "Deni Avdija (Rebs+Asts)",
+                "hdp": 14.5,
+                "over": "2.350"
+              },
+              {
+                "label": "Deni Avdija (Rebs+Asts)",
+                "hdp": 17.5,
+                "over": "4.700"
+              },
+              {
+                "label": "Deni Avdija (Rebs+Asts)",
+                "hdp": 19.5,
+                "over": "8.000"
+              },
+              {
+                "label": "Deni Avdija (Rebs+Asts)",
+                "hdp": 21.5,
+                "over": "13.000"
+              },
+              {
+                "label": "Deni Avdija (Rebs+Asts)",
+                "hdp": 24.5,
+                "over": "23.000"
+              },
+              {
+                "label": "Deni Avdija (Steals)",
+                "hdp": 0.5,
+                "over": "1.476"
+              },
+              {
+                "label": "Deni Avdija (Steals)",
+                "hdp": 1.5,
+                "over": "3.240"
+              },
+              {
+                "label": "Deni Avdija (Steals)",
+                "hdp": 2.5,
+                "over": "8.700"
+              },
+              {
+                "label": "Deni Avdija (Steals)",
+                "hdp": 3.5,
+                "over": "20.600"
+              },
+              {
+                "label": "Deni Avdija (Triple+Double)",
+                "hdp": 0.5,
+                "over": "16.200"
+              },
+              {
+                "label": "Donovan Clingan (3 Point FG)",
+                "hdp": 0.5,
+                "over": "1.521",
+                "under": "2.450"
+              },
+              {
+                "label": "Donovan Clingan (3 Point FG)",
+                "hdp": 1.5,
+                "over": "3.270"
+              },
+              {
+                "label": "Donovan Clingan (3 Point FG)",
+                "hdp": 2.5,
+                "over": "8.500"
+              },
+              {
+                "label": "Donovan Clingan (3 Point FG)",
+                "hdp": 3.5,
+                "over": "21.000"
+              },
+              {
+                "label": "Donovan Clingan (Assists)",
+                "hdp": 2.5,
+                "over": "2.300"
+              },
+              {
+                "label": "Donovan Clingan (Assists)",
+                "hdp": 3.5,
+                "over": "4.270"
+              },
+              {
+                "label": "Donovan Clingan (Assists)",
+                "hdp": 4.5,
+                "over": "8.500"
+              },
+              {
+                "label": "Donovan Clingan (Assists)",
+                "hdp": 5.5,
+                "over": "16.800"
+              },
+              {
+                "label": "Donovan Clingan (Assists)",
+                "hdp": 6.5,
+                "over": "28.000"
+              },
+              {
+                "label": "Donovan Clingan (Blocks)",
+                "hdp": 0.5,
+                "over": "1.100"
+              },
+              {
+                "label": "Donovan Clingan (Blocks)",
+                "hdp": 1.5,
+                "over": "1.510"
+              },
+              {
+                "label": "Donovan Clingan (Blocks)",
+                "hdp": 2.5,
+                "over": "2.470"
+              },
+              {
+                "label": "Donovan Clingan (Blocks)",
+                "hdp": 3.5,
+                "over": "4.710"
+              },
+              {
+                "label": "Donovan Clingan (Blocks)",
+                "hdp": 4.5,
+                "over": "9.400"
+              },
+              {
+                "label": "Donovan Clingan (Blocks)",
+                "hdp": 5.5,
+                "over": "17.800"
+              },
+              {
+                "label": "Donovan Clingan (Blocks)",
+                "hdp": 6.5,
+                "over": "27.000"
+              },
+              {
+                "label": "Donovan Clingan (Double+Double)",
+                "hdp": 0.5,
+                "over": "1.741"
+              },
+              {
+                "label": "Donovan Clingan (Points)",
+                "hdp": 5.5,
+                "over": "1.062"
+              },
+              {
+                "label": "Donovan Clingan (Points)",
+                "hdp": 7.5,
+                "over": "1.177"
+              },
+              {
+                "label": "Donovan Clingan (Points)",
+                "hdp": 9.5,
+                "over": "1.370"
+              },
+              {
+                "label": "Donovan Clingan (Points)",
+                "hdp": 11.5,
+                "over": "1.676"
+              },
+              {
+                "label": "Donovan Clingan (Points)",
+                "hdp": 12.5,
+                "over": "1.885",
+                "under": "1.885"
+              },
+              {
+                "label": "Donovan Clingan (Points)",
+                "hdp": 14.5,
+                "over": "2.520"
+              },
+              {
+                "label": "Donovan Clingan (Points)",
+                "hdp": 17.5,
+                "over": "4.260"
+              },
+              {
+                "label": "Donovan Clingan (Points)",
+                "hdp": 19.5,
+                "over": "6.360"
+              },
+              {
+                "label": "Donovan Clingan (Points)",
+                "hdp": 24.5,
+                "over": "17.400"
+              },
+              {
+                "label": "Donovan Clingan (Points 1Q)",
+                "hdp": 1.5,
+                "over": "1.204"
+              },
+              {
+                "label": "Donovan Clingan (Points 1Q)",
+                "hdp": 2.5,
+                "over": "1.654"
+              },
+              {
+                "label": "Donovan Clingan (Points 1Q)",
+                "hdp": 3.5,
+                "over": "1.917"
+              },
+              {
+                "label": "Donovan Clingan (Points 1Q)",
+                "hdp": 4.5,
+                "over": "2.660"
+              },
+              {
+                "label": "Donovan Clingan (Points 1Q)",
+                "hdp": 5.5,
+                "over": "3.570"
+              },
+              {
+                "label": "Donovan Clingan (Points 1Q)",
+                "hdp": 6.5,
+                "over": "5.100"
+              },
+              {
+                "label": "Donovan Clingan (Points 1Q)",
+                "hdp": 7.5,
+                "over": "7.500"
+              },
+              {
+                "label": "Donovan Clingan (Points 1Q)",
+                "hdp": 8.5,
+                "over": "11.000"
+              },
+              {
+                "label": "Donovan Clingan (Pts+Asts)",
+                "hdp": 9.5,
+                "over": "1.171"
+              },
+              {
+                "label": "Donovan Clingan (Pts+Asts)",
+                "hdp": 14.5,
+                "over": "1.806",
+                "under": "1.943"
+              },
+              {
+                "label": "Donovan Clingan (Pts+Asts)",
+                "hdp": 19.5,
+                "over": "3.780"
+              },
+              {
+                "label": "Donovan Clingan (Pts+Asts)",
+                "hdp": 24.5,
+                "over": "9.800"
+              },
+              {
+                "label": "Donovan Clingan (Pts+Asts)",
+                "hdp": 29.5,
+                "over": "22.000"
+              },
+              {
+                "label": "Donovan Clingan (Pts+Rebs)",
+                "hdp": 14.5,
+                "over": "1.060"
+              },
+              {
+                "label": "Donovan Clingan (Pts+Rebs)",
+                "hdp": 19.5,
+                "over": "1.286"
+              },
+              {
+                "label": "Donovan Clingan (Pts+Rebs)",
+                "hdp": 24.5,
+                "over": "1.862",
+                "under": "1.885"
+              },
+              {
+                "label": "Donovan Clingan (Pts+Rebs)",
+                "hdp": 29.5,
+                "over": "3.320"
+              },
+              {
+                "label": "Donovan Clingan (Pts+Rebs)",
+                "hdp": 34.5,
+                "over": "6.950"
+              },
+              {
+                "label": "Donovan Clingan (Pts+Rebs)",
+                "hdp": 39.5,
+                "over": "15.000"
+              },
+              {
+                "label": "Donovan Clingan (Pts+Rebs)",
+                "hdp": 44.5,
+                "over": "27.000"
+              },
+              {
+                "label": "Donovan Clingan (Pts+Rebs+Asts)",
+                "hdp": 14.5,
+                "over": "1.027"
+              },
+              {
+                "label": "Donovan Clingan (Pts+Rebs+Asts)",
+                "hdp": 19.5,
+                "over": "1.168"
+              },
+              {
+                "label": "Donovan Clingan (Pts+Rebs+Asts)",
+                "hdp": 24.5,
+                "over": "1.541"
+              },
+              {
+                "label": "Donovan Clingan (Pts+Rebs+Asts)",
+                "hdp": 26.5,
+                "over": "1.813",
+                "under": "1.935"
+              },
+              {
+                "label": "Donovan Clingan (Pts+Rebs+Asts)",
+                "hdp": 29.5,
+                "over": "2.440"
+              },
+              {
+                "label": "Donovan Clingan (Pts+Rebs+Asts)",
+                "hdp": 34.5,
+                "over": "4.640"
+              },
+              {
+                "label": "Donovan Clingan (Pts+Rebs+Asts)",
+                "hdp": 39.5,
+                "over": "9.800"
+              },
+              {
+                "label": "Donovan Clingan (Pts+Rebs+Asts)",
+                "hdp": 44.5,
+                "over": "19.600"
+              },
+              {
+                "label": "Donovan Clingan (Rebounds)",
+                "hdp": 6.5,
+                "over": "1.060"
+              },
+              {
+                "label": "Donovan Clingan (Rebounds)",
+                "hdp": 7.5,
+                "over": "1.119"
+              },
+              {
+                "label": "Donovan Clingan (Rebounds)",
+                "hdp": 8.5,
+                "over": "1.207"
+              },
+              {
+                "label": "Donovan Clingan (Rebounds)",
+                "hdp": 9.5,
+                "over": "1.338"
+              },
+              {
+                "label": "Donovan Clingan (Rebounds)",
+                "hdp": 10.5,
+                "over": "1.529"
+              },
+              {
+                "label": "Donovan Clingan (Rebounds)",
+                "hdp": 11.5,
+                "over": "1.787",
+                "under": "1.962"
+              },
+              {
+                "label": "Donovan Clingan (Rebounds)",
+                "hdp": 12.5,
+                "over": "2.170"
+              },
+              {
+                "label": "Donovan Clingan (Rebounds)",
+                "hdp": 13.5,
+                "over": "2.710"
+              },
+              {
+                "label": "Donovan Clingan (Rebounds)",
+                "hdp": 14.5,
+                "over": "3.480"
+              },
+              {
+                "label": "Donovan Clingan (Rebounds)",
+                "hdp": 15.5,
+                "over": "4.580"
+              },
+              {
+                "label": "Donovan Clingan (Rebounds)",
+                "hdp": 16.5,
+                "over": "6.090"
+              },
+              {
+                "label": "Donovan Clingan (Rebounds)",
+                "hdp": 17.5,
+                "over": "8.300"
+              },
+              {
+                "label": "Donovan Clingan (Rebounds)",
+                "hdp": 18.5,
+                "over": "11.000"
+              },
+              {
+                "label": "Donovan Clingan (Rebounds)",
+                "hdp": 19.5,
+                "over": "15.000"
+              },
+              {
+                "label": "Donovan Clingan (Rebounds 1Q)",
+                "hdp": 1.5,
+                "over": "1.145"
+              },
+              {
+                "label": "Donovan Clingan (Rebounds 1Q)",
+                "hdp": 2.5,
+                "over": "1.442"
+              },
+              {
+                "label": "Donovan Clingan (Rebounds 1Q)",
+                "hdp": 3.5,
+                "over": "2.050"
+              },
+              {
+                "label": "Donovan Clingan (Rebounds 1Q)",
+                "hdp": 4.5,
+                "over": "3.290"
+              },
+              {
+                "label": "Donovan Clingan (Rebounds 1Q)",
+                "hdp": 5.5,
+                "over": "5.890"
+              },
+              {
+                "label": "Donovan Clingan (Rebounds 1Q)",
+                "hdp": 6.5,
+                "over": "11.400"
+              },
+              {
+                "label": "Donovan Clingan (Rebs+Asts)",
+                "hdp": 7.5,
+                "over": "1.033"
+              },
+              {
+                "label": "Donovan Clingan (Rebs+Asts)",
+                "hdp": 9.5,
+                "over": "1.133"
+              },
+              {
+                "label": "Donovan Clingan (Rebs+Asts)",
+                "hdp": 11.5,
+                "over": "1.339"
+              },
+              {
+                "label": "Donovan Clingan (Rebs+Asts)",
+                "hdp": 14.5,
+                "over": "2.010",
+                "under": "1.752"
+              },
+              {
+                "label": "Donovan Clingan (Rebs+Asts)",
+                "hdp": 17.5,
+                "over": "3.700"
+              },
+              {
+                "label": "Donovan Clingan (Rebs+Asts)",
+                "hdp": 19.5,
+                "over": "6.000"
+              },
+              {
+                "label": "Donovan Clingan (Rebs+Asts)",
+                "hdp": 21.5,
+                "over": "10.500"
+              },
+              {
+                "label": "Donovan Clingan (Rebs+Asts)",
+                "hdp": 24.5,
+                "over": "21.000"
+              },
+              {
+                "label": "Isaiah Stewart (3 Point FG)",
+                "hdp": 0.5,
+                "over": "1.568"
+              },
+              {
+                "label": "Isaiah Stewart (3 Point FG)",
+                "hdp": 1.5,
+                "over": "3.520"
+              },
+              {
+                "label": "Isaiah Stewart (3 Point FG)",
+                "hdp": 2.5,
+                "over": "9.000"
+              },
+              {
+                "label": "Isaiah Stewart (3 Point FG)",
+                "hdp": 3.5,
+                "over": "21.000"
+              },
+              {
+                "label": "Isaiah Stewart (Double+Double)",
+                "hdp": 0.5,
+                "over": "19.600"
+              },
+              {
+                "label": "Isaiah Stewart (Points)",
+                "hdp": 5.5,
+                "over": "1.308"
+              },
+              {
+                "label": "Isaiah Stewart (Points)",
+                "hdp": 7.5,
+                "over": "1.637"
+              },
+              {
+                "label": "Isaiah Stewart (Points)",
+                "hdp": 8.5,
+                "over": "1.877",
+                "under": "1.893"
+              },
+              {
+                "label": "Isaiah Stewart (Points)",
+                "hdp": 9.5,
+                "over": "2.190"
+              },
+              {
+                "label": "Isaiah Stewart (Points)",
+                "hdp": 11.5,
+                "over": "3.080"
+              },
+              {
+                "label": "Isaiah Stewart (Points)",
+                "hdp": 14.5,
+                "over": "5.440"
+              },
+              {
+                "label": "Isaiah Stewart (Points)",
+                "hdp": 17.5,
+                "over": "10.500"
+              },
+              {
+                "label": "Isaiah Stewart (Points)",
+                "hdp": 19.5,
+                "over": "15.600"
+              },
+              {
+                "label": "Isaiah Stewart (Pts+Rebs)",
+                "hdp": 4.5,
+                "over": "1.034"
+              },
+              {
+                "label": "Isaiah Stewart (Pts+Rebs)",
+                "hdp": 9.5,
+                "over": "1.334"
+              },
+              {
+                "label": "Isaiah Stewart (Pts+Rebs)",
+                "hdp": 13.5,
+                "over": "1.952",
+                "under": "1.800"
+              },
+              {
+                "label": "Isaiah Stewart (Pts+Rebs)",
+                "hdp": 14.5,
+                "over": "2.210"
+              },
+              {
+                "label": "Isaiah Stewart (Pts+Rebs)",
+                "hdp": 19.5,
+                "over": "4.660"
+              },
+              {
+                "label": "Isaiah Stewart (Pts+Rebs)",
+                "hdp": 24.5,
+                "over": "10.900"
+              },
+              {
+                "label": "Isaiah Stewart (Pts+Rebs)",
+                "hdp": 29.5,
+                "over": "22.000"
+              },
+              {
+                "label": "Isaiah Stewart (Rebounds)",
+                "hdp": 2.5,
+                "over": "1.239"
+              },
+              {
+                "label": "Isaiah Stewart (Rebounds)",
+                "hdp": 3.5,
+                "over": "1.524"
+              },
+              {
+                "label": "Isaiah Stewart (Rebounds)",
+                "hdp": 4.5,
+                "over": "2.000",
+                "under": "1.758"
+              },
+              {
+                "label": "Isaiah Stewart (Rebounds)",
+                "hdp": 5.5,
+                "over": "2.800"
+              },
+              {
+                "label": "Isaiah Stewart (Rebounds)",
+                "hdp": 6.5,
+                "over": "4.070"
+              },
+              {
+                "label": "Isaiah Stewart (Rebounds)",
+                "hdp": 7.5,
+                "over": "6.180"
+              },
+              {
+                "label": "Isaiah Stewart (Rebounds)",
+                "hdp": 8.5,
+                "over": "9.300"
+              },
+              {
+                "label": "Isaiah Stewart (Rebounds)",
+                "hdp": 9.5,
+                "over": "14.600"
+              },
+              {
+                "label": "Isaiah Stewart (Rebounds)",
+                "hdp": 10.5,
+                "over": "21.000"
+              },
+              {
+                "label": "Isaiah Stewart (Rebounds)",
+                "hdp": 11.5,
+                "over": "29.000"
+              },
+              {
+                "label": "Ja Morant (3 Point FG)",
+                "hdp": 0.5,
+                "over": "1.292"
+              },
+              {
+                "label": "Ja Morant (3 Point FG)",
+                "hdp": 1.5,
+                "over": "2.250",
+                "under": "1.606"
+              },
+              {
+                "label": "Ja Morant (3 Point FG)",
+                "hdp": 2.5,
+                "over": "4.850"
+              },
+              {
+                "label": "Ja Morant (3 Point FG)",
+                "hdp": 3.5,
+                "over": "11.000"
+              },
+              {
+                "label": "Ja Morant (3 Point FG)",
+                "hdp": 4.5,
+                "over": "24.000"
+              },
+              {
+                "label": "Ja Morant (Assists)",
+                "hdp": 2.5,
+                "over": "1.048"
+              },
+              {
+                "label": "Ja Morant (Assists)",
+                "hdp": 3.5,
+                "over": "1.147"
+              },
+              {
+                "label": "Ja Morant (Assists)",
+                "hdp": 4.5,
+                "over": "1.332"
+              },
+              {
+                "label": "Ja Morant (Assists)",
+                "hdp": 5.5,
+                "over": "1.645"
+              },
+              {
+                "label": "Ja Morant (Assists)",
+                "hdp": 6.5,
+                "over": "2.150",
+                "under": "1.658"
+              },
+              {
+                "label": "Ja Morant (Assists)",
+                "hdp": 7.5,
+                "over": "3.020"
+              },
+              {
+                "label": "Ja Morant (Assists)",
+                "hdp": 8.5,
+                "over": "4.430"
+              },
+              {
+                "label": "Ja Morant (Assists)",
+                "hdp": 9.5,
+                "over": "6.710"
+              },
+              {
+                "label": "Ja Morant (Assists)",
+                "hdp": 10.5,
+                "over": "10.500"
+              },
+              {
+                "label": "Ja Morant (Assists)",
+                "hdp": 11.5,
+                "over": "16.400"
+              },
+              {
+                "label": "Ja Morant (Assists)",
+                "hdp": 12.5,
+                "over": "24.000"
+              },
+              {
+                "label": "Ja Morant (Assists 1Q)",
+                "hdp": 1.5,
+                "over": "1.658"
+              },
+              {
+                "label": "Ja Morant (Assists 1Q)",
+                "hdp": 2.5,
+                "over": "3.010"
+              },
+              {
+                "label": "Ja Morant (Assists 1Q)",
+                "hdp": 3.5,
+                "over": "6.550"
+              },
+              {
+                "label": "Ja Morant (Double+Double)",
+                "hdp": 0.5,
+                "over": "6.820"
+              },
+              {
+                "label": "Ja Morant (Points)",
+                "hdp": 9.5,
+                "over": "1.089"
+              },
+              {
+                "label": "Ja Morant (Points)",
+                "hdp": 11.5,
+                "over": "1.183"
+              },
+              {
+                "label": "Ja Morant (Points)",
+                "hdp": 14.5,
+                "over": "1.417"
+              },
+              {
+                "label": "Ja Morant (Points)",
+                "hdp": 17.5,
+                "over": "1.847",
+                "under": "1.926"
+              },
+              {
+                "label": "Ja Morant (Points)",
+                "hdp": 19.5,
+                "over": "2.310"
+              },
+              {
+                "label": "Ja Morant (Points)",
+                "hdp": 24.5,
+                "over": "4.620"
+              },
+              {
+                "label": "Ja Morant (Points)",
+                "hdp": 29.5,
+                "over": "10.500"
+              },
+              {
+                "label": "Ja Morant (Points)",
+                "hdp": 34.5,
+                "over": "24.000"
+              },
+              {
+                "label": "Ja Morant (Points 1Q)",
+                "hdp": 1.5,
+                "over": "1.086"
+              },
+              {
+                "label": "Ja Morant (Points 1Q)",
+                "hdp": 2.5,
+                "over": "1.291"
+              },
+              {
+                "label": "Ja Morant (Points 1Q)",
+                "hdp": 3.5,
+                "over": "1.398"
+              },
+              {
+                "label": "Ja Morant (Points 1Q)",
+                "hdp": 4.5,
+                "over": "1.735"
+              },
+              {
+                "label": "Ja Morant (Points 1Q)",
+                "hdp": 5.5,
+                "over": "2.070"
+              },
+              {
+                "label": "Ja Morant (Points 1Q)",
+                "hdp": 6.5,
+                "over": "2.650"
+              },
+              {
+                "label": "Ja Morant (Points 1Q)",
+                "hdp": 7.5,
+                "over": "3.450"
+              },
+              {
+                "label": "Ja Morant (Points 1Q)",
+                "hdp": 8.5,
+                "over": "4.670"
+              },
+              {
+                "label": "Ja Morant (Points 1Q)",
+                "hdp": 9.5,
+                "over": "6.420"
+              },
+              {
+                "label": "Ja Morant (Points 1Q)",
+                "hdp": 10.5,
+                "over": "9.000"
+              },
+              {
+                "label": "Ja Morant (Pts+Asts)",
+                "hdp": 14.5,
+                "over": "1.082"
+              },
+              {
+                "label": "Ja Morant (Pts+Asts)",
+                "hdp": 19.5,
+                "over": "1.340"
+              },
+              {
+                "label": "Ja Morant (Pts+Asts)",
+                "hdp": 23.5,
+                "over": "1.800",
+                "under": "1.952"
+              },
+              {
+                "label": "Ja Morant (Pts+Asts)",
+                "hdp": 24.5,
+                "over": "1.962"
+              },
+              {
+                "label": "Ja Morant (Pts+Asts)",
+                "hdp": 29.5,
+                "over": "3.420"
+              },
+              {
+                "label": "Ja Morant (Pts+Asts)",
+                "hdp": 34.5,
+                "over": "7.000"
+              },
+              {
+                "label": "Ja Morant (Pts+Asts)",
+                "hdp": 39.5,
+                "over": "14.800"
+              },
+              {
+                "label": "Ja Morant (Pts+Asts)",
+                "hdp": 44.5,
+                "over": "26.000"
+              },
+              {
+                "label": "Ja Morant (Pts+Rebs)",
+                "hdp": 9.5,
+                "over": "1.022"
+              },
+              {
+                "label": "Ja Morant (Pts+Rebs)",
+                "hdp": 14.5,
+                "over": "1.193"
+              },
+              {
+                "label": "Ja Morant (Pts+Rebs)",
+                "hdp": 19.5,
+                "over": "1.641"
+              },
+              {
+                "label": "Ja Morant (Pts+Rebs)",
+                "hdp": 21.5,
+                "over": "1.952",
+                "under": "1.800"
+              },
+              {
+                "label": "Ja Morant (Pts+Rebs)",
+                "hdp": 24.5,
+                "over": "2.690"
+              },
+              {
+                "label": "Ja Morant (Pts+Rebs)",
+                "hdp": 29.5,
+                "over": "5.230"
+              },
+              {
+                "label": "Ja Morant (Pts+Rebs)",
+                "hdp": 34.5,
+                "over": "11.000"
+              },
+              {
+                "label": "Ja Morant (Pts+Rebs)",
+                "hdp": 39.5,
+                "over": "22.000"
+              },
+              {
+                "label": "Ja Morant (Pts+Rebs+Asts)",
+                "hdp": 14.5,
+                "over": "1.028"
+              },
+              {
+                "label": "Ja Morant (Pts+Rebs+Asts)",
+                "hdp": 19.5,
+                "over": "1.167"
+              },
+              {
+                "label": "Ja Morant (Pts+Rebs+Asts)",
+                "hdp": 24.5,
+                "over": "1.503"
+              },
+              {
+                "label": "Ja Morant (Pts+Rebs+Asts)",
+                "hdp": 27.5,
+                "over": "1.885",
+                "under": "1.862"
+              },
+              {
+                "label": "Ja Morant (Pts+Rebs+Asts)",
+                "hdp": 29.5,
+                "over": "2.240"
+              },
+              {
+                "label": "Ja Morant (Pts+Rebs+Asts)",
+                "hdp": 34.5,
+                "over": "3.880"
+              },
+              {
+                "label": "Ja Morant (Pts+Rebs+Asts)",
+                "hdp": 39.5,
+                "over": "7.500"
+              },
+              {
+                "label": "Ja Morant (Pts+Rebs+Asts)",
+                "hdp": 44.5,
+                "over": "15.200"
+              },
+              {
+                "label": "Ja Morant (Pts+Rebs+Asts)",
+                "hdp": 49.5,
+                "over": "26.000"
+              },
+              {
+                "label": "Ja Morant (Rebounds)",
+                "hdp": 2.5,
+                "over": "1.515"
+              },
+              {
+                "label": "Ja Morant (Rebounds)",
+                "hdp": 3.5,
+                "over": "2.190",
+                "under": "1.637"
+              },
+              {
+                "label": "Ja Morant (Rebounds)",
+                "hdp": 4.5,
+                "over": "3.470"
+              },
+              {
+                "label": "Ja Morant (Rebounds)",
+                "hdp": 5.5,
+                "over": "5.820"
+              },
+              {
+                "label": "Ja Morant (Rebounds)",
+                "hdp": 6.5,
+                "over": "10.100"
+              },
+              {
+                "label": "Ja Morant (Rebounds)",
+                "hdp": 7.5,
+                "over": "17.400"
+              },
+              {
+                "label": "Ja Morant (Rebounds)",
+                "hdp": 8.5,
+                "over": "27.000"
+              },
+              {
+                "label": "Ja Morant (Rebs+Asts)",
+                "hdp": 4.5,
+                "over": "1.040"
+              },
+              {
+                "label": "Ja Morant (Rebs+Asts)",
+                "hdp": 7.5,
+                "over": "1.370"
+              },
+              {
+                "label": "Ja Morant (Rebs+Asts)",
+                "hdp": 9.5,
+                "over": "1.962",
+                "under": "1.787"
+              },
+              {
+                "label": "Ja Morant (Rebs+Asts)",
+                "hdp": 11.5,
+                "over": "3.150"
+              },
+              {
+                "label": "Ja Morant (Rebs+Asts)",
+                "hdp": 14.5,
+                "over": "7.500"
+              },
+              {
+                "label": "Ja Morant (Rebs+Asts)",
+                "hdp": 17.5,
+                "over": "19.000"
+              },
+              {
+                "label": "Ja Morant (Steals)",
+                "hdp": 0.5,
+                "over": "1.483"
+              },
+              {
+                "label": "Ja Morant (Steals)",
+                "hdp": 1.5,
+                "over": "3.210"
+              },
+              {
+                "label": "Ja Morant (Steals)",
+                "hdp": 2.5,
+                "over": "8.300"
+              },
+              {
+                "label": "Ja Morant (Steals)",
+                "hdp": 3.5,
+                "over": "19.000"
+              },
+              {
+                "label": "Jaylen Wells (3 Point FG)",
+                "hdp": 0.5,
+                "over": "1.171"
+              },
+              {
+                "label": "Jaylen Wells (3 Point FG)",
+                "hdp": 1.5,
+                "over": "1.758",
+                "under": "2.000"
+              },
+              {
+                "label": "Jaylen Wells (3 Point FG)",
+                "hdp": 2.5,
+                "over": "3.320"
+              },
+              {
+                "label": "Jaylen Wells (3 Point FG)",
+                "hdp": 3.5,
+                "over": "7.000"
+              },
+              {
+                "label": "Jaylen Wells (3 Point FG)",
+                "hdp": 4.5,
+                "over": "14.800"
+              },
+              {
+                "label": "Jaylen Wells (3 Point FG)",
+                "hdp": 5.5,
+                "over": "28.000"
+              },
+              {
+                "label": "Jaylen Wells (Double+Double)",
+                "hdp": 0.5,
+                "over": "53.000"
+              },
+              {
+                "label": "Jaylen Wells (Points)",
+                "hdp": 5.5,
+                "over": "1.252"
+              },
+              {
+                "label": "Jaylen Wells (Points)",
+                "hdp": 7.5,
+                "over": "1.505"
+              },
+              {
+                "label": "Jaylen Wells (Points)",
+                "hdp": 9.5,
+                "over": "1.952",
+                "under": "1.826"
+              },
+              {
+                "label": "Jaylen Wells (Points)",
+                "hdp": 11.5,
+                "over": "2.670"
+              },
+              {
+                "label": "Jaylen Wells (Points)",
+                "hdp": 14.5,
+                "over": "4.730"
+              },
+              {
+                "label": "Jaylen Wells (Points)",
+                "hdp": 17.5,
+                "over": "9.000"
+              },
+              {
+                "label": "Jaylen Wells (Points)",
+                "hdp": 19.5,
+                "over": "14.000"
+              },
+              {
+                "label": "Jaylen Wells (Points 1Q)",
+                "hdp": 1.5,
+                "over": "1.418"
+              },
+              {
+                "label": "Jaylen Wells (Points 1Q)",
+                "hdp": 2.5,
+                "over": "1.840"
+              },
+              {
+                "label": "Jaylen Wells (Points 1Q)",
+                "hdp": 3.5,
+                "over": "2.930"
+              },
+              {
+                "label": "Jaylen Wells (Points 1Q)",
+                "hdp": 4.5,
+                "over": "3.410"
+              },
+              {
+                "label": "Jaylen Wells (Points 1Q)",
+                "hdp": 5.5,
+                "over": "5.250"
+              },
+              {
+                "label": "Jaylen Wells (Points 1Q)",
+                "hdp": 6.5,
+                "over": "8.800"
+              },
+              {
+                "label": "Jaylen Wells (Pts+Rebs)",
+                "hdp": 4.5,
+                "over": "1.029"
+              },
+              {
+                "label": "Jaylen Wells (Pts+Rebs)",
+                "hdp": 9.5,
+                "over": "1.365"
+              },
+              {
+                "label": "Jaylen Wells (Pts+Rebs)",
+                "hdp": 12.5,
+                "over": "1.885",
+                "under": "1.862"
+              },
+              {
+                "label": "Jaylen Wells (Pts+Rebs)",
+                "hdp": 14.5,
+                "over": "2.450"
+              },
+              {
+                "label": "Jaylen Wells (Pts+Rebs)",
+                "hdp": 19.5,
+                "over": "5.790"
+              },
+              {
+                "label": "Jaylen Wells (Pts+Rebs)",
+                "hdp": 24.5,
+                "over": "15.200"
+              },
+              {
+                "label": "Jaylen Wells (Rebounds)",
+                "hdp": 2.5,
+                "over": "1.546"
+              },
+              {
+                "label": "Jaylen Wells (Rebounds)",
+                "hdp": 3.5,
+                "over": "2.270",
+                "under": "1.595"
+              },
+              {
+                "label": "Jaylen Wells (Rebounds)",
+                "hdp": 4.5,
+                "over": "3.660"
+              },
+              {
+                "label": "Jaylen Wells (Rebounds)",
+                "hdp": 5.5,
+                "over": "6.250"
+              },
+              {
+                "label": "Jaylen Wells (Rebounds)",
+                "hdp": 6.5,
+                "over": "11.000"
+              },
+              {
+                "label": "Jaylen Wells (Rebounds)",
+                "hdp": 7.5,
+                "over": "19.400"
+              },
+              {
+                "label": "Jaylen Wells (Rebounds)",
+                "hdp": 8.5,
+                "over": "29.000"
+              },
+              {
+                "label": "Jrue Holiday (3 Point FG)",
+                "hdp": 0.5,
+                "over": "1.101"
+              },
+              {
+                "label": "Jrue Holiday (3 Point FG)",
+                "hdp": 1.5,
+                "over": "1.485"
+              },
+              {
+                "label": "Jrue Holiday (3 Point FG)",
+                "hdp": 2.5,
+                "over": "2.390",
+                "under": "1.543"
+              },
+              {
+                "label": "Jrue Holiday (3 Point FG)",
+                "hdp": 3.5,
+                "over": "4.510"
+              },
+              {
+                "label": "Jrue Holiday (3 Point FG)",
+                "hdp": 4.5,
+                "over": "8.900"
+              },
+              {
+                "label": "Jrue Holiday (3 Point FG)",
+                "hdp": 5.5,
+                "over": "17.800"
+              },
+              {
+                "label": "Jrue Holiday (Assists)",
+                "hdp": 2.5,
+                "over": "1.267"
+              },
+              {
+                "label": "Jrue Holiday (Assists)",
+                "hdp": 3.5,
+                "over": "1.649",
+                "under": "2.170"
+              },
+              {
+                "label": "Jrue Holiday (Assists)",
+                "hdp": 4.5,
+                "over": "2.330"
+              },
+              {
+                "label": "Jrue Holiday (Assists)",
+                "hdp": 5.5,
+                "over": "3.540"
+              },
+              {
+                "label": "Jrue Holiday (Assists)",
+                "hdp": 6.5,
+                "over": "5.690"
+              },
+              {
+                "label": "Jrue Holiday (Assists)",
+                "hdp": 7.5,
+                "over": "9.500"
+              },
+              {
+                "label": "Jrue Holiday (Assists)",
+                "hdp": 8.5,
+                "over": "15.600"
+              },
+              {
+                "label": "Jrue Holiday (Assists)",
+                "hdp": 9.5,
+                "over": "24.000"
+              },
+              {
+                "label": "Jrue Holiday (Double+Double)",
+                "hdp": 0.5,
+                "over": "22.000"
+              },
+              {
+                "label": "Jrue Holiday (Points)",
+                "hdp": 7.5,
+                "over": "1.122"
+              },
+              {
+                "label": "Jrue Holiday (Points)",
+                "hdp": 9.5,
+                "over": "1.256"
+              },
+              {
+                "label": "Jrue Holiday (Points)",
+                "hdp": 11.5,
+                "over": "1.465"
+              },
+              {
+                "label": "Jrue Holiday (Points)",
+                "hdp": 13.5,
+                "over": "1.800",
+                "under": "1.980"
+              },
+              {
+                "label": "Jrue Holiday (Points)",
+                "hdp": 14.5,
+                "over": "2.020"
+              },
+              {
+                "label": "Jrue Holiday (Points)",
+                "hdp": 17.5,
+                "over": "3.120"
+              },
+              {
+                "label": "Jrue Holiday (Points)",
+                "hdp": 19.5,
+                "over": "4.360"
+              },
+              {
+                "label": "Jrue Holiday (Points)",
+                "hdp": 24.5,
+                "over": "11.000"
+              },
+              {
+                "label": "Jrue Holiday (Points)",
+                "hdp": 29.5,
+                "over": "24.000"
+              },
+              {
+                "label": "Jrue Holiday (Pts+Asts)",
+                "hdp": 9.5,
+                "over": "1.056"
+              },
+              {
+                "label": "Jrue Holiday (Pts+Asts)",
+                "hdp": 14.5,
+                "over": "1.355"
+              },
+              {
+                "label": "Jrue Holiday (Pts+Asts)",
+                "hdp": 18.5,
+                "over": "1.990",
+                "under": "1.769"
+              },
+              {
+                "label": "Jrue Holiday (Pts+Asts)",
+                "hdp": 19.5,
+                "over": "2.220"
+              },
+              {
+                "label": "Jrue Holiday (Pts+Asts)",
+                "hdp": 24.5,
+                "over": "4.630"
+              },
+              {
+                "label": "Jrue Holiday (Pts+Asts)",
+                "hdp": 29.5,
+                "over": "11.000"
+              },
+              {
+                "label": "Jrue Holiday (Pts+Asts)",
+                "hdp": 34.5,
+                "over": "23.000"
+              },
+              {
+                "label": "Jrue Holiday (Pts+Rebs)",
+                "hdp": 9.5,
+                "over": "1.070"
+              },
+              {
+                "label": "Jrue Holiday (Pts+Rebs)",
+                "hdp": 14.5,
+                "over": "1.400"
+              },
+              {
+                "label": "Jrue Holiday (Pts+Rebs)",
+                "hdp": 17.5,
+                "over": "1.820",
+                "under": "1.926"
+              },
+              {
+                "label": "Jrue Holiday (Pts+Rebs)",
+                "hdp": 19.5,
+                "over": "2.280"
+              },
+              {
+                "label": "Jrue Holiday (Pts+Rebs)",
+                "hdp": 24.5,
+                "over": "4.780"
+              },
+              {
+                "label": "Jrue Holiday (Pts+Rebs)",
+                "hdp": 29.5,
+                "over": "10.900"
+              },
+              {
+                "label": "Jrue Holiday (Pts+Rebs)",
+                "hdp": 34.5,
+                "over": "22.000"
+              },
+              {
+                "label": "Jrue Holiday (Pts+Rebs+Asts)",
+                "hdp": 14.5,
+                "over": "1.120"
+              },
+              {
+                "label": "Jrue Holiday (Pts+Rebs+Asts)",
+                "hdp": 19.5,
+                "over": "1.500"
+              },
+              {
+                "label": "Jrue Holiday (Pts+Rebs+Asts)",
+                "hdp": 21.5,
+                "over": "1.794",
+                "under": "1.962"
+              },
+              {
+                "label": "Jrue Holiday (Pts+Rebs+Asts)",
+                "hdp": 24.5,
+                "over": "2.490"
+              },
+              {
+                "label": "Jrue Holiday (Pts+Rebs+Asts)",
+                "hdp": 29.5,
+                "over": "5.090"
+              },
+              {
+                "label": "Jrue Holiday (Pts+Rebs+Asts)",
+                "hdp": 34.5,
+                "over": "11.200"
+              },
+              {
+                "label": "Jrue Holiday (Pts+Rebs+Asts)",
+                "hdp": 39.5,
+                "over": "22.000"
+              },
+              {
+                "label": "Jrue Holiday (Rebounds)",
+                "hdp": 2.5,
+                "over": "1.328"
+              },
+              {
+                "label": "Jrue Holiday (Rebounds)",
+                "hdp": 3.5,
+                "over": "1.781",
+                "under": "1.971"
+              },
+              {
+                "label": "Jrue Holiday (Rebounds)",
+                "hdp": 4.5,
+                "over": "2.660"
+              },
+              {
+                "label": "Jrue Holiday (Rebounds)",
+                "hdp": 5.5,
+                "over": "4.280"
+              },
+              {
+                "label": "Jrue Holiday (Rebounds)",
+                "hdp": 6.5,
+                "over": "7.200"
+              },
+              {
+                "label": "Jrue Holiday (Rebounds)",
+                "hdp": 7.5,
+                "over": "12.200"
+              },
+              {
+                "label": "Jrue Holiday (Rebounds)",
+                "hdp": 8.5,
+                "over": "19.800"
+              },
+              {
+                "label": "Jrue Holiday (Rebounds)",
+                "hdp": 9.5,
+                "over": "30.000"
+              },
+              {
+                "label": "Jrue Holiday (Rebs+Asts)",
+                "hdp": 4.5,
+                "over": "1.111"
+              },
+              {
+                "label": "Jrue Holiday (Rebs+Asts)",
+                "hdp": 7.5,
+                "over": "1.769",
+                "under": "1.990"
+              },
+              {
+                "label": "Jrue Holiday (Rebs+Asts)",
+                "hdp": 9.5,
+                "over": "3.000"
+              },
+              {
+                "label": "Jrue Holiday (Rebs+Asts)",
+                "hdp": 11.5,
+                "over": "6.000"
+              },
+              {
+                "label": "Jrue Holiday (Rebs+Asts)",
+                "hdp": 14.5,
+                "over": "17.000"
+              },
+              {
+                "label": "Jrue Holiday (Steals)",
+                "hdp": 0.5,
+                "over": "1.476"
+              },
+              {
+                "label": "Jrue Holiday (Steals)",
+                "hdp": 1.5,
+                "over": "3.190"
+              },
+              {
+                "label": "Jrue Holiday (Steals)",
+                "hdp": 2.5,
+                "over": "8.300"
+              },
+              {
+                "label": "Jrue Holiday (Steals)",
+                "hdp": 3.5,
+                "over": "19.800"
+              },
+              {
+                "label": "Kris Murray (3 Point FG)",
+                "hdp": 0.5,
+                "over": "1.521"
+              },
+              {
+                "label": "Kris Murray (3 Point FG)",
+                "hdp": 1.5,
+                "over": "3.370"
+              },
+              {
+                "label": "Kris Murray (3 Point FG)",
+                "hdp": 2.5,
+                "over": "8.900"
+              },
+              {
+                "label": "Kris Murray (3 Point FG)",
+                "hdp": 3.5,
+                "over": "22.000"
+              },
+              {
+                "label": "Kris Murray (Double+Double)",
+                "hdp": 0.5,
+                "over": "32.000"
+              },
+              {
+                "label": "Kris Murray (Points)",
+                "hdp": 5.5,
+                "over": "1.493"
+              },
+              {
+                "label": "Kris Murray (Points)",
+                "hdp": 7.5,
+                "over": "2.050",
+                "under": "1.741"
+              },
+              {
+                "label": "Kris Murray (Points)",
+                "hdp": 9.5,
+                "over": "3.000"
+              },
+              {
+                "label": "Kris Murray (Points)",
+                "hdp": 11.5,
+                "over": "4.760"
+              },
+              {
+                "label": "Kris Murray (Points)",
+                "hdp": 14.5,
+                "over": "10.300"
+              },
+              {
+                "label": "Kris Murray (Points)",
+                "hdp": 17.5,
+                "over": "21.000"
+              },
+              {
+                "label": "Kris Murray (Points)",
+                "hdp": 19.5,
+                "over": "30.000"
+              },
+              {
+                "label": "Kris Murray (Pts+Rebs)",
+                "hdp": 4.5,
+                "over": "1.030"
+              },
+              {
+                "label": "Kris Murray (Pts+Rebs)",
+                "hdp": 9.5,
+                "over": "1.429"
+              },
+              {
+                "label": "Kris Murray (Pts+Rebs)",
+                "hdp": 11.5,
+                "over": "1.826",
+                "under": "1.917"
+              },
+              {
+                "label": "Kris Murray (Pts+Rebs)",
+                "hdp": 14.5,
+                "over": "2.980"
+              },
+              {
+                "label": "Kris Murray (Pts+Rebs)",
+                "hdp": 19.5,
+                "over": "8.200"
+              },
+              {
+                "label": "Kris Murray (Pts+Rebs)",
+                "hdp": 24.5,
+                "over": "22.000"
+              },
+              {
+                "label": "Kris Murray (Rebounds)",
+                "hdp": 2.5,
+                "over": "1.191"
+              },
+              {
+                "label": "Kris Murray (Rebounds)",
+                "hdp": 3.5,
+                "over": "1.465"
+              },
+              {
+                "label": "Kris Murray (Rebounds)",
+                "hdp": 4.5,
+                "over": "1.962",
+                "under": "1.794"
+              },
+              {
+                "label": "Kris Murray (Rebounds)",
+                "hdp": 5.5,
+                "over": "2.810"
+              },
+              {
+                "label": "Kris Murray (Rebounds)",
+                "hdp": 6.5,
+                "over": "4.330"
+              },
+              {
+                "label": "Kris Murray (Rebounds)",
+                "hdp": 7.5,
+                "over": "7.000"
+              },
+              {
+                "label": "Kris Murray (Rebounds)",
+                "hdp": 8.5,
+                "over": "11.600"
+              },
+              {
+                "label": "Kris Murray (Rebounds)",
+                "hdp": 9.5,
+                "over": "18.000"
+              },
+              {
+                "label": "Kris Murray (Rebounds)",
+                "hdp": 10.5,
+                "over": "26.000"
+              },
+              {
+                "label": "Kris Murray (Rebounds 1Q)",
+                "hdp": 1.5,
+                "over": "2.750"
+              },
+              {
+                "label": "Kris Murray (Rebounds 1Q)",
+                "hdp": 2.5,
+                "over": "6.850"
+              },
+              {
+                "label": "Kris Murray (Steals)",
+                "hdp": 0.5,
+                "over": "1.258"
+              },
+              {
+                "label": "Kris Murray (Steals)",
+                "hdp": 1.5,
+                "over": "2.130"
+              },
+              {
+                "label": "Kris Murray (Steals)",
+                "hdp": 2.5,
+                "over": "4.570"
+              },
+              {
+                "label": "Kris Murray (Steals)",
+                "hdp": 3.5,
+                "over": "10.400"
+              },
+              {
+                "label": "Kris Murray (Steals)",
+                "hdp": 4.5,
+                "over": "21.000"
+              },
+              {
+                "label": "Scoot Henderson (3 Point FG)",
+                "hdp": 0.5,
+                "over": "1.176"
+              },
+              {
+                "label": "Scoot Henderson (3 Point FG)",
+                "hdp": 1.5,
+                "over": "1.826",
+                "under": "1.917"
+              },
+              {
+                "label": "Scoot Henderson (3 Point FG)",
+                "hdp": 2.5,
+                "over": "3.460"
+              },
+              {
+                "label": "Scoot Henderson (3 Point FG)",
+                "hdp": 3.5,
+                "over": "7.300"
+              },
+              {
+                "label": "Scoot Henderson (3 Point FG)",
+                "hdp": 4.5,
+                "over": "16.400"
+              },
+              {
+                "label": "Scoot Henderson (Assists)",
+                "hdp": 2.5,
+                "over": "2.380",
+                "under": "1.546"
+              },
+              {
+                "label": "Scoot Henderson (Assists)",
+                "hdp": 3.5,
+                "over": "4.510"
+              },
+              {
+                "label": "Scoot Henderson (Assists)",
+                "hdp": 4.5,
+                "over": "9.200"
+              },
+              {
+                "label": "Scoot Henderson (Assists)",
+                "hdp": 5.5,
+                "over": "18.400"
+              },
+              {
+                "label": "Scoot Henderson (Assists)",
+                "hdp": 6.5,
+                "over": "30.000"
+              },
+              {
+                "label": "Scoot Henderson (Points)",
+                "hdp": 7.5,
+                "over": "1.119"
+              },
+              {
+                "label": "Scoot Henderson (Points)",
+                "hdp": 9.5,
+                "over": "1.256"
+              },
+              {
+                "label": "Scoot Henderson (Points)",
+                "hdp": 11.5,
+                "over": "1.476"
+              },
+              {
+                "label": "Scoot Henderson (Points)",
+                "hdp": 13.5,
+                "over": "1.800",
+                "under": "1.980"
+              },
+              {
+                "label": "Scoot Henderson (Points)",
+                "hdp": 14.5,
+                "over": "2.070"
+              },
+              {
+                "label": "Scoot Henderson (Points)",
+                "hdp": 17.5,
+                "over": "3.230"
+              },
+              {
+                "label": "Scoot Henderson (Points)",
+                "hdp": 19.5,
+                "over": "4.550"
+              },
+              {
+                "label": "Scoot Henderson (Points)",
+                "hdp": 24.5,
+                "over": "12.200"
+              },
+              {
+                "label": "Scoot Henderson (Points)",
+                "hdp": 29.5,
+                "over": "29.000"
+              },
+              {
+                "label": "Scoot Henderson (Pts+Asts)",
+                "hdp": 9.5,
+                "over": "1.120"
+              },
+              {
+                "label": "Scoot Henderson (Pts+Asts)",
+                "hdp": 14.5,
+                "over": "1.595"
+              },
+              {
+                "label": "Scoot Henderson (Pts+Asts)",
+                "hdp": 16.5,
+                "over": "1.971",
+                "under": "1.781"
+              },
+              {
+                "label": "Scoot Henderson (Pts+Asts)",
+                "hdp": 19.5,
+                "over": "2.990"
+              },
+              {
+                "label": "Scoot Henderson (Pts+Asts)",
+                "hdp": 24.5,
+                "over": "7.000"
+              },
+              {
+                "label": "Scoot Henderson (Pts+Asts)",
+                "hdp": 29.5,
+                "over": "17.200"
+              },
+              {
+                "label": "Scoot Henderson (Pts+Rebs)",
+                "hdp": 9.5,
+                "over": "1.100"
+              },
+              {
+                "label": "Scoot Henderson (Pts+Rebs)",
+                "hdp": 14.5,
+                "over": "1.503"
+              },
+              {
+                "label": "Scoot Henderson (Pts+Rebs)",
+                "hdp": 16.5,
+                "over": "1.833",
+                "under": "1.909"
+              },
+              {
+                "label": "Scoot Henderson (Pts+Rebs)",
+                "hdp": 19.5,
+                "over": "2.640"
+              },
+              {
+                "label": "Scoot Henderson (Pts+Rebs)",
+                "hdp": 24.5,
+                "over": "5.860"
+              },
+              {
+                "label": "Scoot Henderson (Pts+Rebs)",
+                "hdp": 29.5,
+                "over": "14.000"
+              },
+              {
+                "label": "Scoot Henderson (Pts+Rebs+Asts)",
+                "hdp": 9.5,
+                "over": "1.042"
+              },
+              {
+                "label": "Scoot Henderson (Pts+Rebs+Asts)",
+                "hdp": 14.5,
+                "over": "1.282"
+              },
+              {
+                "label": "Scoot Henderson (Pts+Rebs+Asts)",
+                "hdp": 18.5,
+                "over": "1.794",
+                "under": "1.962"
+              },
+              {
+                "label": "Scoot Henderson (Pts+Rebs+Asts)",
+                "hdp": 19.5,
+                "over": "1.990"
+              },
+              {
+                "label": "Scoot Henderson (Pts+Rebs+Asts)",
+                "hdp": 24.5,
+                "over": "3.860"
+              },
+              {
+                "label": "Scoot Henderson (Pts+Rebs+Asts)",
+                "hdp": 29.5,
+                "over": "9.000"
+              },
+              {
+                "label": "Scoot Henderson (Pts+Rebs+Asts)",
+                "hdp": 34.5,
+                "over": "20.400"
+              },
+              {
+                "label": "Scoot Henderson (Rebounds)",
+                "hdp": 2.5,
+                "over": "1.763",
+                "under": "2.000"
+              },
+              {
+                "label": "Scoot Henderson (Rebounds)",
+                "hdp": 3.5,
+                "over": "2.760"
+              },
+              {
+                "label": "Scoot Henderson (Rebounds)",
+                "hdp": 4.5,
+                "over": "4.830"
+              },
+              {
+                "label": "Scoot Henderson (Rebounds)",
+                "hdp": 5.5,
+                "over": "9.000"
+              },
+              {
+                "label": "Scoot Henderson (Rebounds)",
+                "hdp": 6.5,
+                "over": "15.600"
+              },
+              {
+                "label": "Scoot Henderson (Rebounds)",
+                "hdp": 7.5,
+                "over": "26.000"
+              },
+              {
+                "label": "Scoot Henderson (Rebs+Asts)",
+                "hdp": 4.5,
+                "over": "1.685",
+                "under": "2.110"
+              },
+              {
+                "label": "Scoot Henderson (Steals)",
+                "hdp": 0.5,
+                "over": "1.541"
+              },
+              {
+                "label": "Scoot Henderson (Steals)",
+                "hdp": 1.5,
+                "over": "3.500"
+              },
+              {
+                "label": "Scoot Henderson (Steals)",
+                "hdp": 2.5,
+                "over": "9.600"
+              },
+              {
+                "label": "Scoot Henderson (Steals)",
+                "hdp": 3.5,
+                "over": "22.000"
+              },
+              {
+                "label": "Sidy Cissoko (3 Point FG)",
+                "hdp": 0.5,
+                "over": "1.310"
+              },
+              {
+                "label": "Sidy Cissoko (3 Point FG)",
+                "hdp": 1.5,
+                "over": "2.340",
+                "under": "1.565"
+              },
+              {
+                "label": "Sidy Cissoko (3 Point FG)",
+                "hdp": 2.5,
+                "over": "5.100"
+              },
+              {
+                "label": "Sidy Cissoko (3 Point FG)",
+                "hdp": 3.5,
+                "over": "12.000"
+              },
+              {
+                "label": "Sidy Cissoko (3 Point FG)",
+                "hdp": 4.5,
+                "over": "25.000"
+              },
+              {
+                "label": "Sidy Cissoko (Assists)",
+                "hdp": 1.5,
+                "over": "1.685",
+                "under": "2.110"
+              },
+              {
+                "label": "Sidy Cissoko (Assists)",
+                "hdp": 2.5,
+                "over": "3.010"
+              },
+              {
+                "label": "Sidy Cissoko (Assists)",
+                "hdp": 3.5,
+                "over": "6.070"
+              },
+              {
+                "label": "Sidy Cissoko (Assists)",
+                "hdp": 4.5,
+                "over": "12.400"
+              },
+              {
+                "label": "Sidy Cissoko (Assists)",
+                "hdp": 5.5,
+                "over": "24.000"
+              },
+              {
+                "label": "Sidy Cissoko (Double+Double)",
+                "hdp": 0.5,
+                "over": "54.000"
+              },
+              {
+                "label": "Sidy Cissoko (Points)",
+                "hdp": 5.5,
+                "over": "1.513"
+              },
+              {
+                "label": "Sidy Cissoko (Points)",
+                "hdp": 7.5,
+                "over": "2.030",
+                "under": "1.763"
+              },
+              {
+                "label": "Sidy Cissoko (Points)",
+                "hdp": 9.5,
+                "over": "2.930"
+              },
+              {
+                "label": "Sidy Cissoko (Points)",
+                "hdp": 11.5,
+                "over": "4.510"
+              },
+              {
+                "label": "Sidy Cissoko (Points)",
+                "hdp": 14.5,
+                "over": "9.200"
+              },
+              {
+                "label": "Sidy Cissoko (Points)",
+                "hdp": 17.5,
+                "over": "17.600"
+              },
+              {
+                "label": "Sidy Cissoko (Points)",
+                "hdp": 19.5,
+                "over": "25.000"
+              },
+              {
+                "label": "Sidy Cissoko (Pts+Asts)",
+                "hdp": 4.5,
+                "over": "1.141"
+              },
+              {
+                "label": "Sidy Cissoko (Pts+Asts)",
+                "hdp": 8.5,
+                "over": "1.741",
+                "under": "2.020"
+              },
+              {
+                "label": "Sidy Cissoko (Pts+Asts)",
+                "hdp": 9.5,
+                "over": "2.030"
+              },
+              {
+                "label": "Sidy Cissoko (Pts+Asts)",
+                "hdp": 14.5,
+                "over": "5.240"
+              },
+              {
+                "label": "Sidy Cissoko (Pts+Asts)",
+                "hdp": 19.5,
+                "over": "15.000"
+              },
+              {
+                "label": "Sidy Cissoko (Pts+Rebs)",
+                "hdp": 4.5,
+                "over": "1.066"
+              },
+              {
+                "label": "Sidy Cissoko (Pts+Rebs)",
+                "hdp": 9.5,
+                "over": "1.585"
+              },
+              {
+                "label": "Sidy Cissoko (Pts+Rebs)",
+                "hdp": 10.5,
+                "over": "1.787",
+                "under": "1.962"
+              },
+              {
+                "label": "Sidy Cissoko (Pts+Rebs)",
+                "hdp": 14.5,
+                "over": "3.420"
+              },
+              {
+                "label": "Sidy Cissoko (Pts+Rebs)",
+                "hdp": 19.5,
+                "over": "9.200"
+              },
+              {
+                "label": "Sidy Cissoko (Pts+Rebs)",
+                "hdp": 24.5,
+                "over": "22.000"
+              },
+              {
+                "label": "Sidy Cissoko (Pts+Rebs+Asts)",
+                "hdp": 9.5,
+                "over": "1.321"
+              },
+              {
+                "label": "Sidy Cissoko (Pts+Rebs+Asts)",
+                "hdp": 12.5,
+                "over": "1.820",
+                "under": "1.935"
+              },
+              {
+                "label": "Sidy Cissoko (Pts+Rebs+Asts)",
+                "hdp": 14.5,
+                "over": "2.400"
+              },
+              {
+                "label": "Sidy Cissoko (Pts+Rebs+Asts)",
+                "hdp": 19.5,
+                "over": "5.720"
+              },
+              {
+                "label": "Sidy Cissoko (Pts+Rebs+Asts)",
+                "hdp": 24.5,
+                "over": "15.000"
+              },
+              {
+                "label": "Sidy Cissoko (Rebounds)",
+                "hdp": 2.5,
+                "over": "1.403"
+              },
+              {
+                "label": "Sidy Cissoko (Rebounds)",
+                "hdp": 3.5,
+                "over": "1.909",
+                "under": "1.840"
+              },
+              {
+                "label": "Sidy Cissoko (Rebounds)",
+                "hdp": 4.5,
+                "over": "2.860"
+              },
+              {
+                "label": "Sidy Cissoko (Rebounds)",
+                "hdp": 5.5,
+                "over": "4.620"
+              },
+              {
+                "label": "Sidy Cissoko (Rebounds)",
+                "hdp": 6.5,
+                "over": "7.700"
+              },
+              {
+                "label": "Sidy Cissoko (Rebounds)",
+                "hdp": 7.5,
+                "over": "13.200"
+              },
+              {
+                "label": "Sidy Cissoko (Rebounds)",
+                "hdp": 8.5,
+                "over": "21.000"
+              },
+              {
+                "label": "Sidy Cissoko (Rebs+Asts)",
+                "hdp": 5.5,
+                "over": "1.962",
+                "under": "1.787"
+              },
+              {
+                "label": "Sidy Cissoko (Steals)",
+                "hdp": 0.5,
+                "over": "1.498"
+              },
+              {
+                "label": "Sidy Cissoko (Steals)",
+                "hdp": 1.5,
+                "over": "3.230"
+              },
+              {
+                "label": "Sidy Cissoko (Steals)",
+                "hdp": 2.5,
+                "over": "8.300"
+              },
+              {
+                "label": "Sidy Cissoko (Steals)",
+                "hdp": 3.5,
+                "over": "19.600"
+              },
+              {
+                "label": "Toumani Camara (3 Point FG)",
+                "hdp": 0.5,
+                "over": "1.065"
+              },
+              {
+                "label": "Toumani Camara (3 Point FG)",
+                "hdp": 1.5,
+                "over": "1.345"
+              },
+              {
+                "label": "Toumani Camara (3 Point FG)",
+                "hdp": 2.5,
+                "over": "2.010",
+                "under": "1.758"
+              },
+              {
+                "label": "Toumani Camara (3 Point FG)",
+                "hdp": 3.5,
+                "over": "3.510"
+              },
+              {
+                "label": "Toumani Camara (3 Point FG)",
+                "hdp": 4.5,
+                "over": "6.930"
+              },
+              {
+                "label": "Toumani Camara (3 Point FG)",
+                "hdp": 5.5,
+                "over": "13.600"
+              },
+              {
+                "label": "Toumani Camara (3 Point FG)",
+                "hdp": 6.5,
+                "over": "24.000"
+              },
+              {
+                "label": "Toumani Camara (Assists)",
+                "hdp": 1.5,
+                "over": "2.190",
+                "under": "1.637"
+              },
+              {
+                "label": "Toumani Camara (Assists)",
+                "hdp": 2.5,
+                "over": "4.650"
+              },
+              {
+                "label": "Toumani Camara (Assists)",
+                "hdp": 3.5,
+                "over": "11.000"
+              },
+              {
+                "label": "Toumani Camara (Assists)",
+                "hdp": 4.5,
+                "over": "25.000"
+              },
+              {
+                "label": "Toumani Camara (Double+Double)",
+                "hdp": 0.5,
+                "over": "20.000"
+              },
+              {
+                "label": "Toumani Camara (Points)",
+                "hdp": 5.5,
+                "over": "1.085"
+              },
+              {
+                "label": "Toumani Camara (Points)",
+                "hdp": 7.5,
+                "over": "1.190"
+              },
+              {
+                "label": "Toumani Camara (Points)",
+                "hdp": 9.5,
+                "over": "1.382"
+              },
+              {
+                "label": "Toumani Camara (Points)",
+                "hdp": 11.5,
+                "over": "1.690"
+              },
+              {
+                "label": "Toumani Camara (Points)",
+                "hdp": 12.5,
+                "over": "1.901",
+                "under": "1.870"
+              },
+              {
+                "label": "Toumani Camara (Points)",
+                "hdp": 14.5,
+                "over": "2.520"
+              },
+              {
+                "label": "Toumani Camara (Points)",
+                "hdp": 17.5,
+                "over": "4.150"
+              },
+              {
+                "label": "Toumani Camara (Points)",
+                "hdp": 19.5,
+                "over": "6.080"
+              },
+              {
+                "label": "Toumani Camara (Points)",
+                "hdp": 24.5,
+                "over": "16.400"
+              },
+              {
+                "label": "Toumani Camara (Points 1Q)",
+                "hdp": 1.5,
+                "over": "1.316"
+              },
+              {
+                "label": "Toumani Camara (Points 1Q)",
+                "hdp": 2.5,
+                "over": "1.680"
+              },
+              {
+                "label": "Toumani Camara (Points 1Q)",
+                "hdp": 3.5,
+                "over": "2.390"
+              },
+              {
+                "label": "Toumani Camara (Points 1Q)",
+                "hdp": 4.5,
+                "over": "2.820"
+              },
+              {
+                "label": "Toumani Camara (Points 1Q)",
+                "hdp": 5.5,
+                "over": "4.240"
+              },
+              {
+                "label": "Toumani Camara (Points 1Q)",
+                "hdp": 6.5,
+                "over": "6.380"
+              },
+              {
+                "label": "Toumani Camara (Points 1Q)",
+                "hdp": 7.5,
+                "over": "8.500"
+              },
+              {
+                "label": "Toumani Camara (Pts+Asts)",
+                "hdp": 9.5,
+                "over": "1.240"
+              },
+              {
+                "label": "Toumani Camara (Pts+Asts)",
+                "hdp": 13.5,
+                "over": "1.775",
+                "under": "1.980"
+              },
+              {
+                "label": "Toumani Camara (Pts+Asts)",
+                "hdp": 14.5,
+                "over": "2.010"
+              },
+              {
+                "label": "Toumani Camara (Pts+Asts)",
+                "hdp": 19.5,
+                "over": "4.350"
+              },
+              {
+                "label": "Toumani Camara (Pts+Asts)",
+                "hdp": 24.5,
+                "over": "11.400"
+              },
+              {
+                "label": "Toumani Camara (Pts+Asts)",
+                "hdp": 29.5,
+                "over": "24.000"
+              },
+              {
+                "label": "Toumani Camara (Pts+Rebs)",
+                "hdp": 9.5,
+                "over": "1.081"
+              },
+              {
+                "label": "Toumani Camara (Pts+Rebs)",
+                "hdp": 14.5,
+                "over": "1.424"
+              },
+              {
+                "label": "Toumani Camara (Pts+Rebs)",
+                "hdp": 17.5,
+                "over": "1.901",
+                "under": "1.840"
+              },
+              {
+                "label": "Toumani Camara (Pts+Rebs)",
+                "hdp": 19.5,
+                "over": "2.440"
+              },
+              {
+                "label": "Toumani Camara (Pts+Rebs)",
+                "hdp": 24.5,
+                "over": "5.460"
+              },
+              {
+                "label": "Toumani Camara (Pts+Rebs)",
+                "hdp": 29.5,
+                "over": "13.200"
+              },
+              {
+                "label": "Toumani Camara (Pts+Rebs)",
+                "hdp": 34.5,
+                "over": "26.000"
+              },
+              {
+                "label": "Toumani Camara (Pts+Rebs+Asts)",
+                "hdp": 9.5,
+                "over": "1.043"
+              },
+              {
+                "label": "Toumani Camara (Pts+Rebs+Asts)",
+                "hdp": 14.5,
+                "over": "1.289"
+              },
+              {
+                "label": "Toumani Camara (Pts+Rebs+Asts)",
+                "hdp": 18.5,
+                "over": "1.806",
+                "under": "1.943"
+              },
+              {
+                "label": "Toumani Camara (Pts+Rebs+Asts)",
+                "hdp": 19.5,
+                "over": "2.010"
+              },
+              {
+                "label": "Toumani Camara (Pts+Rebs+Asts)",
+                "hdp": 24.5,
+                "over": "4.060"
+              },
+              {
+                "label": "Toumani Camara (Pts+Rebs+Asts)",
+                "hdp": 29.5,
+                "over": "9.900"
+              },
+              {
+                "label": "Toumani Camara (Pts+Rebs+Asts)",
+                "hdp": 34.5,
+                "over": "21.000"
+              },
+              {
+                "label": "Toumani Camara (Rebounds)",
+                "hdp": 2.5,
+                "over": "1.147"
+              },
+              {
+                "label": "Toumani Camara (Rebounds)",
+                "hdp": 3.5,
+                "over": "1.369"
+              },
+              {
+                "label": "Toumani Camara (Rebounds)",
+                "hdp": 4.5,
+                "over": "1.787",
+                "under": "1.962"
+              },
+              {
+                "label": "Toumani Camara (Rebounds)",
+                "hdp": 5.5,
+                "over": "2.540"
+              },
+              {
+                "label": "Toumani Camara (Rebounds)",
+                "hdp": 6.5,
+                "over": "3.840"
+              },
+              {
+                "label": "Toumani Camara (Rebounds)",
+                "hdp": 7.5,
+                "over": "6.020"
+              },
+              {
+                "label": "Toumani Camara (Rebounds)",
+                "hdp": 8.5,
+                "over": "9.900"
+              },
+              {
+                "label": "Toumani Camara (Rebounds)",
+                "hdp": 9.5,
+                "over": "16.800"
+              },
+              {
+                "label": "Toumani Camara (Rebounds)",
+                "hdp": 10.5,
+                "over": "25.000"
+              },
+              {
+                "label": "Toumani Camara (Rebounds 1Q)",
+                "hdp": 1.5,
+                "over": "2.340"
+              },
+              {
+                "label": "Toumani Camara (Rebounds 1Q)",
+                "hdp": 2.5,
+                "over": "5.340"
+              },
+              {
+                "label": "Toumani Camara (Rebounds 1Q)",
+                "hdp": 3.5,
+                "over": "14.400"
+              },
+              {
+                "label": "Toumani Camara (Rebs+Asts)",
+                "hdp": 4.5,
+                "over": "1.303"
+              },
+              {
+                "label": "Toumani Camara (Rebs+Asts)",
+                "hdp": 6.5,
+                "over": "2.080",
+                "under": "1.704"
+              },
+              {
+                "label": "Toumani Camara (Rebs+Asts)",
+                "hdp": 7.5,
+                "over": "2.900"
+              },
+              {
+                "label": "Toumani Camara (Rebs+Asts)",
+                "hdp": 9.5,
+                "over": "6.000"
+              },
+              {
+                "label": "Toumani Camara (Rebs+Asts)",
+                "hdp": 11.5,
+                "over": "15.000"
+              },
+              {
+                "label": "Toumani Camara (Steals)",
+                "hdp": 0.5,
+                "over": "1.271"
+              },
+              {
+                "label": "Toumani Camara (Steals)",
+                "hdp": 1.5,
+                "over": "2.230"
+              },
+              {
+                "label": "Toumani Camara (Steals)",
+                "hdp": 2.5,
+                "over": "5.040"
+              },
+              {
+                "label": "Toumani Camara (Steals)",
+                "hdp": 3.5,
+                "over": "12.000"
+              },
+              {
+                "label": "Toumani Camara (Steals)",
+                "hdp": 4.5,
+                "over": "23.000"
+              },
+              {
+                "label": "Ty Jerome (3 Point FG)",
+                "hdp": 0.5,
+                "over": "1.079"
+              },
+              {
+                "label": "Ty Jerome (3 Point FG)",
+                "hdp": 1.5,
+                "over": "1.410"
+              },
+              {
+                "label": "Ty Jerome (3 Point FG)",
+                "hdp": 2.5,
+                "over": "2.130",
+                "under": "1.671"
+              },
+              {
+                "label": "Ty Jerome (3 Point FG)",
+                "hdp": 3.5,
+                "over": "3.780"
+              },
+              {
+                "label": "Ty Jerome (3 Point FG)",
+                "hdp": 4.5,
+                "over": "7.100"
+              },
+              {
+                "label": "Ty Jerome (3 Point FG)",
+                "hdp": 5.5,
+                "over": "13.800"
+              },
+              {
+                "label": "Ty Jerome (3 Point FG)",
+                "hdp": 6.5,
+                "over": "25.000"
+              },
+              {
+                "label": "Ty Jerome (Assists)",
+                "hdp": 2.5,
+                "over": "1.216"
+              },
+              {
+                "label": "Ty Jerome (Assists)",
+                "hdp": 3.5,
+                "over": "1.518"
+              },
+              {
+                "label": "Ty Jerome (Assists)",
+                "hdp": 4.5,
+                "over": "2.090",
+                "under": "1.694"
+              },
+              {
+                "label": "Ty Jerome (Assists)",
+                "hdp": 5.5,
+                "over": "3.060"
+              },
+              {
+                "label": "Ty Jerome (Assists)",
+                "hdp": 6.5,
+                "over": "4.830"
+              },
+              {
+                "label": "Ty Jerome (Assists)",
+                "hdp": 7.5,
+                "over": "7.900"
+              },
+              {
+                "label": "Ty Jerome (Assists)",
+                "hdp": 8.5,
+                "over": "12.600"
+              },
+              {
+                "label": "Ty Jerome (Assists)",
+                "hdp": 9.5,
+                "over": "20.200"
+              },
+              {
+                "label": "Ty Jerome (Assists)",
+                "hdp": 10.5,
+                "over": "29.000"
+              },
+              {
+                "label": "Ty Jerome (Assists 1Q)",
+                "hdp": 1.5,
+                "over": "2.260"
+              },
+              {
+                "label": "Ty Jerome (Assists 1Q)",
+                "hdp": 2.5,
+                "over": "4.910"
+              },
+              {
+                "label": "Ty Jerome (Assists 1Q)",
+                "hdp": 3.5,
+                "over": "12.200"
+              },
+              {
+                "label": "Ty Jerome (Double+Double)",
+                "hdp": 0.5,
+                "over": "20.800"
+              },
+              {
+                "label": "Ty Jerome (Points)",
+                "hdp": 11.5,
+                "over": "1.082"
+              },
+              {
+                "label": "Ty Jerome (Points)",
+                "hdp": 14.5,
+                "over": "1.205"
+              },
+              {
+                "label": "Ty Jerome (Points)",
+                "hdp": 17.5,
+                "over": "1.422"
+              },
+              {
+                "label": "Ty Jerome (Points)",
+                "hdp": 19.5,
+                "over": "1.641"
+              },
+              {
+                "label": "Ty Jerome (Points)",
+                "hdp": 21.5,
+                "over": "1.971",
+                "under": "1.806"
+              },
+              {
+                "label": "Ty Jerome (Points)",
+                "hdp": 24.5,
+                "over": "2.690"
+              },
+              {
+                "label": "Ty Jerome (Points)",
+                "hdp": 29.5,
+                "over": "5.240"
+              },
+              {
+                "label": "Ty Jerome (Points)",
+                "hdp": 34.5,
+                "over": "11.200"
+              },
+              {
+                "label": "Ty Jerome (Points)",
+                "hdp": 39.5,
+                "over": "23.000"
+              },
+              {
+                "label": "Ty Jerome (Points 1Q)",
+                "hdp": 1.5,
+                "over": "1.065"
+              },
+              {
+                "label": "Ty Jerome (Points 1Q)",
+                "hdp": 2.5,
+                "over": "1.219"
+              },
+              {
+                "label": "Ty Jerome (Points 1Q)",
+                "hdp": 3.5,
+                "over": "1.332"
+              },
+              {
+                "label": "Ty Jerome (Points 1Q)",
+                "hdp": 4.5,
+                "over": "1.578"
+              },
+              {
+                "label": "Ty Jerome (Points 1Q)",
+                "hdp": 5.5,
+                "over": "1.885"
+              },
+              {
+                "label": "Ty Jerome (Points 1Q)",
+                "hdp": 6.5,
+                "over": "2.340"
+              },
+              {
+                "label": "Ty Jerome (Points 1Q)",
+                "hdp": 7.5,
+                "over": "2.960"
+              },
+              {
+                "label": "Ty Jerome (Points 1Q)",
+                "hdp": 8.5,
+                "over": "3.850"
+              },
+              {
+                "label": "Ty Jerome (Points 1Q)",
+                "hdp": 9.5,
+                "over": "5.160"
+              },
+              {
+                "label": "Ty Jerome (Points 1Q)",
+                "hdp": 10.5,
+                "over": "7.000"
+              },
+              {
+                "label": "Ty Jerome (Points 1Q)",
+                "hdp": 11.5,
+                "over": "10.000"
+              },
+              {
+                "label": "Ty Jerome (Pts+Asts)",
+                "hdp": 14.5,
+                "over": "1.056"
+              },
+              {
+                "label": "Ty Jerome (Pts+Asts)",
+                "hdp": 19.5,
+                "over": "1.246"
+              },
+              {
+                "label": "Ty Jerome (Pts+Asts)",
+                "hdp": 24.5,
+                "over": "1.699"
+              },
+              {
+                "label": "Ty Jerome (Pts+Asts)",
+                "hdp": 25.5,
+                "over": "1.855",
+                "under": "1.893"
+              },
+              {
+                "label": "Ty Jerome (Pts+Asts)",
+                "hdp": 29.5,
+                "over": "2.740"
+              },
+              {
+                "label": "Ty Jerome (Pts+Asts)",
+                "hdp": 34.5,
+                "over": "5.060"
+              },
+              {
+                "label": "Ty Jerome (Pts+Asts)",
+                "hdp": 39.5,
+                "over": "10.400"
+              },
+              {
+                "label": "Ty Jerome (Pts+Asts)",
+                "hdp": 44.5,
+                "over": "20.200"
+              },
+              {
+                "label": "Ty Jerome (Pts+Rebs)",
+                "hdp": 14.5,
+                "over": "1.098"
+              },
+              {
+                "label": "Ty Jerome (Pts+Rebs)",
+                "hdp": 19.5,
+                "over": "1.344"
+              },
+              {
+                "label": "Ty Jerome (Pts+Rebs)",
+                "hdp": 24.5,
+                "over": "1.926",
+                "under": "1.820"
+              },
+              {
+                "label": "Ty Jerome (Pts+Rebs)",
+                "hdp": 29.5,
+                "over": "3.190"
+              },
+              {
+                "label": "Ty Jerome (Pts+Rebs)",
+                "hdp": 34.5,
+                "over": "6.050"
+              },
+              {
+                "label": "Ty Jerome (Pts+Rebs)",
+                "hdp": 39.5,
+                "over": "12.000"
+              },
+              {
+                "label": "Ty Jerome (Pts+Rebs)",
+                "hdp": 44.5,
+                "over": "22.000"
+              },
+              {
+                "label": "Ty Jerome (Pts+Rebs+Asts)",
+                "hdp": 14.5,
+                "over": "1.021"
+              },
+              {
+                "label": "Ty Jerome (Pts+Rebs+Asts)",
+                "hdp": 19.5,
+                "over": "1.139"
+              },
+              {
+                "label": "Ty Jerome (Pts+Rebs+Asts)",
+                "hdp": 24.5,
+                "over": "1.410"
+              },
+              {
+                "label": "Ty Jerome (Pts+Rebs+Asts)",
+                "hdp": 28.5,
+                "over": "1.840",
+                "under": "1.909"
+              },
+              {
+                "label": "Ty Jerome (Pts+Rebs+Asts)",
+                "hdp": 29.5,
+                "over": "2.010"
+              },
+              {
+                "label": "Ty Jerome (Pts+Rebs+Asts)",
+                "hdp": 34.5,
+                "over": "3.330"
+              },
+              {
+                "label": "Ty Jerome (Pts+Rebs+Asts)",
+                "hdp": 39.5,
+                "over": "6.110"
+              },
+              {
+                "label": "Ty Jerome (Pts+Rebs+Asts)",
+                "hdp": 44.5,
+                "over": "12.200"
+              },
+              {
+                "label": "Ty Jerome (Pts+Rebs+Asts)",
+                "hdp": 49.5,
+                "over": "22.000"
+              },
+              {
+                "label": "Ty Jerome (Rebounds)",
+                "hdp": 2.5,
+                "over": "1.654",
+                "under": "2.160"
+              },
+              {
+                "label": "Ty Jerome (Rebounds)",
+                "hdp": 3.5,
+                "over": "2.520"
+              },
+              {
+                "label": "Ty Jerome (Rebounds)",
+                "hdp": 4.5,
+                "over": "4.220"
+              },
+              {
+                "label": "Ty Jerome (Rebounds)",
+                "hdp": 5.5,
+                "over": "7.500"
+              },
+              {
+                "label": "Ty Jerome (Rebounds)",
+                "hdp": 6.5,
+                "over": "13.200"
+              },
+              {
+                "label": "Ty Jerome (Rebounds)",
+                "hdp": 7.5,
+                "over": "22.000"
+              },
+              {
+                "label": "Ty Jerome (Rebs+Asts)",
+                "hdp": 4.5,
+                "over": "1.167"
+              },
+              {
+                "label": "Ty Jerome (Rebs+Asts)",
+                "hdp": 7.5,
+                "over": "1.990",
+                "under": "1.763"
+              },
+              {
+                "label": "Ty Jerome (Rebs+Asts)",
+                "hdp": 9.5,
+                "over": "3.550"
+              },
+              {
+                "label": "Ty Jerome (Rebs+Asts)",
+                "hdp": 11.5,
+                "over": "7.000"
+              },
+              {
+                "label": "Ty Jerome (Rebs+Asts)",
+                "hdp": 14.5,
+                "over": "20.000"
+              },
+              {
+                "label": "Ty Jerome (Steals)",
+                "hdp": 0.5,
+                "over": "1.429"
+              },
+              {
+                "label": "Ty Jerome (Steals)",
+                "hdp": 1.5,
+                "over": "2.930"
+              },
+              {
+                "label": "Ty Jerome (Steals)",
+                "hdp": 2.5,
+                "over": "7.200"
+              },
+              {
+                "label": "Ty Jerome (Steals)",
+                "hdp": 3.5,
+                "over": "17.000"
+              },
+              {
+                "label": "Zach Edey (Blocks)",
+                "hdp": 0.5,
+                "over": "1.365"
+              },
+              {
+                "label": "Zach Edey (Blocks)",
+                "hdp": 1.5,
+                "over": "2.600",
+                "under": "1.463"
+              },
+              {
+                "label": "Zach Edey (Blocks)",
+                "hdp": 2.5,
+                "over": "6.020"
+              },
+              {
+                "label": "Zach Edey (Blocks)",
+                "hdp": 3.5,
+                "over": "14.200"
+              },
+              {
+                "label": "Zach Edey (Blocks)",
+                "hdp": 4.5,
+                "over": "26.000"
+              },
+              {
+                "label": "Zach Edey (Double+Double)",
+                "hdp": 0.5,
+                "over": "6.100"
+              },
+              {
+                "label": "Zach Edey (Points)",
+                "hdp": 5.5,
+                "over": "1.251"
+              },
+              {
+                "label": "Zach Edey (Points)",
+                "hdp": 7.5,
+                "over": "1.585"
+              },
+              {
+                "label": "Zach Edey (Points)",
+                "hdp": 8.5,
+                "over": "1.926",
+                "under": "1.847"
+              },
+              {
+                "label": "Zach Edey (Points)",
+                "hdp": 9.5,
+                "over": "2.170"
+              },
+              {
+                "label": "Zach Edey (Points)",
+                "hdp": 11.5,
+                "over": "3.170"
+              },
+              {
+                "label": "Zach Edey (Points)",
+                "hdp": 14.5,
+                "over": "6.380"
+              },
+              {
+                "label": "Zach Edey (Points)",
+                "hdp": 17.5,
+                "over": "12.800"
+              },
+              {
+                "label": "Zach Edey (Points)",
+                "hdp": 19.5,
+                "over": "20.400"
+              },
+              {
+                "label": "Zach Edey (Points 1Q)",
+                "hdp": 1.5,
+                "over": "1.307"
+              },
+              {
+                "label": "Zach Edey (Points 1Q)",
+                "hdp": 2.5,
+                "over": "2.170"
+              },
+              {
+                "label": "Zach Edey (Points 1Q)",
+                "hdp": 3.5,
+                "over": "2.400"
+              },
+              {
+                "label": "Zach Edey (Points 1Q)",
+                "hdp": 4.5,
+                "over": "4.580"
+              },
+              {
+                "label": "Zach Edey (Points 1Q)",
+                "hdp": 5.5,
+                "over": "5.590"
+              },
+              {
+                "label": "Zach Edey (Points 1Q)",
+                "hdp": 6.5,
+                "over": "11.000"
+              },
+              {
+                "label": "Zach Edey (Pts+Rebs)",
+                "hdp": 9.5,
+                "over": "1.137"
+              },
+              {
+                "label": "Zach Edey (Pts+Rebs)",
+                "hdp": 14.5,
+                "over": "1.676"
+              },
+              {
+                "label": "Zach Edey (Pts+Rebs)",
+                "hdp": 15.5,
+                "over": "1.870",
+                "under": "1.877"
+              },
+              {
+                "label": "Zach Edey (Pts+Rebs)",
+                "hdp": 19.5,
+                "over": "3.150"
+              },
+              {
+                "label": "Zach Edey (Pts+Rebs)",
+                "hdp": 24.5,
+                "over": "7.200"
+              },
+              {
+                "label": "Zach Edey (Pts+Rebs)",
+                "hdp": 29.5,
+                "over": "16.600"
+              },
+              {
+                "label": "Zach Edey (Rebounds)",
+                "hdp": 2.5,
+                "over": "1.032"
+              },
+              {
+                "label": "Zach Edey (Rebounds)",
+                "hdp": 3.5,
+                "over": "1.108"
+              },
+              {
+                "label": "Zach Edey (Rebounds)",
+                "hdp": 4.5,
+                "over": "1.227"
+              },
+              {
+                "label": "Zach Edey (Rebounds)",
+                "hdp": 5.5,
+                "over": "1.426"
+              },
+              {
+                "label": "Zach Edey (Rebounds)",
+                "hdp": 6.5,
+                "over": "1.752",
+                "under": "2.010"
+              },
+              {
+                "label": "Zach Edey (Rebounds)",
+                "hdp": 7.5,
+                "over": "2.230"
+              },
+              {
+                "label": "Zach Edey (Rebounds)",
+                "hdp": 8.5,
+                "over": "2.960"
+              },
+              {
+                "label": "Zach Edey (Rebounds)",
+                "hdp": 9.5,
+                "over": "4.000"
+              },
+              {
+                "label": "Zach Edey (Rebounds)",
+                "hdp": 10.5,
+                "over": "5.570"
+              },
+              {
+                "label": "Zach Edey (Rebounds)",
+                "hdp": 11.5,
+                "over": "7.800"
+              },
+              {
+                "label": "Zach Edey (Rebounds)",
+                "hdp": 12.5,
+                "over": "11.000"
+              },
+              {
+                "label": "Zach Edey (Rebounds)",
+                "hdp": 13.5,
+                "over": "16.000"
+              },
+              {
+                "label": "Zach Edey (Rebounds)",
+                "hdp": 14.5,
+                "over": "22.000"
+              },
+              {
+                "label": "Zach Edey (Rebounds)",
+                "hdp": 15.5,
+                "over": "29.000"
+              },
+              {
+                "label": "Zach Edey (Rebounds 1Q)",
+                "hdp": 1.5,
+                "over": "1.439"
+              },
+              {
+                "label": "Zach Edey (Rebounds 1Q)",
+                "hdp": 2.5,
+                "over": "2.270"
+              },
+              {
+                "label": "Zach Edey (Rebounds 1Q)",
+                "hdp": 3.5,
+                "over": "4.190"
+              },
+              {
+                "label": "Zach Edey (Rebounds 1Q)",
+                "hdp": 4.5,
+                "over": "8.800"
+              }
+            ]
           }
         },
         "advanced": {
           "blowout_risk": 0.11853559847642359,
           "recommended_bet": 0.0,
-          "market_edge": -0.055103191398860996,
+          "market_edge": -0.03825292177664141,
           "latent_strength_A": 1.2594966904526308,
           "latent_strength_B": -8.587878479366402,
-          "form_state_A": 0,
+          "form_state_A": 1,
           "form_state_B": 2,
           "entropy_A": 3.321928094887362
         },
@@ -35393,7 +32679,10 @@ const analyticsData = {
             "proj_ast": 6.407493710647279,
             "status": "Active",
             "injury": "",
-            "market_line": null
+            "market_line": null,
+            "market_ast": 13.5,
+            "market_pts": 44.5,
+            "market_reb": 15.5
           },
           {
             "player": "Donovan Clingan",
@@ -35403,7 +32692,10 @@ const analyticsData = {
             "proj_ast": 2.803278498408184,
             "status": "Active",
             "injury": "",
-            "market_line": null
+            "market_line": null,
+            "market_ast": 6.5,
+            "market_pts": 24.5,
+            "market_reb": 19.5
           },
           {
             "player": "Duop Reath",
@@ -35453,7 +32745,10 @@ const analyticsData = {
             "proj_ast": 5.9069082645029605,
             "status": "Active",
             "injury": "",
-            "market_line": null
+            "market_line": null,
+            "market_ast": 9.5,
+            "market_pts": 29.5,
+            "market_reb": 9.5
           },
           {
             "player": "Kris Murray",
@@ -35463,7 +32758,9 @@ const analyticsData = {
             "proj_ast": 0.8009367138309099,
             "status": "Active",
             "injury": "",
-            "market_line": null
+            "market_line": null,
+            "market_pts": 19.5,
+            "market_reb": 10.5
           },
           {
             "player": "Matisse Thybulle",
@@ -35503,7 +32800,10 @@ const analyticsData = {
             "proj_ast": 3.2037468553236397,
             "status": "Active",
             "injury": "",
-            "market_line": null
+            "market_line": null,
+            "market_ast": 6.5,
+            "market_pts": 29.5,
+            "market_reb": 7.5
           },
           {
             "player": "Shaedon Sharpe",
@@ -35523,7 +32823,10 @@ const analyticsData = {
             "proj_ast": 1.2014050707463648,
             "status": "Active",
             "injury": "",
-            "market_line": null
+            "market_line": null,
+            "market_ast": 5.5,
+            "market_pts": 19.5,
+            "market_reb": 8.5
           },
           {
             "player": "Toumani Camara",
@@ -35533,7 +32836,10 @@ const analyticsData = {
             "proj_ast": 2.603044319950457,
             "status": "Active",
             "injury": "",
-            "market_line": null
+            "market_line": null,
+            "market_ast": 4.5,
+            "market_pts": 24.5,
+            "market_reb": 10.5
           },
           {
             "player": "V\u00edt Krej\u010d\u00ed",
@@ -35573,7 +32879,10 @@ const analyticsData = {
             "proj_ast": 4.705503193756596,
             "status": "Active",
             "injury": "",
-            "market_line": null
+            "market_line": null,
+            "market_ast": 10.5,
+            "market_pts": 24.5,
+            "market_reb": 8.5
           },
           {
             "player": "Cedric Coward",
@@ -35583,7 +32892,10 @@ const analyticsData = {
             "proj_ast": 2.5029272307215935,
             "status": "Active",
             "injury": "",
-            "market_line": null
+            "market_line": null,
+            "market_ast": 8.5,
+            "market_pts": 34.5,
+            "market_reb": 14.5
           },
           {
             "player": "Charles Bassey",
@@ -35633,7 +32945,10 @@ const analyticsData = {
             "proj_ast": 8.209601316766825,
             "status": "Out",
             "injury": "Elbow",
-            "market_line": null
+            "market_line": null,
+            "market_ast": 12.5,
+            "market_pts": 34.5,
+            "market_reb": 8.5
           },
           {
             "player": "Jahmai Mashack",
@@ -35673,7 +32988,9 @@ const analyticsData = {
             "proj_ast": 1.501756338432956,
             "status": "Active",
             "injury": "",
-            "market_line": null
+            "market_line": null,
+            "market_pts": 19.5,
+            "market_reb": 8.5
           },
           {
             "player": "Jock Landale",
@@ -35803,7 +33120,10 @@ const analyticsData = {
             "proj_ast": 5.1059715506720496,
             "status": "Active",
             "injury": "",
-            "market_line": null
+            "market_line": null,
+            "market_ast": 10.5,
+            "market_pts": 39.5,
+            "market_reb": 7.5
           },
           {
             "player": "Tyler Burton",
@@ -35843,7 +33163,9 @@ const analyticsData = {
             "proj_ast": 1.2014050707463648,
             "status": "Out For Season",
             "injury": "Ankle",
-            "market_line": null
+            "market_line": null,
+            "market_pts": 19.5,
+            "market_reb": 15.5
           }
         ],
         "factors": {
@@ -35874,9 +33196,9 @@ const analyticsData = {
           }
         },
         "margins": {
-          "1-5": 0.2195482989728095,
-          "6-10": 0.0938656852475971,
-          "11+": 0.1509355489618808
+          "1-5": 0.22256714647500658,
+          "6-10": 0.095241291123501,
+          "11+": 0.15391442387115634
         },
         "formA": [
           {
@@ -36232,7 +33554,7 @@ const analyticsData = {
         "time": "TBD"
       },
       "ml_prob_A": 0.5718896634503379,
-      "mc_win_A": 0.5478,
+      "mc_win_A": 0.5428,
       "shap_explanation": {
         "adj_ortg_10": -0.02660960064737125,
         "adj_drtg_10": 0.040505205209184186,
@@ -36275,40 +33597,41 @@ const analyticsData = {
       "is_odds_fallback": true,
       "prediction": {
         "main": {
-          "ptsA": 114.83996995738153,
-          "ptsB": 114.57551751356796,
-          "total": 229.41548747094947,
-          "spread": -0.2644524438135676,
-          "win_prob_A": 42.148847918451786,
+          "ptsA": 114.65464203261922,
+          "ptsB": 112.97774794414039,
+          "total": 227.6323899767596,
+          "spread": -1.6768940884788204,
+          "win_prob_A": 51.509799298161376,
           "ml_prob_A": 0.37491160367456905,
-          "mc_win_A": 0.407,
-          "base_win_prob_A": 0.5087755911574445,
-          "market_prob_A": null,
+          "mc_win_A": 0.385,
+          "base_win_prob_A": 0.5549573357674854,
+          "market_prob_A": 0.7667969477014703,
           "market": {
             "ml": {
-              "home": null,
-              "away": null
+              "home": "1.253",
+              "away": "4.120"
             },
             "spread": {
-              "hdp": null,
-              "home": null,
-              "away": null
+              "hdp": -9.5,
+              "home": "1.926",
+              "away": "1.893"
             },
             "total": {
-              "hdp": null,
-              "over": null,
-              "under": null
-            }
+              "hdp": 220.5,
+              "over": "1.909",
+              "under": "1.909"
+            },
+            "props": []
           }
         },
         "advanced": {
           "blowout_risk": 0.11853559847642359,
           "recommended_bet": 0.0,
-          "market_edge": null,
+          "market_edge": -0.2516989547198566,
           "latent_strength_A": -3.0522040387036955,
           "latent_strength_B": -1.164924748401413,
-          "form_state_A": 2,
-          "form_state_B": 0,
+          "form_state_A": 0,
+          "form_state_B": 2,
           "entropy_A": 3.321928094887362
         },
         "halves": {
@@ -36709,9 +34032,9 @@ const analyticsData = {
           }
         },
         "margins": {
-          "1-5": 0.16410110968940478,
-          "6-10": 0.06918701709042274,
-          "11+": 0.10315022364359712
+          "1-5": 0.17742243845472985,
+          "6-10": 0.07503692445855113,
+          "11+": 0.11373052419782662
         },
         "formA": [
           {
@@ -37067,7 +34390,7 @@ const analyticsData = {
         "time": "TBD"
       },
       "ml_prob_A": 0.37491160367456905,
-      "mc_win_A": 0.407,
+      "mc_win_A": 0.385,
       "shap_explanation": {
         "adj_ortg_10": -0.027360316640298095,
         "adj_drtg_10": -0.031030349481633836,
@@ -37110,40 +34433,41 @@ const analyticsData = {
       "is_odds_fallback": true,
       "prediction": {
         "main": {
-          "ptsA": 119.95644423102348,
-          "ptsB": 114.6077676841479,
-          "total": 234.56421191517137,
-          "spread": -5.348676546875581,
-          "win_prob_A": 58.31967029480468,
+          "ptsA": 119.88150464380311,
+          "ptsB": 114.26986488833398,
+          "total": 234.1513695321371,
+          "spread": -5.611639755469131,
+          "win_prob_A": 55.67964614416644,
           "ml_prob_A": 0.5311898898333266,
-          "mc_win_A": 0.5882,
-          "base_win_prob_A": 0.6665391934379449,
-          "market_prob_A": null,
+          "mc_win_A": 0.5696,
+          "base_win_prob_A": 0.6739233519889297,
+          "market_prob_A": 0.5714285714285715,
           "market": {
             "ml": {
-              "home": null,
-              "away": null
+              "home": "1.680",
+              "away": "2.240"
             },
             "spread": {
-              "hdp": null,
-              "home": null,
-              "away": null
+              "hdp": -3.5,
+              "home": "1.952",
+              "away": "1.870"
             },
             "total": {
-              "hdp": null,
-              "over": null,
-              "under": null
-            }
+              "hdp": 232.5,
+              "over": "1.909",
+              "under": "1.909"
+            },
+            "props": []
           }
         },
         "advanced": {
           "blowout_risk": 0.11853559847642359,
           "recommended_bet": 0.0,
-          "market_edge": null,
+          "market_edge": -0.014632109986907116,
           "latent_strength_A": -6.1037482940050465,
           "latent_strength_B": -9.425415769640134,
           "form_state_A": 0,
-          "form_state_B": 2,
+          "form_state_B": 0,
           "entropy_A": 3.321928094887362
         },
         "halves": {
@@ -37624,9 +34948,9 @@ const analyticsData = {
           }
         },
         "margins": {
-          "1-5": 0.20832818002927567,
-          "6-10": 0.08879015569909196,
-          "11+": 0.14031535100524264
+          "1-5": 0.21029891391594857,
+          "6-10": 0.08967778509818992,
+          "11+": 0.14213443393830066
         },
         "formA": [
           {
@@ -37982,7 +35306,7 @@ const analyticsData = {
         "time": "TBD"
       },
       "ml_prob_A": 0.5311898898333266,
-      "mc_win_A": 0.5882,
+      "mc_win_A": 0.5696,
       "shap_explanation": {
         "adj_ortg_10": -0.0013550678915993332,
         "adj_drtg_10": -0.035032590739538134,
@@ -38025,39 +35349,40 @@ const analyticsData = {
       "is_odds_fallback": true,
       "prediction": {
         "main": {
-          "ptsA": 118.71428742712469,
-          "ptsB": 117.10968245589618,
-          "total": 235.82396988302088,
-          "spread": -1.604604971228511,
-          "win_prob_A": 51.449600633609684,
+          "ptsA": 117.15858456885763,
+          "ptsB": 115.8005913375591,
+          "total": 232.95917590641673,
+          "spread": -1.3579932312985283,
+          "win_prob_A": 51.450532871875865,
           "ml_prob_A": 0.5180556877591487,
-          "mc_win_A": 0.4484,
-          "base_win_prob_A": 0.5526272081884085,
-          "market_prob_A": null,
+          "mc_win_A": 0.442,
+          "base_win_prob_A": 0.5446480684163713,
+          "market_prob_A": 0.5731023942944474,
           "market": {
             "ml": {
-              "home": null,
-              "away": null
+              "home": "1.676",
+              "away": "2.250"
             },
             "spread": {
-              "hdp": null,
-              "home": null,
-              "away": null
+              "hdp": -3.5,
+              "home": "1.952",
+              "away": "1.870"
             },
             "total": {
-              "hdp": null,
-              "over": null,
-              "under": null
-            }
+              "hdp": 221.5,
+              "over": "1.909",
+              "under": "1.909"
+            },
+            "props": []
           }
         },
         "advanced": {
           "blowout_risk": 0.11853559847642359,
           "recommended_bet": 0.0,
-          "market_edge": null,
+          "market_edge": -0.05859706557568878,
           "latent_strength_A": 5.505910660887272,
           "latent_strength_B": 3.8521453438927282,
-          "form_state_A": 2,
+          "form_state_A": 0,
           "form_state_B": 2,
           "entropy_A": 3.321928094887362
         },
@@ -38519,9 +35844,9 @@ const analyticsData = {
           }
         },
         "margins": {
-          "1-5": 0.1767570661585285,
-          "6-10": 0.07474375265918085,
-          "11+": 0.11319131835575916
+          "1-5": 0.17447303037085457,
+          "6-10": 0.07373818820192984,
+          "11+": 0.11134933082082851
         },
         "formA": [
           {
@@ -38877,7 +36202,7 @@ const analyticsData = {
         "time": "TBD"
       },
       "ml_prob_A": 0.5180556877591487,
-      "mc_win_A": 0.4484,
+      "mc_win_A": 0.442,
       "shap_explanation": {
         "adj_ortg_10": 0.040132266683810654,
         "adj_drtg_10": -0.027282628115538044,
@@ -38920,40 +36245,41 @@ const analyticsData = {
       "is_odds_fallback": true,
       "prediction": {
         "main": {
-          "ptsA": 129.7432700412097,
-          "ptsB": 108.90616925384302,
-          "total": 238.64943929505273,
-          "spread": -20.837100787366694,
-          "win_prob_A": 74.19431667266264,
+          "ptsA": 125.74183347391526,
+          "ptsB": 108.27771796212691,
+          "total": 234.01955143604218,
+          "spread": -17.46411551178835,
+          "win_prob_A": 71.52400771462503,
           "ml_prob_A": 0.6295315852504225,
-          "mc_win_A": 0.7314,
-          "base_win_prob_A": 0.9363245803380501,
-          "market_prob_A": null,
+          "mc_win_A": 0.721,
+          "base_win_prob_A": 0.9038101339608982,
+          "market_prob_A": 0.7960114923102924,
           "market": {
             "ml": {
-              "home": null,
-              "away": null
+              "home": "1.207",
+              "away": "4.710"
             },
             "spread": {
-              "hdp": null,
-              "home": null,
-              "away": null
+              "hdp": -12.5,
+              "home": "1.909",
+              "away": "1.909"
             },
             "total": {
-              "hdp": null,
-              "over": null,
-              "under": null
-            }
+              "hdp": 215.5,
+              "over": "1.909",
+              "under": "1.909"
+            },
+            "props": []
           }
         },
         "advanced": {
           "blowout_risk": 0.11853559847642359,
           "recommended_bet": 0.0,
-          "market_edge": null,
+          "market_edge": -0.08077141516404218,
           "latent_strength_A": 10.342643187752282,
           "latent_strength_B": -11.538579090957425,
           "form_state_A": 2,
-          "form_state_B": 0,
+          "form_state_B": 1,
           "entropy_A": 3.321928094887362
         },
         "halves": {
@@ -39474,9 +36800,9 @@ const analyticsData = {
           }
         },
         "margins": {
-          "1-5": 0.26733911479906747,
-          "6-10": 0.11709825849519283,
-          "11+": 0.21739447427429848
+          "1-5": 0.26301872185698394,
+          "6-10": 0.11459426707324075,
+          "11+": 0.20580143897871636
         },
         "formA": [
           {
@@ -39832,7 +37158,7 @@ const analyticsData = {
         "time": "TBD"
       },
       "ml_prob_A": 0.6295315852504225,
-      "mc_win_A": 0.7314,
+      "mc_win_A": 0.721,
       "shap_explanation": {
         "adj_ortg_10": 0.017433876188846825,
         "adj_drtg_10": 0.031222461617615237,
@@ -39875,40 +37201,41 @@ const analyticsData = {
       "is_odds_fallback": true,
       "prediction": {
         "main": {
-          "ptsA": 116.65116657809173,
-          "ptsB": 120.27656245009359,
-          "total": 236.92772902818533,
-          "spread": 3.62539587200186,
-          "win_prob_A": 41.90777508843228,
+          "ptsA": 117.28283795287354,
+          "ptsB": 116.55934526967474,
+          "total": 233.84218322254827,
+          "spread": -0.723492683198802,
+          "win_prob_A": 52.29712721088503,
           "ml_prob_A": 0.4635942895999154,
-          "mc_win_A": 0.3604,
-          "base_win_prob_A": 0.3840020202812171,
-          "market_prob_A": null,
+          "mc_win_A": 0.371,
+          "base_win_prob_A": 0.5239228404786473,
+          "market_prob_A": 0.7126093449967996,
           "market": {
             "ml": {
-              "home": null,
-              "away": null
+              "home": "1.347",
+              "away": "3.340"
             },
             "spread": {
-              "hdp": null,
-              "home": null,
-              "away": null
+              "hdp": -7.5,
+              "home": "1.870",
+              "away": "1.952"
             },
             "total": {
-              "hdp": null,
-              "over": null,
-              "under": null
-            }
+              "hdp": 221.5,
+              "over": "1.909",
+              "under": "1.909"
+            },
+            "props": []
           }
         },
         "advanced": {
           "blowout_risk": 0.11853559847642359,
           "recommended_bet": 0.0,
-          "market_edge": null,
+          "market_edge": -0.18963807288794932,
           "latent_strength_A": -1.9556884864469732,
           "latent_strength_B": 4.390603830960883,
-          "form_state_A": 1,
-          "form_state_B": 2,
+          "form_state_A": 0,
+          "form_state_B": 0,
           "entropy_A": 3.321928094887362
         },
         "halves": {
@@ -40429,9 +37756,9 @@ const analyticsData = {
           }
         },
         "margins": {
-          "1-5": 0.12129468851584342,
-          "6-10": 0.05151284389097279,
-          "11+": 0.07984082199171405
+          "1-5": 0.16850093214538456,
+          "6-10": 0.0711146933180578,
+          "11+": 0.10659626084857357
         },
         "formA": [
           {
@@ -40787,7 +38114,7 @@ const analyticsData = {
         "time": "TBD"
       },
       "ml_prob_A": 0.4635942895999154,
-      "mc_win_A": 0.3604,
+      "mc_win_A": 0.371,
       "shap_explanation": {
         "adj_ortg_10": -0.01843272418193166,
         "adj_drtg_10": 0.00035815413387481956,
@@ -40830,40 +38157,41 @@ const analyticsData = {
       "is_odds_fallback": true,
       "prediction": {
         "main": {
-          "ptsA": 113.73789750748222,
-          "ptsB": 117.00633856157009,
-          "total": 230.7442360690523,
-          "spread": 3.268441054087873,
-          "win_prob_A": 46.35980203414024,
+          "ptsA": 113.60295108504238,
+          "ptsB": 115.69243777019949,
+          "total": 229.29538885524187,
+          "spread": 2.089486685157114,
+          "win_prob_A": 47.077923147597964,
           "ml_prob_A": 0.5264940719133523,
-          "mc_win_A": 0.4094,
-          "base_win_prob_A": 0.39490328128242075,
-          "market_prob_A": null,
+          "mc_win_A": 0.434,
+          "base_win_prob_A": 0.43182423807300363,
+          "market_prob_A": 0.44658944658944655,
           "market": {
             "ml": {
-              "home": null,
-              "away": null
+              "home": "2.150",
+              "away": "1.735"
             },
             "spread": {
-              "hdp": null,
-              "home": null,
-              "away": null
+              "hdp": 2.5,
+              "home": "1.870",
+              "away": "1.952"
             },
             "total": {
-              "hdp": null,
-              "over": null,
-              "under": null
-            }
+              "hdp": 223.5,
+              "over": "1.909",
+              "under": "1.909"
+            },
+            "props": []
           }
         },
         "advanced": {
           "blowout_risk": 0.11853559847642359,
-          "recommended_bet": 0.0,
-          "market_edge": null,
+          "recommended_bet": 2.646814711599139,
+          "market_edge": 0.02418978488653306,
           "latent_strength_A": 6.1475816204586655,
           "latent_strength_B": 6.870047814537148,
           "form_state_A": 0,
-          "form_state_B": 2,
+          "form_state_B": 0,
           "entropy_A": 3.321928094887362
         },
         "halves": {
@@ -41314,9 +38642,9 @@ const analyticsData = {
           }
         },
         "margins": {
-          "1-5": 0.12501284808880483,
-          "6-10": 0.0530520739461052,
-          "11+": 0.08189314265070274
+          "1-5": 0.13770233212180233,
+          "6-10": 0.05829028203153542,
+          "11+": 0.08877067094406522
         },
         "formA": [
           {
@@ -41672,7 +39000,7 @@ const analyticsData = {
         "time": "TBD"
       },
       "ml_prob_A": 0.5264940719133523,
-      "mc_win_A": 0.4094,
+      "mc_win_A": 0.434,
       "shap_explanation": {
         "adj_ortg_10": -0.017164009450112587,
         "adj_drtg_10": 0.06232140767727145,
@@ -41715,40 +39043,41 @@ const analyticsData = {
       "is_odds_fallback": true,
       "prediction": {
         "main": {
-          "ptsA": 126.88466414441154,
-          "ptsB": 114.93606720183269,
-          "total": 241.82073134624423,
-          "spread": -11.94859694257886,
-          "win_prob_A": 65.18678557728757,
+          "ptsA": 125.54408654483582,
+          "ptsB": 113.61249853215956,
+          "total": 239.15658507699538,
+          "spread": -11.931588012676265,
+          "win_prob_A": 67.07374211269237,
           "ml_prob_A": 0.5880148121933048,
-          "mc_win_A": 0.5566,
-          "base_win_prob_A": 0.8218014989207443,
-          "market_prob_A": null,
+          "mc_win_A": 0.5546,
+          "base_win_prob_A": 0.8214842292209628,
+          "market_prob_A": 0.853006391026477,
           "market": {
             "ml": {
-              "home": null,
-              "away": null
+              "home": "1.127",
+              "away": "6.540"
             },
             "spread": {
-              "hdp": null,
-              "home": null,
-              "away": null
+              "hdp": -14.5,
+              "home": "1.909",
+              "away": "1.909"
             },
             "total": {
-              "hdp": null,
-              "over": null,
-              "under": null
-            }
+              "hdp": 228.5,
+              "over": "1.909",
+              "under": "1.909"
+            },
+            "props": []
           }
         },
         "advanced": {
           "blowout_risk": 0.11853559847642359,
           "recommended_bet": 0.0,
-          "market_edge": null,
+          "market_edge": -0.18226896989955332,
           "latent_strength_A": 5.837411202872655,
           "latent_strength_B": -6.94613037736287,
-          "form_state_A": 2,
-          "form_state_B": 0,
+          "form_state_A": 1,
+          "form_state_B": 1,
           "entropy_A": 3.321928094887362
         },
         "halves": {
@@ -42219,9 +39548,9 @@ const analyticsData = {
           }
         },
         "margins": {
-          "1-5": 0.2469083940086352,
-          "6-10": 0.10656666037028983,
-          "11+": 0.18087989208576472
+          "1-5": 0.24683773386328467,
+          "6-10": 0.10653291177844244,
+          "11+": 0.18079033590039661
         },
         "formA": [
           {
@@ -42577,7 +39906,7 @@ const analyticsData = {
         "time": "TBD"
       },
       "ml_prob_A": 0.5880148121933048,
-      "mc_win_A": 0.5566,
+      "mc_win_A": 0.5546,
       "shap_explanation": {
         "adj_ortg_10": 0.025068960683215805,
         "adj_drtg_10": -0.034881864111400845,
@@ -42608,6 +39937,3696 @@ const analyticsData = {
       "is_b2b_away": 0,
       "rest_home": 265,
       "rest_away": 265
+    },
+    {
+      "matchId": "odds_77265454",
+      "matchTime": 1796688000,
+      "gameStatus": "12:00 AM ET",
+      "homeTeam": "IND",
+      "awayTeam": "MIA",
+      "homeName": "Indiana Pacers",
+      "awayName": "Miami Heat",
+      "is_odds_fallback": true,
+      "prediction": {
+        "main": {
+          "ptsA": 114.50504842207707,
+          "ptsB": 125.94391865592516,
+          "total": 240.44896707800223,
+          "spread": 11.438870233848093,
+          "win_prob_A": 32.46847474169727,
+          "ml_prob_A": 0.4419152020272917,
+          "mc_win_A": 0.2368,
+          "base_win_prob_A": 0.18789048801108965,
+          "market_prob_A": null,
+          "market": {
+            "ml": {
+              "home": null,
+              "away": null
+            },
+            "spread": {
+              "hdp": null,
+              "home": null,
+              "away": null
+            },
+            "total": {
+              "hdp": null,
+              "over": null,
+              "under": null
+            }
+          }
+        },
+        "advanced": {
+          "blowout_risk": 0.11853559847642359,
+          "recommended_bet": 0.0,
+          "market_edge": null,
+          "latent_strength_A": -13.733185111787689,
+          "latent_strength_B": 3.346266748432738,
+          "form_state_A": 0,
+          "form_state_B": 1,
+          "entropy_A": 3.321928094887362
+        },
+        "halves": {
+          "h1_ptsA": 57.216160637038016,
+          "h1_ptsB": 62.1083229019631,
+          "h2_ptsA": 57.216160637038016,
+          "h2_ptsB": 62.1083229019631
+        },
+        "quarters": [
+          {
+            "q": 1,
+            "ptsA": 28.608080318519008,
+            "ptsB": 31.05416145098155
+          },
+          {
+            "q": 2,
+            "ptsA": 28.608080318519008,
+            "ptsB": 31.05416145098155
+          },
+          {
+            "q": 3,
+            "ptsA": 28.608080318519008,
+            "ptsB": 31.05416145098155
+          },
+          {
+            "q": 4,
+            "ptsA": 28.608080318519008,
+            "ptsB": 31.05416145098155
+          }
+        ],
+        "players": [
+          {
+            "player": "Aaron Nesmith",
+            "team": "IND",
+            "proj_pts": 12.29360783662149,
+            "proj_reb": 2.7456937340200094,
+            "proj_ast": 1.3220006867503749,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Andrew Nembhard",
+            "team": "IND",
+            "proj_pts": 15.708498902349683,
+            "proj_reb": 2.3389242919429707,
+            "proj_ast": 6.711695794271134,
+            "status": "Questionable",
+            "injury": "Calf",
+            "market_line": null
+          },
+          {
+            "player": "Ben Sheppard",
+            "team": "IND",
+            "proj_pts": 7.317623712274697,
+            "proj_reb": 2.8473860945392686,
+            "proj_ast": 1.5253854077888942,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Bennedict Mathurin",
+            "team": "IND",
+            "proj_pts": 15.61093058618602,
+            "proj_reb": 4.881233304924461,
+            "proj_ast": 2.54230901298149,
+            "status": "Out",
+            "injury": "Toe",
+            "market_line": null
+          },
+          {
+            "player": "Cody Martin",
+            "team": "IND",
+            "proj_pts": 1.707445532864096,
+            "proj_reb": 3.5592326181740863,
+            "proj_ast": 0.508461802596298,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Ethan Thompson",
+            "team": "IND",
+            "proj_pts": 5.268689072837782,
+            "proj_reb": 1.7287701288274133,
+            "proj_ast": 1.2203083262311152,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Garrison Mathews",
+            "team": "IND",
+            "proj_pts": 6.732213815292722,
+            "proj_reb": 1.4236930472696343,
+            "proj_ast": 0.8135388841540769,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Isaiah Jackson",
+            "team": "IND",
+            "proj_pts": 3.0246178010735414,
+            "proj_reb": 4.067694420770384,
+            "proj_ast": 0.7118465236348172,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Ivica Zubac",
+            "team": "IND",
+            "proj_pts": 11.025219726493878,
+            "proj_reb": 10.16923605192596,
+            "proj_ast": 1.5253854077888942,
+            "status": "Questionable",
+            "injury": "Head",
+            "market_line": null
+          },
+          {
+            "player": "Jalen Slawson",
+            "team": "IND",
+            "proj_pts": 5.1223365985922875,
+            "proj_reb": 4.067694420770384,
+            "proj_ast": 2.796539914279639,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "James Wiseman",
+            "team": "IND",
+            "proj_pts": 3.170970275319035,
+            "proj_reb": 2.033847210385192,
+            "proj_ast": 0.7626927038944471,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Jarace Walker",
+            "team": "IND",
+            "proj_pts": 14.244974159894744,
+            "proj_reb": 6.406618712713355,
+            "proj_ast": 3.2541555366163077,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Jay Huff",
+            "team": "IND",
+            "proj_pts": 12.098471204294166,
+            "proj_reb": 4.067694420770384,
+            "proj_ast": 1.2203083262311152,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Jeremiah Robinson-Earl",
+            "team": "IND",
+            "proj_pts": 4.000300962710168,
+            "proj_reb": 4.372771502328163,
+            "proj_ast": 0.508461802596298,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Johnny Furphy",
+            "team": "IND",
+            "proj_pts": 4.585710859692144,
+            "proj_reb": 5.694772189078537,
+            "proj_ast": 2.3389242919429707,
+            "status": "Out For Season",
+            "injury": "Knee",
+            "market_line": null
+          },
+          {
+            "player": "Kam Jones",
+            "team": "IND",
+            "proj_pts": 6.244372234474408,
+            "proj_reb": 2.3389242919429707,
+            "proj_ast": 4.982925665443721,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Kobe Brown",
+            "team": "IND",
+            "proj_pts": 7.610328660765685,
+            "proj_reb": 3.9660020602511246,
+            "proj_ast": 1.2203083262311152,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Mac McClung",
+            "team": "IND",
+            "proj_pts": 6.1793266903653,
+            "proj_reb": 1.3558981402567947,
+            "proj_ast": 0.33897453506419867,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Micah Potter",
+            "team": "IND",
+            "proj_pts": 11.220356358821203,
+            "proj_reb": 4.576156223366683,
+            "proj_ast": 1.016923605192596,
+            "status": "Questionable",
+            "injury": "Triceps",
+            "market_line": null
+          },
+          {
+            "player": "Monte Morris",
+            "team": "IND",
+            "proj_pts": 2.9270494849098787,
+            "proj_reb": 1.1864108727246956,
+            "proj_ast": 1.5253854077888942,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Obi Toppin",
+            "team": "IND",
+            "proj_pts": 7.220055396111035,
+            "proj_reb": 3.7626173392126057,
+            "proj_ast": 1.6270777683081539,
+            "status": "Questionable",
+            "injury": "Foot",
+            "market_line": null
+          },
+          {
+            "player": "Pascal Siakam",
+            "team": "IND",
+            "proj_pts": 24.00180577626101,
+            "proj_reb": 5.389695107520759,
+            "proj_ast": 3.355847897135567,
+            "status": "Out",
+            "injury": "Knee",
+            "market_line": null
+          },
+          {
+            "player": "Quenton Jackson",
+            "team": "IND",
+            "proj_pts": 7.610328660765685,
+            "proj_reb": 2.8473860945392686,
+            "proj_ast": 3.2541555366163077,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "RayJ Dennis",
+            "team": "IND",
+            "proj_pts": 2.7319128525825533,
+            "proj_reb": 1.2203083262311152,
+            "proj_ast": 1.016923605192596,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "T.J. McConnell",
+            "team": "IND",
+            "proj_pts": 8.195738557747662,
+            "proj_reb": 2.2372319314237115,
+            "proj_ast": 5.694772189078537,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Taelon Peter",
+            "team": "IND",
+            "proj_pts": 7.707896976929348,
+            "proj_reb": 2.033847210385192,
+            "proj_ast": 1.7287701288274133,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Tony Bradley",
+            "team": "IND",
+            "proj_pts": 3.6100276980555175,
+            "proj_reb": 3.2541555366163077,
+            "proj_ast": 0.508461802596298,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Andrew Wiggins",
+            "team": "MIA",
+            "proj_pts": 18.55785324948373,
+            "proj_reb": 6.304926352194096,
+            "proj_ast": 2.54230901298149,
+            "status": "Questionable",
+            "injury": "Toe",
+            "market_line": null
+          },
+          {
+            "player": "Bam Adebayo",
+            "team": "MIA",
+            "proj_pts": 31.146806331004857,
+            "proj_reb": 9.660774249329663,
+            "proj_ast": 2.8473860945392686,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Davion Mitchell",
+            "team": "MIA",
+            "proj_pts": 9.441714811140844,
+            "proj_reb": 3.152463176097048,
+            "proj_ast": 4.576156223366683,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Dru Smith",
+            "team": "MIA",
+            "proj_pts": 4.992171049568722,
+            "proj_reb": 2.7456937340200094,
+            "proj_ast": 2.033847210385192,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Jahmir Young",
+            "team": "MIA",
+            "proj_pts": 1.953458236787761,
+            "proj_reb": 0.3050770815577788,
+            "proj_ast": 0.508461802596298,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Jaime Jaquez Jr.",
+            "team": "MIA",
+            "proj_pts": 16.27881863989801,
+            "proj_reb": 4.067694420770384,
+            "proj_ast": 5.593079828559278,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Kasparas Jaku\u010dionis",
+            "team": "MIA",
+            "proj_pts": 7.922358404750365,
+            "proj_reb": 3.2541555366163077,
+            "proj_ast": 2.2372319314237115,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Kel'el Ware",
+            "team": "MIA",
+            "proj_pts": 11.612223963127246,
+            "proj_reb": 9.559081888810404,
+            "proj_ast": 0.6101541631155576,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Keshad Johnson",
+            "team": "MIA",
+            "proj_pts": 5.426272879966003,
+            "proj_reb": 1.5253854077888942,
+            "proj_ast": 0.20338472103851923,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Myron Gardner",
+            "team": "MIA",
+            "proj_pts": 2.7131364399830016,
+            "proj_reb": 3.2541555366163077,
+            "proj_ast": 0.8135388841540769,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Nikola Jovi\u0107",
+            "team": "MIA",
+            "proj_pts": 4.5580692191714425,
+            "proj_reb": 2.2372319314237115,
+            "proj_ast": 0.7118465236348172,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Norman Powell",
+            "team": "MIA",
+            "proj_pts": 21.05393877426809,
+            "proj_reb": 3.0507708155777884,
+            "proj_ast": 2.2372319314237115,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Pelle Larsson",
+            "team": "MIA",
+            "proj_pts": 14.759462233507529,
+            "proj_reb": 3.355847897135567,
+            "proj_ast": 3.4575402576548266,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Simone Fontecchio",
+            "team": "MIA",
+            "proj_pts": 8.464985692746964,
+            "proj_reb": 2.3389242919429707,
+            "proj_ast": 0.9152312446733365,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Trevor Keels",
+            "team": "MIA",
+            "proj_pts": 0.0,
+            "proj_reb": 0.508461802596298,
+            "proj_ast": 0.0,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Tyler Herro",
+            "team": "MIA",
+            "proj_pts": 22.356244265459935,
+            "proj_reb": 4.982925665443721,
+            "proj_ast": 5.18631038648224,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Vladislav Goldin",
+            "team": "MIA",
+            "proj_pts": 0.8682036607945606,
+            "proj_reb": 0.8135388841540769,
+            "proj_ast": 0.40676944207703847,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          }
+        ],
+        "factors": {
+          "teamA": {
+            "efg": 0.5337413513020539,
+            "tov": 0.1288105340852691,
+            "orb": 0.21230642267672045,
+            "ftr": 0.24102422875184773,
+            "sos": 1.1798270763639958,
+            "rest": 266,
+            "is_b2b": 0,
+            "ml_influence": {
+              "roll_efg_pct_10": -0.0005825527642318917,
+              "roll_tov_pct_10": 0.007543444118267076,
+              "roll_orb_pct_10": -0.01545718560586522,
+              "roll_ft_rate_10": 0.0001221732203869408,
+              "p_tov": -0.008606440218662428
+            }
+          },
+          "teamB": {
+            "efg": 0.5384286060508854,
+            "tov": 0.10878448158069254,
+            "orb": 0.27475328913557406,
+            "ftr": 0.32243325939884065,
+            "sos": -2.2285996537857087,
+            "rest": 266,
+            "is_b2b": 0
+          }
+        },
+        "margins": {
+          "1-5": 0.05662079522402735,
+          "6-10": 0.02441532239777224,
+          "11+": 0.041219523995758914
+        },
+        "formA": [
+          {
+            "date": "2026-02-26",
+            "opponent": "CHA",
+            "result": "L",
+            "score": "109-133",
+            "quarters": [
+              27,
+              27,
+              27,
+              27
+            ],
+            "halves": [
+              54,
+              54
+            ]
+          },
+          {
+            "date": "2026-03-01",
+            "opponent": "MEM",
+            "result": "L",
+            "score": "106-125",
+            "quarters": [
+              26,
+              26,
+              26,
+              26
+            ],
+            "halves": [
+              52,
+              52
+            ]
+          },
+          {
+            "date": "2026-03-04",
+            "opponent": "LAC",
+            "result": "L",
+            "score": "107-130",
+            "quarters": [
+              26,
+              26,
+              26,
+              26
+            ],
+            "halves": [
+              52,
+              52
+            ]
+          },
+          {
+            "date": "2026-03-06",
+            "opponent": "LAL",
+            "result": "L",
+            "score": "117-128",
+            "quarters": [
+              29,
+              29,
+              29,
+              29
+            ],
+            "halves": [
+              58,
+              58
+            ]
+          },
+          {
+            "date": "2026-03-08",
+            "opponent": "POR",
+            "result": "L",
+            "score": "111-131",
+            "quarters": [
+              27,
+              27,
+              27,
+              27
+            ],
+            "halves": [
+              54,
+              54
+            ]
+          },
+          {
+            "date": "2026-03-10",
+            "opponent": "SAC",
+            "result": "L",
+            "score": "109-114",
+            "quarters": [
+              27,
+              27,
+              27,
+              27
+            ],
+            "halves": [
+              54,
+              54
+            ]
+          },
+          {
+            "date": "2026-03-12",
+            "opponent": "PHX",
+            "result": "L",
+            "score": "108-123",
+            "quarters": [
+              27,
+              27,
+              27,
+              27
+            ],
+            "halves": [
+              54,
+              54
+            ]
+          },
+          {
+            "date": "2026-03-13",
+            "opponent": "NYK",
+            "result": "L",
+            "score": "92-101",
+            "quarters": [
+              23,
+              23,
+              23,
+              23
+            ],
+            "halves": [
+              46,
+              46
+            ]
+          },
+          {
+            "date": "2026-03-15",
+            "opponent": "MIL",
+            "result": "L",
+            "score": "123-134",
+            "quarters": [
+              30,
+              30,
+              30,
+              30
+            ],
+            "halves": [
+              60,
+              60
+            ]
+          },
+          {
+            "date": "2026-03-17",
+            "opponent": "NYK",
+            "result": "L",
+            "score": "110-136",
+            "quarters": [
+              27,
+              27,
+              27,
+              27
+            ],
+            "halves": [
+              54,
+              54
+            ]
+          }
+        ],
+        "formB": [
+          {
+            "date": "2026-02-26",
+            "opponent": "PHI",
+            "result": "L",
+            "score": "117-124",
+            "quarters": [
+              29,
+              29,
+              29,
+              29
+            ],
+            "halves": [
+              58,
+              58
+            ]
+          },
+          {
+            "date": "2026-02-28",
+            "opponent": "HOU",
+            "result": "W",
+            "score": "115-105",
+            "quarters": [
+              28,
+              28,
+              28,
+              28
+            ],
+            "halves": [
+              56,
+              56
+            ]
+          },
+          {
+            "date": "2026-03-03",
+            "opponent": "BKN",
+            "result": "W",
+            "score": "124-98",
+            "quarters": [
+              31,
+              31,
+              31,
+              31
+            ],
+            "halves": [
+              62,
+              62
+            ]
+          },
+          {
+            "date": "2026-03-05",
+            "opponent": "BKN",
+            "result": "W",
+            "score": "126-110",
+            "quarters": [
+              31,
+              31,
+              31,
+              31
+            ],
+            "halves": [
+              62,
+              62
+            ]
+          },
+          {
+            "date": "2026-03-06",
+            "opponent": "CHA",
+            "result": "W",
+            "score": "128-120",
+            "quarters": [
+              32,
+              32,
+              32,
+              32
+            ],
+            "halves": [
+              64,
+              64
+            ]
+          },
+          {
+            "date": "2026-03-08",
+            "opponent": "DET",
+            "result": "W",
+            "score": "121-110",
+            "quarters": [
+              30,
+              30,
+              30,
+              30
+            ],
+            "halves": [
+              60,
+              60
+            ]
+          },
+          {
+            "date": "2026-03-10",
+            "opponent": "WAS",
+            "result": "W",
+            "score": "150-129",
+            "quarters": [
+              37,
+              37,
+              37,
+              37
+            ],
+            "halves": [
+              74,
+              74
+            ]
+          },
+          {
+            "date": "2026-03-12",
+            "opponent": "MIL",
+            "result": "W",
+            "score": "112-105",
+            "quarters": [
+              28,
+              28,
+              28,
+              28
+            ],
+            "halves": [
+              56,
+              56
+            ]
+          },
+          {
+            "date": "2026-03-14",
+            "opponent": "ORL",
+            "result": "L",
+            "score": "117-121",
+            "quarters": [
+              29,
+              29,
+              29,
+              29
+            ],
+            "halves": [
+              58,
+              58
+            ]
+          },
+          {
+            "date": "2026-03-17",
+            "opponent": "CHA",
+            "result": "L",
+            "score": "106-136",
+            "quarters": [
+              26,
+              26,
+              26,
+              26
+            ],
+            "halves": [
+              52,
+              52
+            ]
+          }
+        ],
+        "shap_explanation": {
+          "adj_ortg_10": -0.03441883088693807,
+          "adj_drtg_10": -0.04601570277658041,
+          "adj_pace_10": 0.004257963442902905,
+          "net_rating": 0.004867016958133874,
+          "roll_efg_pct_10": -0.0005825527642318917,
+          "roll_tov_pct_10": 0.007543444118267076,
+          "roll_orb_pct_10": -0.01545718560586522,
+          "roll_ft_rate_10": 0.0001221732203869408,
+          "sos_10": 0.0009448805460926479,
+          "is_b2b": 0.0005468711509763579,
+          "p_pts": 0.005737916734452995,
+          "p_reb": 0.030901324964678806,
+          "p_ast": 0.009599479904618988,
+          "p_stl": 0.014227912864999795,
+          "p_blk": 0.0025095347600924355,
+          "p_tov": -0.008606440218662428,
+          "p_pf": -0.004977932756277496,
+          "p_pm": 0.0014842546188410211,
+          "p_usage": 0.0076897180288727895,
+          "p_eff": 0.0028941857789506285,
+          "opp_adj_ortg_10": -0.028806458418342798,
+          "opp_adj_drtg_10": -0.03802492383536098,
+          "opp_sos_10": 0.003218675431482154,
+          "opp_is_b2b": -0.0016800253806393784
+        },
+        "match_id": "odds_77265454",
+        "time": "TBD"
+      },
+      "ml_prob_A": 0.4419152020272917,
+      "mc_win_A": 0.2368,
+      "shap_explanation": {
+        "adj_ortg_10": -0.03441883088693807,
+        "adj_drtg_10": -0.04601570277658041,
+        "adj_pace_10": 0.004257963442902905,
+        "net_rating": 0.004867016958133874,
+        "roll_efg_pct_10": -0.0005825527642318917,
+        "roll_tov_pct_10": 0.007543444118267076,
+        "roll_orb_pct_10": -0.01545718560586522,
+        "roll_ft_rate_10": 0.0001221732203869408,
+        "sos_10": 0.0009448805460926479,
+        "is_b2b": 0.0005468711509763579,
+        "p_pts": 0.005737916734452995,
+        "p_reb": 0.030901324964678806,
+        "p_ast": 0.009599479904618988,
+        "p_stl": 0.014227912864999795,
+        "p_blk": 0.0025095347600924355,
+        "p_tov": -0.008606440218662428,
+        "p_pf": -0.004977932756277496,
+        "p_pm": 0.0014842546188410211,
+        "p_usage": 0.0076897180288727895,
+        "p_eff": 0.0028941857789506285,
+        "opp_adj_ortg_10": -0.028806458418342798,
+        "opp_adj_drtg_10": -0.03802492383536098,
+        "opp_sos_10": 0.003218675431482154,
+        "opp_is_b2b": -0.0016800253806393784
+      },
+      "is_b2b_home": 0,
+      "is_b2b_away": 0,
+      "rest_home": 266,
+      "rest_away": 266
+    },
+    {
+      "matchId": "odds_77265456",
+      "matchTime": 1796689800,
+      "gameStatus": "12:30 AM ET",
+      "homeTeam": "TOR",
+      "awayTeam": "CHA",
+      "homeName": "Toronto Raptors",
+      "awayName": "Charlotte Hornets",
+      "is_odds_fallback": true,
+      "prediction": {
+        "main": {
+          "ptsA": 111.5524624552133,
+          "ptsB": 117.10204066451416,
+          "total": 228.65450311972745,
+          "spread": 5.549578209300861,
+          "win_prob_A": 40.691689127429136,
+          "ml_prob_A": 0.4691471076146068,
+          "mc_win_A": 0.37,
+          "base_win_prob_A": 0.3278111248899599,
+          "market_prob_A": null,
+          "market": {
+            "ml": {
+              "home": null,
+              "away": null
+            },
+            "spread": {
+              "hdp": null,
+              "home": null,
+              "away": null
+            },
+            "total": {
+              "hdp": null,
+              "over": null,
+              "under": null
+            }
+          }
+        },
+        "advanced": {
+          "blowout_risk": 0.11853559847642359,
+          "recommended_bet": 0.0,
+          "market_edge": null,
+          "latent_strength_A": 1.9461049922231322,
+          "latent_strength_B": 8.583838975026982,
+          "form_state_A": 0,
+          "form_state_B": 1,
+          "entropy_A": 3.321928094887362
+        },
+        "halves": {
+          "h1_ptsA": 55.53627660563066,
+          "h1_ptsB": 57.89097495423307,
+          "h2_ptsA": 55.53627660563066,
+          "h2_ptsB": 57.89097495423307
+        },
+        "quarters": [
+          {
+            "q": 1,
+            "ptsA": 27.76813830281533,
+            "ptsB": 28.945487477116536
+          },
+          {
+            "q": 2,
+            "ptsA": 27.76813830281533,
+            "ptsB": 28.945487477116536
+          },
+          {
+            "q": 3,
+            "ptsA": 27.76813830281533,
+            "ptsB": 28.945487477116536
+          },
+          {
+            "q": 4,
+            "ptsA": 27.76813830281533,
+            "ptsB": 28.945487477116536
+          }
+        ],
+        "players": [
+          {
+            "player": "A.J. Lawson",
+            "team": "TOR",
+            "proj_pts": 2.9619605558645485,
+            "proj_reb": 1.594263747892907,
+            "proj_ast": 0.29892445272992,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Alijah Martin",
+            "team": "TOR",
+            "proj_pts": 1.6661028126738087,
+            "proj_reb": 0.29892445272992,
+            "proj_ast": 0.19928296848661337,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Brandon Ingram",
+            "team": "TOR",
+            "proj_pts": 19.993233752085704,
+            "proj_reb": 5.280998664895254,
+            "proj_ast": 3.7863764012456538,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Chucky Hepburn",
+            "team": "TOR",
+            "proj_pts": 0.0,
+            "proj_reb": 0.4982074212165334,
+            "proj_ast": 0.9964148424330668,
+            "status": "Out",
+            "injury": "Knee",
+            "market_line": null
+          },
+          {
+            "player": "Collin Murray-Boyles",
+            "team": "TOR",
+            "proj_pts": 7.312340122290604,
+            "proj_reb": 4.384225306705494,
+            "proj_ast": 1.9928296848661335,
+            "status": "Doubtful",
+            "injury": "Thumb",
+            "market_line": null
+          },
+          {
+            "player": "Garrett Temple",
+            "team": "TOR",
+            "proj_pts": 0.2776838021123014,
+            "proj_reb": 0.19928296848661337,
+            "proj_ast": 0.29892445272992,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Gradey Dick",
+            "team": "TOR",
+            "proj_pts": 4.7206246359091235,
+            "proj_reb": 1.594263747892907,
+            "proj_ast": 0.4982074212165334,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Immanuel Quickley",
+            "team": "TOR",
+            "proj_pts": 15.272609116176579,
+            "proj_reb": 3.188527495785814,
+            "proj_ast": 5.878847570355094,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Ja'Kobe Walter",
+            "team": "TOR",
+            "proj_pts": 5.738798576987563,
+            "proj_reb": 2.491037106082667,
+            "proj_ast": 1.19569781091968,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Jakob Poeltl",
+            "team": "TOR",
+            "proj_pts": 10.181739410784386,
+            "proj_reb": 7.77203577097792,
+            "proj_ast": 2.192112653352747,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Jamal Shead",
+            "team": "TOR",
+            "proj_pts": 5.461114774875262,
+            "proj_reb": 1.6939052321362136,
+            "proj_ast": 3.4874519485157336,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Jamison Battle",
+            "team": "TOR",
+            "proj_pts": 2.128909149527644,
+            "proj_reb": 1.6939052321362136,
+            "proj_ast": 0.29892445272992,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Jonathan Mogbo",
+            "team": "TOR",
+            "proj_pts": 0.6479288715953699,
+            "proj_reb": 1.594263747892907,
+            "proj_ast": 0.29892445272992,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Mo Bamba",
+            "team": "TOR",
+            "proj_pts": 0.0,
+            "proj_reb": 0.9964148424330668,
+            "proj_ast": 0.0,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Ochai Agbaji",
+            "team": "TOR",
+            "proj_pts": 4.442940833796823,
+            "proj_reb": 1.7935467163795202,
+            "proj_ast": 0.4982074212165334,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "RJ Barrett",
+            "team": "TOR",
+            "proj_pts": 20.363478821568773,
+            "proj_reb": 6.078130538841707,
+            "proj_ast": 2.491037106082667,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Sandro Mamukelashvili",
+            "team": "TOR",
+            "proj_pts": 6.756972518066001,
+            "proj_reb": 4.284583822462187,
+            "proj_ast": 1.19569781091968,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Scottie Barnes",
+            "team": "TOR",
+            "proj_pts": 14.439557709839674,
+            "proj_reb": 4.78279124367872,
+            "proj_ast": 3.985659369732267,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Trayce Jackson-Davis",
+            "team": "TOR",
+            "proj_pts": 1.4809802779322743,
+            "proj_reb": 2.39139562183936,
+            "proj_ast": 0.4982074212165334,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Antonio Reeves",
+            "team": "CHA",
+            "proj_pts": 2.9320396070528147,
+            "proj_reb": 0.885702082162726,
+            "proj_ast": 0.2214255205406815,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Brandon Miller",
+            "team": "CHA",
+            "proj_pts": 18.76505348513801,
+            "proj_reb": 6.675979444301547,
+            "proj_ast": 3.387810464272427,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Coby White",
+            "team": "CHA",
+            "proj_pts": 14.269259420990364,
+            "proj_reb": 3.2881689800291203,
+            "proj_ast": 3.2881689800291203,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Collin Sexton",
+            "team": "CHA",
+            "proj_pts": 11.728158428211259,
+            "proj_reb": 1.594263747892907,
+            "proj_ast": 2.5906785903259735,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Drew Peterson",
+            "team": "CHA",
+            "proj_pts": 0.8144554464035596,
+            "proj_reb": 1.4946222636496,
+            "proj_ast": 0.33213828081102226,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Grant Williams",
+            "team": "CHA",
+            "proj_pts": 7.427833671200464,
+            "proj_reb": 3.2881689800291203,
+            "proj_ast": 2.2917541375960533,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Josh Green",
+            "team": "CHA",
+            "proj_pts": 3.616182182031805,
+            "proj_reb": 1.6939052321362136,
+            "proj_ast": 0.7971318739464535,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "KJ Simpson",
+            "team": "CHA",
+            "proj_pts": 5.961813867674056,
+            "proj_reb": 1.7935467163795202,
+            "proj_ast": 2.39139562183936,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Kon Knueppel",
+            "team": "CHA",
+            "proj_pts": 18.960522792274865,
+            "proj_reb": 4.384225306705494,
+            "proj_ast": 2.5906785903259735,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "LaMelo Ball",
+            "team": "CHA",
+            "proj_pts": 19.742400020822284,
+            "proj_reb": 4.882432727922027,
+            "proj_ast": 6.377054991571628,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Liam McNeeley",
+            "team": "CHA",
+            "proj_pts": 2.541100992779106,
+            "proj_reb": 1.594263747892907,
+            "proj_ast": 0.6974903897031467,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Mason Plumlee",
+            "team": "CHA",
+            "proj_pts": 2.3456316856422514,
+            "proj_reb": 3.5870934327590405,
+            "proj_ast": 1.4946222636496,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Miles Bridges",
+            "team": "CHA",
+            "proj_pts": 13.878320806716655,
+            "proj_reb": 4.882432727922027,
+            "proj_ast": 2.789961558812587,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Moussa Diabat\u00e9",
+            "team": "CHA",
+            "proj_pts": 7.036895056926755,
+            "proj_reb": 9.366299518870829,
+            "proj_ast": 3.088886011542507,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "PJ Hall",
+            "team": "CHA",
+            "proj_pts": 6.15728317481091,
+            "proj_reb": 5.9784890545984,
+            "proj_ast": 0.7971318739464535,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Pat Connaughton",
+            "team": "CHA",
+            "proj_pts": 3.225243567758096,
+            "proj_reb": 1.594263747892907,
+            "proj_ast": 0.19928296848661337,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Ryan Kalkbrenner",
+            "team": "CHA",
+            "proj_pts": 5.47314059983192,
+            "proj_reb": 4.085300853975573,
+            "proj_ast": 0.8967733581897601,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Sion James",
+            "team": "CHA",
+            "proj_pts": 4.593528717716077,
+            "proj_reb": 3.4874519485157336,
+            "proj_ast": 1.4946222636496,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Tidjane Sala\u00fcn",
+            "team": "CHA",
+            "proj_pts": 5.961813867674056,
+            "proj_reb": 4.284583822462187,
+            "proj_ast": 0.4982074212165334,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Tre Mann",
+            "team": "CHA",
+            "proj_pts": 2.6388356463475335,
+            "proj_reb": 1.0960563266763734,
+            "proj_ast": 0.9964148424330668,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Xavier Tillman",
+            "team": "CHA",
+            "proj_pts": 0.39093861427370863,
+            "proj_reb": 0.9964148424330668,
+            "proj_ast": 0.29892445272992,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          }
+        ],
+        "factors": {
+          "teamA": {
+            "efg": 0.5427073718696395,
+            "tov": 0.11476880066085389,
+            "orb": 0.23069259181487606,
+            "ftr": 0.27086597908029403,
+            "sos": 3.047519908876628,
+            "rest": 268,
+            "is_b2b": 0,
+            "ml_influence": {
+              "roll_efg_pct_10": 0.0011292324774575492,
+              "roll_tov_pct_10": 0.027986481677854728,
+              "roll_orb_pct_10": -0.006020994829342498,
+              "roll_ft_rate_10": -0.002773959279995495,
+              "p_tov": -0.003971167534422193
+            }
+          },
+          "teamB": {
+            "efg": 0.5501519471473828,
+            "tov": 0.12141963932119418,
+            "orb": 0.2918326129166784,
+            "ftr": 0.22008330300646883,
+            "sos": -0.5873290595574725,
+            "rest": 266,
+            "is_b2b": 0
+          }
+        },
+        "margins": {
+          "1-5": 0.10233267660463766,
+          "6-10": 0.043632264380370676,
+          "11+": 0.06910695976229045
+        },
+        "formA": [
+          {
+            "date": "2026-02-24",
+            "opponent": "OKC",
+            "result": "L",
+            "score": "107-116",
+            "quarters": [
+              26,
+              26,
+              26,
+              26
+            ],
+            "halves": [
+              52,
+              52
+            ]
+          },
+          {
+            "date": "2026-02-25",
+            "opponent": "SAS",
+            "result": "L",
+            "score": "107-110",
+            "quarters": [
+              26,
+              26,
+              26,
+              26
+            ],
+            "halves": [
+              52,
+              52
+            ]
+          },
+          {
+            "date": "2026-02-28",
+            "opponent": "WAS",
+            "result": "W",
+            "score": "134-125",
+            "quarters": [
+              33,
+              33,
+              33,
+              33
+            ],
+            "halves": [
+              66,
+              66
+            ]
+          },
+          {
+            "date": "2026-03-03",
+            "opponent": "NYK",
+            "result": "L",
+            "score": "95-111",
+            "quarters": [
+              23,
+              23,
+              23,
+              23
+            ],
+            "halves": [
+              46,
+              46
+            ]
+          },
+          {
+            "date": "2026-03-05",
+            "opponent": "MIN",
+            "result": "L",
+            "score": "107-115",
+            "quarters": [
+              26,
+              26,
+              26,
+              26
+            ],
+            "halves": [
+              52,
+              52
+            ]
+          },
+          {
+            "date": "2026-03-08",
+            "opponent": "DAL",
+            "result": "W",
+            "score": "122-92",
+            "quarters": [
+              30,
+              30,
+              30,
+              30
+            ],
+            "halves": [
+              60,
+              60
+            ]
+          },
+          {
+            "date": "2026-03-10",
+            "opponent": "HOU",
+            "result": "L",
+            "score": "99-113",
+            "quarters": [
+              24,
+              24,
+              24,
+              24
+            ],
+            "halves": [
+              48,
+              48
+            ]
+          },
+          {
+            "date": "2026-03-11",
+            "opponent": "NOP",
+            "result": "L",
+            "score": "111-122",
+            "quarters": [
+              27,
+              27,
+              27,
+              27
+            ],
+            "halves": [
+              54,
+              54
+            ]
+          },
+          {
+            "date": "2026-03-13",
+            "opponent": "PHX",
+            "result": "W",
+            "score": "122-115",
+            "quarters": [
+              30,
+              30,
+              30,
+              30
+            ],
+            "halves": [
+              60,
+              60
+            ]
+          },
+          {
+            "date": "2026-03-15",
+            "opponent": "DET",
+            "result": "W",
+            "score": "119-108",
+            "quarters": [
+              29,
+              29,
+              29,
+              29
+            ],
+            "halves": [
+              58,
+              58
+            ]
+          }
+        ],
+        "formB": [
+          {
+            "date": "2026-02-26",
+            "opponent": "IND",
+            "result": "W",
+            "score": "133-109",
+            "quarters": [
+              33,
+              33,
+              33,
+              33
+            ],
+            "halves": [
+              66,
+              66
+            ]
+          },
+          {
+            "date": "2026-02-28",
+            "opponent": "POR",
+            "result": "W",
+            "score": "109-93",
+            "quarters": [
+              27,
+              27,
+              27,
+              27
+            ],
+            "halves": [
+              54,
+              54
+            ]
+          },
+          {
+            "date": "2026-03-03",
+            "opponent": "DAL",
+            "result": "W",
+            "score": "117-90",
+            "quarters": [
+              29,
+              29,
+              29,
+              29
+            ],
+            "halves": [
+              58,
+              58
+            ]
+          },
+          {
+            "date": "2026-03-04",
+            "opponent": "BOS",
+            "result": "W",
+            "score": "118-89",
+            "quarters": [
+              29,
+              29,
+              29,
+              29
+            ],
+            "halves": [
+              58,
+              58
+            ]
+          },
+          {
+            "date": "2026-03-06",
+            "opponent": "MIA",
+            "result": "L",
+            "score": "120-128",
+            "quarters": [
+              30,
+              30,
+              30,
+              30
+            ],
+            "halves": [
+              60,
+              60
+            ]
+          },
+          {
+            "date": "2026-03-08",
+            "opponent": "PHX",
+            "result": "L",
+            "score": "99-111",
+            "quarters": [
+              24,
+              24,
+              24,
+              24
+            ],
+            "halves": [
+              48,
+              48
+            ]
+          },
+          {
+            "date": "2026-03-10",
+            "opponent": "POR",
+            "result": "W",
+            "score": "103-101",
+            "quarters": [
+              25,
+              25,
+              25,
+              25
+            ],
+            "halves": [
+              50,
+              50
+            ]
+          },
+          {
+            "date": "2026-03-11",
+            "opponent": "SAC",
+            "result": "W",
+            "score": "117-109",
+            "quarters": [
+              29,
+              29,
+              29,
+              29
+            ],
+            "halves": [
+              58,
+              58
+            ]
+          },
+          {
+            "date": "2026-03-14",
+            "opponent": "SAS",
+            "result": "L",
+            "score": "102-115",
+            "quarters": [
+              25,
+              25,
+              25,
+              25
+            ],
+            "halves": [
+              50,
+              50
+            ]
+          },
+          {
+            "date": "2026-03-17",
+            "opponent": "MIA",
+            "result": "W",
+            "score": "136-106",
+            "quarters": [
+              34,
+              34,
+              34,
+              34
+            ],
+            "halves": [
+              68,
+              68
+            ]
+          }
+        ],
+        "shap_explanation": {
+          "adj_ortg_10": -0.0034057145880109375,
+          "adj_drtg_10": 0.007318666684524828,
+          "adj_pace_10": 0.00738354188109966,
+          "net_rating": -0.00806429133288148,
+          "roll_efg_pct_10": 0.0011292324774575492,
+          "roll_tov_pct_10": 0.027986481677854728,
+          "roll_orb_pct_10": -0.006020994829342498,
+          "roll_ft_rate_10": -0.002773959279995495,
+          "sos_10": 0.004579983748242569,
+          "is_b2b": 5.1416455032722294e-05,
+          "p_pts": 0.0029157436489083465,
+          "p_reb": 0.01203001585523765,
+          "p_ast": -0.003617863940396262,
+          "p_stl": 0.005677954824511602,
+          "p_blk": 0.0060950788509921945,
+          "p_tov": -0.003971167534422193,
+          "p_pf": -0.01043113637977271,
+          "p_pm": -0.0038875108426472595,
+          "p_usage": 0.018873870617430556,
+          "p_eff": 0.011208364053867114,
+          "opp_adj_ortg_10": -0.04432924900236898,
+          "opp_adj_drtg_10": -0.07560119806016757,
+          "opp_sos_10": 0.003358181088955803,
+          "opp_is_b2b": -0.0012982391330035625
+        },
+        "match_id": "odds_77265456",
+        "time": "TBD"
+      },
+      "ml_prob_A": 0.4691471076146068,
+      "mc_win_A": 0.37,
+      "shap_explanation": {
+        "adj_ortg_10": -0.0034057145880109375,
+        "adj_drtg_10": 0.007318666684524828,
+        "adj_pace_10": 0.00738354188109966,
+        "net_rating": -0.00806429133288148,
+        "roll_efg_pct_10": 0.0011292324774575492,
+        "roll_tov_pct_10": 0.027986481677854728,
+        "roll_orb_pct_10": -0.006020994829342498,
+        "roll_ft_rate_10": -0.002773959279995495,
+        "sos_10": 0.004579983748242569,
+        "is_b2b": 5.1416455032722294e-05,
+        "p_pts": 0.0029157436489083465,
+        "p_reb": 0.01203001585523765,
+        "p_ast": -0.003617863940396262,
+        "p_stl": 0.005677954824511602,
+        "p_blk": 0.0060950788509921945,
+        "p_tov": -0.003971167534422193,
+        "p_pf": -0.01043113637977271,
+        "p_pm": -0.0038875108426472595,
+        "p_usage": 0.018873870617430556,
+        "p_eff": 0.011208364053867114,
+        "opp_adj_ortg_10": -0.04432924900236898,
+        "opp_adj_drtg_10": -0.07560119806016757,
+        "opp_sos_10": 0.003358181088955803,
+        "opp_is_b2b": -0.0012982391330035625
+      },
+      "is_b2b_home": 0,
+      "is_b2b_away": 0,
+      "rest_home": 268,
+      "rest_away": 266
+    },
+    {
+      "matchId": "odds_77265458",
+      "matchTime": 1796691600,
+      "gameStatus": "01:00 AM ET",
+      "homeTeam": "CHI",
+      "awayTeam": "BKN",
+      "homeName": "Chicago Bulls",
+      "awayName": "Brooklyn Nets",
+      "is_odds_fallback": true,
+      "prediction": {
+        "main": {
+          "ptsA": 122.92667542377829,
+          "ptsB": 110.92788207358957,
+          "total": 233.85455749736786,
+          "spread": -11.99879335018872,
+          "win_prob_A": 63.23568314450393,
+          "ml_prob_A": 0.5229924480054928,
+          "mc_win_A": 0.6202,
+          "base_win_prob_A": 0.8227353581409764,
+          "market_prob_A": null,
+          "market": {
+            "ml": {
+              "home": null,
+              "away": null
+            },
+            "spread": {
+              "hdp": null,
+              "home": null,
+              "away": null
+            },
+            "total": {
+              "hdp": null,
+              "over": null,
+              "under": null
+            }
+          }
+        },
+        "advanced": {
+          "blowout_risk": 0.11853559847642359,
+          "recommended_bet": 0.0,
+          "market_edge": null,
+          "latent_strength_A": -2.9535234490350355,
+          "latent_strength_B": -13.547446377571957,
+          "form_state_A": 1,
+          "form_state_B": 2,
+          "entropy_A": 3.321928094887362
+        },
+        "halves": {
+          "h1_ptsA": 59.296924256533444,
+          "h1_ptsB": 56.73035449215049,
+          "h2_ptsA": 59.296924256533444,
+          "h2_ptsB": 56.73035449215049
+        },
+        "quarters": [
+          {
+            "q": 1,
+            "ptsA": 29.648462128266722,
+            "ptsB": 28.365177246075245
+          },
+          {
+            "q": 2,
+            "ptsA": 29.648462128266722,
+            "ptsB": 28.365177246075245
+          },
+          {
+            "q": 3,
+            "ptsA": 29.648462128266722,
+            "ptsB": 28.365177246075245
+          },
+          {
+            "q": 4,
+            "ptsA": 29.648462128266722,
+            "ptsB": 28.365177246075245
+          }
+        ],
+        "players": [
+          {
+            "player": "Anfernee Simons",
+            "team": "CHI",
+            "proj_pts": 15.828881709798967,
+            "proj_reb": 2.3459134808032145,
+            "proj_ast": 2.15042069073628,
+            "status": "Out",
+            "injury": "Wrist",
+            "market_line": null
+          },
+          {
+            "player": "Ayo Dosunmu",
+            "team": "CHI",
+            "proj_pts": 17.331623644273552,
+            "proj_reb": 4.105348591405626,
+            "proj_ast": 4.007602196372158,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Coby White",
+            "team": "CHI",
+            "proj_pts": 20.036559126327806,
+            "proj_reb": 3.9098558013386913,
+            "proj_ast": 4.691826961606429,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Collin Sexton",
+            "team": "CHI",
+            "proj_pts": 15.62851611853569,
+            "proj_reb": 1.759435110602411,
+            "proj_ast": 1.9549279006693456,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Dalen Terry",
+            "team": "CHI",
+            "proj_pts": 5.409870964108508,
+            "proj_reb": 2.5414062708701493,
+            "proj_ast": 1.5639423205354765,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Emanuel Miller",
+            "team": "CHI",
+            "proj_pts": 3.005483868949171,
+            "proj_reb": 0.5864783702008036,
+            "proj_ast": 0.7819711602677383,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Guerschon Yabusele",
+            "team": "CHI",
+            "proj_pts": 10.41901074569046,
+            "proj_reb": 5.76703730697457,
+            "proj_ast": 1.5639423205354765,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Isaac Okoro",
+            "team": "CHI",
+            "proj_pts": 9.817913971900627,
+            "proj_reb": 3.127884641070953,
+            "proj_ast": 1.9549279006693456,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Jaden Ivey",
+            "team": "CHI",
+            "proj_pts": 9.016451606847513,
+            "proj_reb": 3.2256310361044203,
+            "proj_ast": 2.2481670857697473,
+            "status": "Doubtful",
+            "injury": "Knee",
+            "market_line": null
+          },
+          {
+            "player": "Jalen Smith",
+            "team": "CHI",
+            "proj_pts": 11.921752680165046,
+            "proj_reb": 6.353515677175373,
+            "proj_ast": 0.9774639503346728,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Jevon Carter",
+            "team": "CHI",
+            "proj_pts": 4.1074946208972,
+            "proj_reb": 0.6842247652342709,
+            "proj_ast": 0.39098558013386914,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Josh Giddey",
+            "team": "CHI",
+            "proj_pts": 16.229612892325523,
+            "proj_reb": 8.99266834307899,
+            "proj_ast": 10.165625083480597,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Julian Phillips",
+            "team": "CHI",
+            "proj_pts": 2.704935482054254,
+            "proj_reb": 0.9774639503346728,
+            "proj_ast": 0.0,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Kevin Huerter",
+            "team": "CHI",
+            "proj_pts": 8.014623650531123,
+            "proj_reb": 4.007602196372158,
+            "proj_ast": 3.127884641070953,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Lachlan Olbrich",
+            "team": "CHI",
+            "proj_pts": 1.5027419344745856,
+            "proj_reb": 0.9774639503346728,
+            "proj_ast": 0.4887319751673364,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Leonard Miller",
+            "team": "CHI",
+            "proj_pts": 10.318827950058822,
+            "proj_reb": 5.571544516907635,
+            "proj_ast": 1.2707031354350746,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Mac McClung",
+            "team": "CHI",
+            "proj_pts": 5.760510748819244,
+            "proj_reb": 1.221829937918341,
+            "proj_ast": 0.4887319751673364,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Matas Buzelis",
+            "team": "CHI",
+            "proj_pts": 22.8416774040137,
+            "proj_reb": 6.646754862275775,
+            "proj_ast": 2.15042069073628,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Nick Richards",
+            "team": "CHI",
+            "proj_pts": 10.21864515442718,
+            "proj_reb": 8.308443577844718,
+            "proj_ast": 0.6842247652342709,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Nikola Vu\u010devi\u0107",
+            "team": "CHI",
+            "proj_pts": 18.633999987484863,
+            "proj_reb": 7.721965207643915,
+            "proj_ast": 4.105348591405626,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Noa Essengue",
+            "team": "CHI",
+            "proj_pts": 0.0,
+            "proj_reb": 0.0,
+            "proj_ast": 0.0,
+            "status": "Out For Season",
+            "injury": "Shoulder",
+            "market_line": null
+          },
+          {
+            "player": "Patrick Williams",
+            "team": "CHI",
+            "proj_pts": 7.613892468004566,
+            "proj_reb": 2.15042069073628,
+            "proj_ast": 2.2481670857697473,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Rob Dillingham",
+            "team": "CHI",
+            "proj_pts": 7.5137096723729275,
+            "proj_reb": 3.127884641070953,
+            "proj_ast": 3.518870221204822,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Tre Jones",
+            "team": "CHI",
+            "proj_pts": 16.129430096693884,
+            "proj_reb": 3.030138246037486,
+            "proj_ast": 4.007602196372158,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Trentyn Flowers",
+            "team": "CHI",
+            "proj_pts": 2.0036559126327806,
+            "proj_reb": 0.4887319751673364,
+            "proj_ast": 0.4887319751673364,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Yuki Kawamura",
+            "team": "CHI",
+            "proj_pts": 2.8051182776858927,
+            "proj_reb": 1.9549279006693456,
+            "proj_ast": 2.9323918510040183,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Zach Collins",
+            "team": "CHI",
+            "proj_pts": 9.717731176268986,
+            "proj_reb": 5.473798121874167,
+            "proj_ast": 1.4661959255020092,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Ben Saraf",
+            "team": "BKN",
+            "proj_pts": 7.0636034374696735,
+            "proj_reb": 1.1729567404016072,
+            "proj_ast": 3.7143630112717565,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Cam Thomas",
+            "team": "BKN",
+            "proj_pts": 9.545410050634693,
+            "proj_reb": 1.759435110602411,
+            "proj_ast": 3.9098558013386913,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Chaney Johnson",
+            "team": "BKN",
+            "proj_pts": 6.681787035444286,
+            "proj_reb": 4.691826961606429,
+            "proj_ast": 1.1729567404016072,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Danny Wolf",
+            "team": "BKN",
+            "proj_pts": 11.072675658736244,
+            "proj_reb": 6.060276492074972,
+            "proj_ast": 2.834645455970551,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Day'Ron Sharpe",
+            "team": "BKN",
+            "proj_pts": 9.736318251647386,
+            "proj_reb": 6.255769282141906,
+            "proj_ast": 2.5414062708701493,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Drake Powell",
+            "team": "BKN",
+            "proj_pts": 5.440883728861776,
+            "proj_reb": 1.4661959255020092,
+            "proj_ast": 1.07521034536814,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "E.J. Liddell",
+            "team": "BKN",
+            "proj_pts": 2.863623015190408,
+            "proj_reb": 2.052674295702813,
+            "proj_ast": 0.7819711602677383,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Egor D\u00ebmin",
+            "team": "BKN",
+            "proj_pts": 8.972685447596612,
+            "proj_reb": 3.3233774311378874,
+            "proj_ast": 3.127884641070953,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Grant Nelson",
+            "team": "BKN",
+            "proj_pts": 4.056799271519745,
+            "proj_reb": 1.4661959255020092,
+            "proj_ast": 1.221829937918341,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Jalen Wilson",
+            "team": "BKN",
+            "proj_pts": 4.295434522785612,
+            "proj_reb": 1.5639423205354765,
+            "proj_ast": 0.4887319751673364,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Josh Minott",
+            "team": "BKN",
+            "proj_pts": 5.822700130887163,
+            "proj_reb": 1.6616887155689437,
+            "proj_ast": 0.39098558013386914,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Malachi Smith",
+            "team": "BKN",
+            "proj_pts": 3.340893517722143,
+            "proj_reb": 3.421123826171355,
+            "proj_ast": 2.443659875836682,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Michael Porter Jr.",
+            "team": "BKN",
+            "proj_pts": 20.999902111396327,
+            "proj_reb": 6.646754862275775,
+            "proj_ast": 2.5414062708701493,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Nic Claxton",
+            "team": "BKN",
+            "proj_pts": 8.877231347090266,
+            "proj_reb": 5.962530097041504,
+            "proj_ast": 3.3233774311378874,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Noah Clowney",
+            "team": "BKN",
+            "proj_pts": 10.499951055698164,
+            "proj_reb": 3.7143630112717565,
+            "proj_ast": 1.5639423205354765,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Nolan Traore",
+            "team": "BKN",
+            "proj_pts": 8.781777246583918,
+            "proj_reb": 1.5639423205354765,
+            "proj_ast": 3.2256310361044203,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Ochai Agbaji",
+            "team": "BKN",
+            "proj_pts": 6.204516532912551,
+            "proj_reb": 1.8571815056358782,
+            "proj_ast": 0.6842247652342709,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Terance Mann",
+            "team": "BKN",
+            "proj_pts": 6.586332934937939,
+            "proj_reb": 2.5414062708701493,
+            "proj_ast": 2.2481670857697473,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Tyrese Martin",
+            "team": "BKN",
+            "proj_pts": 5.440883728861776,
+            "proj_reb": 2.052674295702813,
+            "proj_ast": 0.4887319751673364,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Tyson Etienne",
+            "team": "BKN",
+            "proj_pts": 5.154521427342735,
+            "proj_reb": 0.8797175553012055,
+            "proj_ast": 0.9774639503346728,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Ziaire Williams",
+            "team": "BKN",
+            "proj_pts": 8.972685447596612,
+            "proj_reb": 1.5639423205354765,
+            "proj_ast": 1.5639423205354765,
+            "status": "Questionable",
+            "injury": "Foot",
+            "market_line": null
+          }
+        ],
+        "factors": {
+          "teamA": {
+            "efg": 0.551011335857835,
+            "tov": 0.14594149888676644,
+            "orb": 0.2380334616250206,
+            "ftr": 0.24300909385913633,
+            "sos": 0.12609118927576074,
+            "rest": 267,
+            "is_b2b": 0,
+            "ml_influence": {
+              "roll_efg_pct_10": 0.000600795922830315,
+              "roll_tov_pct_10": -0.008703336362086915,
+              "roll_orb_pct_10": -0.004305415408654057,
+              "roll_ft_rate_10": -0.0014064735743963296,
+              "p_tov": -0.02001730523405854
+            }
+          },
+          "teamB": {
+            "efg": 0.518543216502516,
+            "tov": 0.16343091093443315,
+            "orb": 0.24259716544606674,
+            "ftr": 0.2931798691011724,
+            "sos": 5.017274364988298,
+            "rest": 267,
+            "is_b2b": 0
+          }
+        },
+        "margins": {
+          "1-5": 0.24711610262991296,
+          "6-10": 0.10666590920170935,
+          "11+": 0.18114371855382239
+        },
+        "formA": [
+          {
+            "date": "2026-02-24",
+            "opponent": "CHA",
+            "result": "L",
+            "score": "99-131",
+            "quarters": [
+              24,
+              24,
+              24,
+              24
+            ],
+            "halves": [
+              48,
+              48
+            ]
+          },
+          {
+            "date": "2026-02-26",
+            "opponent": "POR",
+            "result": "L",
+            "score": "112-121",
+            "quarters": [
+              28,
+              28,
+              28,
+              28
+            ],
+            "halves": [
+              56,
+              56
+            ]
+          },
+          {
+            "date": "2026-03-01",
+            "opponent": "MIL",
+            "result": "W",
+            "score": "120-97",
+            "quarters": [
+              30,
+              30,
+              30,
+              30
+            ],
+            "halves": [
+              60,
+              60
+            ]
+          },
+          {
+            "date": "2026-03-03",
+            "opponent": "OKC",
+            "result": "L",
+            "score": "108-116",
+            "quarters": [
+              27,
+              27,
+              27,
+              27
+            ],
+            "halves": [
+              54,
+              54
+            ]
+          },
+          {
+            "date": "2026-03-05",
+            "opponent": "PHX",
+            "result": "W",
+            "score": "105-103",
+            "quarters": [
+              26,
+              26,
+              26,
+              26
+            ],
+            "halves": [
+              52,
+              52
+            ]
+          },
+          {
+            "date": "2026-03-08",
+            "opponent": "SAC",
+            "result": "L",
+            "score": "110-126",
+            "quarters": [
+              27,
+              27,
+              27,
+              27
+            ],
+            "halves": [
+              54,
+              54
+            ]
+          },
+          {
+            "date": "2026-03-10",
+            "opponent": "GSW",
+            "result": "W",
+            "score": "130-124",
+            "quarters": [
+              32,
+              32,
+              32,
+              32
+            ],
+            "halves": [
+              64,
+              64
+            ]
+          },
+          {
+            "date": "2026-03-12",
+            "opponent": "LAL",
+            "result": "L",
+            "score": "130-142",
+            "quarters": [
+              32,
+              32,
+              32,
+              32
+            ],
+            "halves": [
+              64,
+              64
+            ]
+          },
+          {
+            "date": "2026-03-13",
+            "opponent": "LAC",
+            "result": "L",
+            "score": "108-119",
+            "quarters": [
+              27,
+              27,
+              27,
+              27
+            ],
+            "halves": [
+              54,
+              54
+            ]
+          },
+          {
+            "date": "2026-03-16",
+            "opponent": "MEM",
+            "result": "W",
+            "score": "132-107",
+            "quarters": [
+              33,
+              33,
+              33,
+              33
+            ],
+            "halves": [
+              66,
+              66
+            ]
+          }
+        ],
+        "formB": [
+          {
+            "date": "2026-02-27",
+            "opponent": "BOS",
+            "result": "L",
+            "score": "111-148",
+            "quarters": [
+              27,
+              27,
+              27,
+              27
+            ],
+            "halves": [
+              54,
+              54
+            ]
+          },
+          {
+            "date": "2026-03-01",
+            "opponent": "CLE",
+            "result": "L",
+            "score": "102-106",
+            "quarters": [
+              25,
+              25,
+              25,
+              25
+            ],
+            "halves": [
+              50,
+              50
+            ]
+          },
+          {
+            "date": "2026-03-03",
+            "opponent": "MIA",
+            "result": "L",
+            "score": "98-124",
+            "quarters": [
+              24,
+              24,
+              24,
+              24
+            ],
+            "halves": [
+              48,
+              48
+            ]
+          },
+          {
+            "date": "2026-03-05",
+            "opponent": "MIA",
+            "result": "L",
+            "score": "110-126",
+            "quarters": [
+              27,
+              27,
+              27,
+              27
+            ],
+            "halves": [
+              54,
+              54
+            ]
+          },
+          {
+            "date": "2026-03-07",
+            "opponent": "DET",
+            "result": "W",
+            "score": "107-105",
+            "quarters": [
+              26,
+              26,
+              26,
+              26
+            ],
+            "halves": [
+              52,
+              52
+            ]
+          },
+          {
+            "date": "2026-03-09",
+            "opponent": "MEM",
+            "result": "W",
+            "score": "126-115",
+            "quarters": [
+              31,
+              31,
+              31,
+              31
+            ],
+            "halves": [
+              62,
+              62
+            ]
+          },
+          {
+            "date": "2026-03-10",
+            "opponent": "DET",
+            "result": "L",
+            "score": "100-138",
+            "quarters": [
+              25,
+              25,
+              25,
+              25
+            ],
+            "halves": [
+              50,
+              50
+            ]
+          },
+          {
+            "date": "2026-03-12",
+            "opponent": "ATL",
+            "result": "L",
+            "score": "97-108",
+            "quarters": [
+              24,
+              24,
+              24,
+              24
+            ],
+            "halves": [
+              48,
+              48
+            ]
+          },
+          {
+            "date": "2026-03-14",
+            "opponent": "PHI",
+            "result": "L",
+            "score": "97-104",
+            "quarters": [
+              24,
+              24,
+              24,
+              24
+            ],
+            "halves": [
+              48,
+              48
+            ]
+          },
+          {
+            "date": "2026-03-16",
+            "opponent": "POR",
+            "result": "L",
+            "score": "95-114",
+            "quarters": [
+              23,
+              23,
+              23,
+              23
+            ],
+            "halves": [
+              46,
+              46
+            ]
+          }
+        ],
+        "shap_explanation": {
+          "adj_ortg_10": -0.013388402884748985,
+          "adj_drtg_10": 0.006421813984350138,
+          "adj_pace_10": -0.02177252046450505,
+          "net_rating": 0.008177149407556641,
+          "roll_efg_pct_10": 0.000600795922830315,
+          "roll_tov_pct_10": -0.008703336362086915,
+          "roll_orb_pct_10": -0.004305415408654057,
+          "roll_ft_rate_10": -0.0014064735743963296,
+          "sos_10": 0.0027843791285438613,
+          "is_b2b": 0.00057116329024268,
+          "p_pts": 0.009037877019314067,
+          "p_reb": 0.002955900701363383,
+          "p_ast": -0.002951429121061935,
+          "p_stl": -0.004705193908040428,
+          "p_blk": -0.0013916129971867264,
+          "p_tov": -0.02001730523405854,
+          "p_pf": -0.01655287634849003,
+          "p_pm": -0.005009143508615424,
+          "p_usage": 0.003035986566801654,
+          "p_eff": 0.0018292376661000987,
+          "opp_adj_ortg_10": 0.022301201342941147,
+          "opp_adj_drtg_10": 0.04338530833320164,
+          "opp_sos_10": -0.0003654428643379504,
+          "opp_is_b2b": -0.0014791100570315052
+        },
+        "match_id": "odds_77265458",
+        "time": "TBD"
+      },
+      "ml_prob_A": 0.5229924480054928,
+      "mc_win_A": 0.6202,
+      "shap_explanation": {
+        "adj_ortg_10": -0.013388402884748985,
+        "adj_drtg_10": 0.006421813984350138,
+        "adj_pace_10": -0.02177252046450505,
+        "net_rating": 0.008177149407556641,
+        "roll_efg_pct_10": 0.000600795922830315,
+        "roll_tov_pct_10": -0.008703336362086915,
+        "roll_orb_pct_10": -0.004305415408654057,
+        "roll_ft_rate_10": -0.0014064735743963296,
+        "sos_10": 0.0027843791285438613,
+        "is_b2b": 0.00057116329024268,
+        "p_pts": 0.009037877019314067,
+        "p_reb": 0.002955900701363383,
+        "p_ast": -0.002951429121061935,
+        "p_stl": -0.004705193908040428,
+        "p_blk": -0.0013916129971867264,
+        "p_tov": -0.02001730523405854,
+        "p_pf": -0.01655287634849003,
+        "p_pm": -0.005009143508615424,
+        "p_usage": 0.003035986566801654,
+        "p_eff": 0.0018292376661000987,
+        "opp_adj_ortg_10": 0.022301201342941147,
+        "opp_adj_drtg_10": 0.04338530833320164,
+        "opp_sos_10": -0.0003654428643379504,
+        "opp_is_b2b": -0.0014791100570315052
+      },
+      "is_b2b_home": 0,
+      "is_b2b_away": 0,
+      "rest_home": 267,
+      "rest_away": 267
+    },
+    {
+      "matchId": "odds_77265460",
+      "matchTime": 1796691600,
+      "gameStatus": "01:00 AM ET",
+      "homeTeam": "NOP",
+      "awayTeam": "GSW",
+      "homeName": "New Orleans Pelicans",
+      "awayName": "Golden State Warriors",
+      "is_odds_fallback": true,
+      "prediction": {
+        "main": {
+          "ptsA": 122.56816261258703,
+          "ptsB": 115.67627892460361,
+          "total": 238.24444153719065,
+          "spread": -6.891883687983423,
+          "win_prob_A": 59.22512055211254,
+          "ml_prob_A": 0.5264244915957017,
+          "mc_win_A": 0.5824,
+          "base_win_prob_A": 0.7085298657442484,
+          "market_prob_A": null,
+          "market": {
+            "ml": {
+              "home": null,
+              "away": null
+            },
+            "spread": {
+              "hdp": null,
+              "home": null,
+              "away": null
+            },
+            "total": {
+              "hdp": null,
+              "over": null,
+              "under": null
+            }
+          }
+        },
+        "advanced": {
+          "blowout_risk": 0.11853559847642359,
+          "recommended_bet": 0.0,
+          "market_edge": null,
+          "latent_strength_A": 4.366050665867785,
+          "latent_strength_B": -2.8732842108687136,
+          "form_state_A": 1,
+          "form_state_B": 2,
+          "entropy_A": 3.321928094887362
+        },
+        "halves": {
+          "h1_ptsA": 60.0417378692254,
+          "h1_ptsB": 58.18048289936992,
+          "h2_ptsA": 60.0417378692254,
+          "h2_ptsB": 58.18048289936992
+        },
+        "quarters": [
+          {
+            "q": 1,
+            "ptsA": 30.0208689346127,
+            "ptsB": 29.09024144968496
+          },
+          {
+            "q": 2,
+            "ptsA": 30.0208689346127,
+            "ptsB": 29.09024144968496
+          },
+          {
+            "q": 3,
+            "ptsA": 30.0208689346127,
+            "ptsB": 29.09024144968496
+          },
+          {
+            "q": 4,
+            "ptsA": 30.0208689346127,
+            "ptsB": 29.09024144968496
+          }
+        ],
+        "players": [
+          {
+            "player": "Bryce McGowens",
+            "team": "NOP",
+            "proj_pts": 8.7753953068033,
+            "proj_reb": 2.5620882865215417,
+            "proj_ast": 1.3795860004346763,
+            "status": "Questionable",
+            "injury": "Toe",
+            "market_line": null
+          },
+          {
+            "player": "DeAndre Jordan",
+            "team": "NOP",
+            "proj_pts": 4.088536449760628,
+            "proj_reb": 6.306678859129949,
+            "proj_ast": 0.7883348573912436,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Dejounte Murray",
+            "team": "NOP",
+            "proj_pts": 19.69477923970059,
+            "proj_reb": 5.4198021445648,
+            "proj_ast": 5.1734475016300365,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Derik Queen",
+            "team": "NOP",
+            "proj_pts": 7.578750492239214,
+            "proj_reb": 5.1241765730430835,
+            "proj_ast": 2.6606301436954474,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Herbert Jones",
+            "team": "NOP",
+            "proj_pts": 9.273997312871671,
+            "proj_reb": 3.9416742869562182,
+            "proj_ast": 3.1533394295649746,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Hunter Dickinson",
+            "team": "NOP",
+            "proj_pts": 1.9944080242734774,
+            "proj_reb": 0.0,
+            "proj_ast": 0.0,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Jeremiah Fears",
+            "team": "NOP",
+            "proj_pts": 13.462254163845973,
+            "proj_reb": 3.5475068582605966,
+            "proj_ast": 3.5475068582605966,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Jordan Hawkins",
+            "team": "NOP",
+            "proj_pts": 1.8946876230598035,
+            "proj_reb": 0.7883348573912436,
+            "proj_ast": 0.29562557152171637,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Jordan Poole",
+            "team": "NOP",
+            "proj_pts": 9.672878917726365,
+            "proj_reb": 3.0547975723910694,
+            "proj_ast": 2.4635464293476366,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Jose Alvarado",
+            "team": "NOP",
+            "proj_pts": 6.481826078888801,
+            "proj_reb": 2.857713858043258,
+            "proj_ast": 2.956255715217164,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Karlo Matkovi\u0107",
+            "team": "NOP",
+            "proj_pts": 7.778191294666562,
+            "proj_reb": 5.321260287390895,
+            "proj_ast": 1.3795860004346763,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Kevon Looney",
+            "team": "NOP",
+            "proj_pts": 3.191052838837564,
+            "proj_reb": 6.405220716303854,
+            "proj_ast": 1.2810441432607709,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Micah Peavy",
+            "team": "NOP",
+            "proj_pts": 1.0969244133504126,
+            "proj_reb": 0.4927092858695273,
+            "proj_ast": 0.1970837143478109,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Saddiq Bey",
+            "team": "NOP",
+            "proj_pts": 19.64491903909375,
+            "proj_reb": 5.222718430216989,
+            "proj_ast": 2.7591720008693525,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Trey Alexander",
+            "team": "NOP",
+            "proj_pts": 2.7921712339828684,
+            "proj_reb": 0.7883348573912436,
+            "proj_ast": 0.9854185717390546,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Trey Murphy III",
+            "team": "NOP",
+            "proj_pts": 20.243241446375798,
+            "proj_reb": 4.927092858695273,
+            "proj_ast": 4.828551001521368,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Yves Missi",
+            "team": "NOP",
+            "proj_pts": 5.085740461897367,
+            "proj_reb": 5.518344001738705,
+            "proj_ast": 0.9854185717390546,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Zion Williamson",
+            "team": "NOP",
+            "proj_pts": 20.243241446375798,
+            "proj_reb": 5.025634715869178,
+            "proj_ast": 2.0693790006520145,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Al Horford",
+            "team": "GSW",
+            "proj_pts": 10.043368302946066,
+            "proj_reb": 5.1241765730430835,
+            "proj_ast": 3.3504231439127854,
+            "status": "Out",
+            "injury": "Calf",
+            "market_line": null
+          },
+          {
+            "player": "Brandin Podziemski",
+            "team": "GSW",
+            "proj_pts": 16.8345982982715,
+            "proj_reb": 6.5037625734777595,
+            "proj_ast": 4.33584171565184,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Buddy Hield",
+            "team": "GSW",
+            "proj_pts": 10.043368302946066,
+            "proj_reb": 2.365004572173731,
+            "proj_ast": 1.7737534291302983,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "De'Anthony Melton",
+            "team": "GSW",
+            "proj_pts": 17.599807311829295,
+            "proj_reb": 3.8431324297823126,
+            "proj_ast": 2.956255715217164,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Draymond Green",
+            "team": "GSW",
+            "proj_pts": 8.41729914913575,
+            "proj_reb": 5.4198021445648,
+            "proj_ast": 6.306678859129949,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Gary Payton II",
+            "team": "GSW",
+            "proj_pts": 12.243344216924728,
+            "proj_reb": 5.025634715869178,
+            "proj_ast": 1.9708371434781091,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Gui Santos",
+            "team": "GSW",
+            "proj_pts": 15.208529144461185,
+            "proj_reb": 6.011053287608233,
+            "proj_ast": 4.33584171565184,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Jimmy Butler III",
+            "team": "GSW",
+            "proj_pts": 20.08673660589213,
+            "proj_reb": 5.321260287390895,
+            "proj_ast": 4.730009144347462,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Jonathan Kuminga",
+            "team": "GSW",
+            "proj_pts": 7.747741262272679,
+            "proj_reb": 4.532925429999651,
+            "proj_ast": 1.8722952863042035,
+            "status": "Out",
+            "injury": "Knee",
+            "market_line": null
+          },
+          {
+            "player": "Kristaps Porzi\u0146\u0123is",
+            "team": "GSW",
+            "proj_pts": 14.825924637682286,
+            "proj_reb": 3.448965001086691,
+            "proj_ast": 2.0693790006520145,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "LJ Cryer",
+            "team": "GSW",
+            "proj_pts": 6.69557886863071,
+            "proj_reb": 1.6423642862317576,
+            "proj_ast": 0.5474547620772525,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Malevy Leons",
+            "team": "GSW",
+            "proj_pts": 3.2521383076206307,
+            "proj_reb": 2.365004572173731,
+            "proj_ast": 0.7883348573912436,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Moses Moody",
+            "team": "GSW",
+            "proj_pts": 15.017226891071735,
+            "proj_reb": 3.9416742869562182,
+            "proj_ast": 2.4635464293476366,
+            "status": "Out",
+            "injury": "Wrist",
+            "market_line": null
+          },
+          {
+            "player": "Nate Williams",
+            "team": "GSW",
+            "proj_pts": 5.61950369331506,
+            "proj_reb": 1.6013051790759636,
+            "proj_ast": 0.739063928804291,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Omer Yurtseven",
+            "team": "GSW",
+            "proj_pts": 0.9565112669472443,
+            "proj_reb": 1.9708371434781091,
+            "proj_ast": 0.4927092858695273,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Pat Spencer",
+            "team": "GSW",
+            "proj_pts": 8.130345769051576,
+            "proj_reb": 2.365004572173731,
+            "proj_ast": 4.040216144130123,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Quinten Post",
+            "team": "GSW",
+            "proj_pts": 8.512950275830475,
+            "proj_reb": 5.222718430216989,
+            "proj_ast": 1.6752115719563927,
+            "status": "Questionable",
+            "injury": "Foot",
+            "market_line": null
+          },
+          {
+            "player": "Seth Curry",
+            "team": "GSW",
+            "proj_pts": 6.456451051893899,
+            "proj_reb": 1.478127857608582,
+            "proj_ast": 1.7244825005433455,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Stephen Curry",
+            "team": "GSW",
+            "proj_pts": 21.80845688639717,
+            "proj_reb": 2.6606301436954474,
+            "proj_ast": 5.321260287390895,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Trayce Jackson-Davis",
+            "team": "GSW",
+            "proj_pts": 2.4869292940628354,
+            "proj_reb": 0.9854185717390546,
+            "proj_ast": 0.4927092858695273,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Will Richard",
+            "team": "GSW",
+            "proj_pts": 6.599927741935986,
+            "proj_reb": 3.2518812867388798,
+            "proj_ast": 1.478127857608582,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          }
+        ],
+        "factors": {
+          "teamA": {
+            "efg": 0.5433758776892872,
+            "tov": 0.12901185455829864,
+            "orb": 0.3013053082330207,
+            "ftr": 0.3385713458548311,
+            "sos": -4.924666327714091,
+            "rest": 267,
+            "is_b2b": 0,
+            "ml_influence": {
+              "roll_efg_pct_10": 0.004174227342875767,
+              "roll_tov_pct_10": 0.004326012922357165,
+              "roll_orb_pct_10": 0.014183797449316842,
+              "roll_ft_rate_10": -0.004021021320987757,
+              "p_tov": -0.025704472651958667
+            }
+          },
+          "teamB": {
+            "efg": 0.5309610017743458,
+            "tov": 0.12095294231821625,
+            "orb": 0.2981287556929685,
+            "ftr": 0.19842393388600962,
+            "sos": -1.1071306320688743,
+            "rest": 267,
+            "is_b2b": 0
+          }
+        },
+        "margins": {
+          "1-5": 0.2193875873629891,
+          "6-10": 0.09379258323290635,
+          "11+": 0.1507785559577233
+        },
+        "formA": [
+          {
+            "date": "2026-02-26",
+            "opponent": "UTA",
+            "result": "W",
+            "score": "129-118",
+            "quarters": [
+              32,
+              32,
+              32,
+              32
+            ],
+            "halves": [
+              64,
+              64
+            ]
+          },
+          {
+            "date": "2026-02-28",
+            "opponent": "UTA",
+            "result": "W",
+            "score": "115-105",
+            "quarters": [
+              28,
+              28,
+              28,
+              28
+            ],
+            "halves": [
+              56,
+              56
+            ]
+          },
+          {
+            "date": "2026-03-01",
+            "opponent": "LAC",
+            "result": "L",
+            "score": "117-137",
+            "quarters": [
+              29,
+              29,
+              29,
+              29
+            ],
+            "halves": [
+              58,
+              58
+            ]
+          },
+          {
+            "date": "2026-03-03",
+            "opponent": "LAL",
+            "result": "L",
+            "score": "101-110",
+            "quarters": [
+              25,
+              25,
+              25,
+              25
+            ],
+            "halves": [
+              50,
+              50
+            ]
+          },
+          {
+            "date": "2026-03-05",
+            "opponent": "SAC",
+            "result": "W",
+            "score": "133-123",
+            "quarters": [
+              33,
+              33,
+              33,
+              33
+            ],
+            "halves": [
+              66,
+              66
+            ]
+          },
+          {
+            "date": "2026-03-06",
+            "opponent": "PHX",
+            "result": "L",
+            "score": "116-118",
+            "quarters": [
+              29,
+              29,
+              29,
+              29
+            ],
+            "halves": [
+              58,
+              58
+            ]
+          },
+          {
+            "date": "2026-03-08",
+            "opponent": "WAS",
+            "result": "W",
+            "score": "138-118",
+            "quarters": [
+              34,
+              34,
+              34,
+              34
+            ],
+            "halves": [
+              68,
+              68
+            ]
+          },
+          {
+            "date": "2026-03-11",
+            "opponent": "TOR",
+            "result": "W",
+            "score": "122-111",
+            "quarters": [
+              30,
+              30,
+              30,
+              30
+            ],
+            "halves": [
+              60,
+              60
+            ]
+          },
+          {
+            "date": "2026-03-13",
+            "opponent": "HOU",
+            "result": "L",
+            "score": "105-107",
+            "quarters": [
+              26,
+              26,
+              26,
+              26
+            ],
+            "halves": [
+              52,
+              52
+            ]
+          },
+          {
+            "date": "2026-03-16",
+            "opponent": "DAL",
+            "result": "W",
+            "score": "129-111",
+            "quarters": [
+              32,
+              32,
+              32,
+              32
+            ],
+            "halves": [
+              64,
+              64
+            ]
+          }
+        ],
+        "formB": [
+          {
+            "date": "2026-02-25",
+            "opponent": "MEM",
+            "result": "W",
+            "score": "133-112",
+            "quarters": [
+              33,
+              33,
+              33,
+              33
+            ],
+            "halves": [
+              66,
+              66
+            ]
+          },
+          {
+            "date": "2026-02-28",
+            "opponent": "LAL",
+            "result": "L",
+            "score": "101-129",
+            "quarters": [
+              25,
+              25,
+              25,
+              25
+            ],
+            "halves": [
+              50,
+              50
+            ]
+          },
+          {
+            "date": "2026-03-02",
+            "opponent": "LAC",
+            "result": "L",
+            "score": "101-114",
+            "quarters": [
+              25,
+              25,
+              25,
+              25
+            ],
+            "halves": [
+              50,
+              50
+            ]
+          },
+          {
+            "date": "2026-03-05",
+            "opponent": "HOU",
+            "result": "W",
+            "score": "115-113",
+            "quarters": [
+              28,
+              28,
+              28,
+              28
+            ],
+            "halves": [
+              56,
+              56
+            ]
+          },
+          {
+            "date": "2026-03-07",
+            "opponent": "OKC",
+            "result": "L",
+            "score": "97-104",
+            "quarters": [
+              24,
+              24,
+              24,
+              24
+            ],
+            "halves": [
+              48,
+              48
+            ]
+          },
+          {
+            "date": "2026-03-09",
+            "opponent": "UTA",
+            "result": "L",
+            "score": "116-119",
+            "quarters": [
+              29,
+              29,
+              29,
+              29
+            ],
+            "halves": [
+              58,
+              58
+            ]
+          },
+          {
+            "date": "2026-03-10",
+            "opponent": "CHI",
+            "result": "L",
+            "score": "124-130",
+            "quarters": [
+              31,
+              31,
+              31,
+              31
+            ],
+            "halves": [
+              62,
+              62
+            ]
+          },
+          {
+            "date": "2026-03-13",
+            "opponent": "MIN",
+            "result": "L",
+            "score": "117-127",
+            "quarters": [
+              29,
+              29,
+              29,
+              29
+            ],
+            "halves": [
+              58,
+              58
+            ]
+          },
+          {
+            "date": "2026-03-15",
+            "opponent": "NYK",
+            "result": "L",
+            "score": "107-110",
+            "quarters": [
+              26,
+              26,
+              26,
+              26
+            ],
+            "halves": [
+              52,
+              52
+            ]
+          },
+          {
+            "date": "2026-03-16",
+            "opponent": "WAS",
+            "result": "W",
+            "score": "125-117",
+            "quarters": [
+              31,
+              31,
+              31,
+              31
+            ],
+            "halves": [
+              62,
+              62
+            ]
+          }
+        ],
+        "shap_explanation": {
+          "adj_ortg_10": 0.01622444474305226,
+          "adj_drtg_10": 0.004622431071259569,
+          "adj_pace_10": -0.020402935969900966,
+          "net_rating": 0.001469184308483591,
+          "roll_efg_pct_10": 0.004174227342875767,
+          "roll_tov_pct_10": 0.004326012922357165,
+          "roll_orb_pct_10": 0.014183797449316842,
+          "roll_ft_rate_10": -0.004021021320987757,
+          "sos_10": 0.0019848396223398623,
+          "is_b2b": -3.855865732731445e-05,
+          "p_pts": 0.010228985270290708,
+          "p_reb": -0.014575513391024586,
+          "p_ast": -0.007218261110869761,
+          "p_stl": 0.006631443111385451,
+          "p_blk": -0.004701671571979347,
+          "p_tov": -0.025704472651958667,
+          "p_pf": -0.021443693840134018,
+          "p_pm": -0.006992425166711911,
+          "p_usage": 0.021853426418683597,
+          "p_eff": 0.004959097416983766,
+          "opp_adj_ortg_10": -0.019556808915635705,
+          "opp_adj_drtg_10": 0.03462013113852912,
+          "opp_sos_10": 0.0032612335919903757,
+          "opp_is_b2b": -0.0013992963822732918
+        },
+        "match_id": "odds_77265460",
+        "time": "TBD"
+      },
+      "ml_prob_A": 0.5264244915957017,
+      "mc_win_A": 0.5824,
+      "shap_explanation": {
+        "adj_ortg_10": 0.01622444474305226,
+        "adj_drtg_10": 0.004622431071259569,
+        "adj_pace_10": -0.020402935969900966,
+        "net_rating": 0.001469184308483591,
+        "roll_efg_pct_10": 0.004174227342875767,
+        "roll_tov_pct_10": 0.004326012922357165,
+        "roll_orb_pct_10": 0.014183797449316842,
+        "roll_ft_rate_10": -0.004021021320987757,
+        "sos_10": 0.0019848396223398623,
+        "is_b2b": -3.855865732731445e-05,
+        "p_pts": 0.010228985270290708,
+        "p_reb": -0.014575513391024586,
+        "p_ast": -0.007218261110869761,
+        "p_stl": 0.006631443111385451,
+        "p_blk": -0.004701671571979347,
+        "p_tov": -0.025704472651958667,
+        "p_pf": -0.021443693840134018,
+        "p_pm": -0.006992425166711911,
+        "p_usage": 0.021853426418683597,
+        "p_eff": 0.004959097416983766,
+        "opp_adj_ortg_10": -0.019556808915635705,
+        "opp_adj_drtg_10": 0.03462013113852912,
+        "opp_sos_10": 0.0032612335919903757,
+        "opp_is_b2b": -0.0013992963822732918
+      },
+      "is_b2b_home": 0,
+      "is_b2b_away": 0,
+      "rest_home": 267,
+      "rest_away": 267
     }
   ]
 };
