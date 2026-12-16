@@ -42,7 +42,7 @@ const analyticsData = {
       "adj_pace_10": 102.80957461363694,
       "sos_10": -9.250098758164969,
       "latent_strength": 11.188497712009733,
-      "form_state": 1,
+      "form_state": 0,
       "shooting_entropy": 3.321928094887362,
       "factors": {
         "efg": 0.5626566017838438,
@@ -230,7 +230,7 @@ const analyticsData = {
       "adj_pace_10": 100.58998487004719,
       "sos_10": 5.017274364988298,
       "latent_strength": -13.547446377571957,
-      "form_state": 2,
+      "form_state": 0,
       "shooting_entropy": 3.321928094887362,
       "factors": {
         "efg": 0.518543216502516,
@@ -418,7 +418,7 @@ const analyticsData = {
       "adj_pace_10": 96.89706179312411,
       "sos_10": -1.1461543075564808,
       "latent_strength": 7.091850752870968,
-      "form_state": 1,
+      "form_state": 0,
       "shooting_entropy": 3.321928094887362,
       "factors": {
         "efg": 0.5555151899161151,
@@ -794,7 +794,7 @@ const analyticsData = {
       "adj_pace_10": 105.33777974184207,
       "sos_10": 0.12609118927576074,
       "latent_strength": -2.9535234490350355,
-      "form_state": 1,
+      "form_state": 0,
       "shooting_entropy": 3.321928094887362,
       "factors": {
         "efg": 0.551011335857835,
@@ -1358,7 +1358,7 @@ const analyticsData = {
       "adj_pace_10": 104.27036480840103,
       "sos_10": 3.453082192613934,
       "latent_strength": 5.837411202872655,
-      "form_state": 1,
+      "form_state": 0,
       "shooting_entropy": 3.321928094887362,
       "factors": {
         "efg": 0.568796185515523,
@@ -1546,7 +1546,7 @@ const analyticsData = {
       "adj_pace_10": 100.27439512645745,
       "sos_10": -1.4079026901994962,
       "latent_strength": 7.5024314190974115,
-      "form_state": 1,
+      "form_state": 2,
       "shooting_entropy": 3.321928094887362,
       "factors": {
         "efg": 0.5496121611539099,
@@ -1734,7 +1734,7 @@ const analyticsData = {
       "adj_pace_10": 100.78352333158567,
       "sos_10": -1.1071306320688743,
       "latent_strength": -2.8732842108687136,
-      "form_state": 0,
+      "form_state": 2,
       "shooting_entropy": 3.321928094887362,
       "factors": {
         "efg": 0.5309610017743458,
@@ -1922,7 +1922,7 @@ const analyticsData = {
       "adj_pace_10": 99.45042623199583,
       "sos_10": 1.6334978935257922,
       "latent_strength": -3.0522040387036955,
-      "form_state": 2,
+      "form_state": 0,
       "shooting_entropy": 3.321928094887362,
       "factors": {
         "efg": 0.5268050399579487,
@@ -2110,7 +2110,7 @@ const analyticsData = {
       "adj_pace_10": 101.4125420235909,
       "sos_10": 1.1798270763639958,
       "latent_strength": -13.733185111787689,
-      "form_state": 1,
+      "form_state": 2,
       "shooting_entropy": 3.321928094887362,
       "factors": {
         "efg": 0.5337413513020539,
@@ -2298,7 +2298,7 @@ const analyticsData = {
       "adj_pace_10": 101.63788230594464,
       "sos_10": -0.24137154569838107,
       "latent_strength": 4.390603830960883,
-      "form_state": 2,
+      "form_state": 0,
       "shooting_entropy": 3.321928094887362,
       "factors": {
         "efg": 0.5780380005774381,
@@ -2486,7 +2486,7 @@ const analyticsData = {
       "adj_pace_10": 101.75295922902154,
       "sos_10": -2.7034910652100628,
       "latent_strength": 6.870047814537148,
-      "form_state": 2,
+      "form_state": 0,
       "shooting_entropy": 3.321928094887362,
       "factors": {
         "efg": 0.5780753275432202,
@@ -2862,7 +2862,7 @@ const analyticsData = {
       "adj_pace_10": 104.84507366916053,
       "sos_10": -2.2285996537857087,
       "latent_strength": 3.346266748432738,
-      "form_state": 2,
+      "form_state": 1,
       "shooting_entropy": 3.321928094887362,
       "factors": {
         "efg": 0.5384286060508854,
@@ -3238,7 +3238,7 @@ const analyticsData = {
       "adj_pace_10": 100.97059265650229,
       "sos_10": 2.600767743972654,
       "latent_strength": -1.9556884864469732,
-      "form_state": 2,
+      "form_state": 0,
       "shooting_entropy": 3.321928094887362,
       "factors": {
         "efg": 0.5609039891841255,
@@ -3426,7 +3426,7 @@ const analyticsData = {
       "adj_pace_10": 103.81094708688204,
       "sos_10": -4.924666327714091,
       "latent_strength": 4.366050665867785,
-      "form_state": 2,
+      "form_state": 1,
       "shooting_entropy": 3.321928094887362,
       "factors": {
         "efg": 0.5433758776892872,
@@ -3802,7 +3802,7 @@ const analyticsData = {
       "adj_pace_10": 102.50780784637571,
       "sos_10": 1.824814286493281,
       "latent_strength": 6.1475816204586655,
-      "form_state": 2,
+      "form_state": 1,
       "shooting_entropy": 3.321928094887362,
       "factors": {
         "efg": 0.5213843052463358,
@@ -4366,7 +4366,7 @@ const analyticsData = {
       "adj_pace_10": 98.60013696029976,
       "sos_10": -3.7340221396635775,
       "latent_strength": -1.164924748401413,
-      "form_state": 1,
+      "form_state": 0,
       "shooting_entropy": 3.321928094887362,
       "factors": {
         "efg": 0.5551261814109806,
@@ -4930,7 +4930,7 @@ const analyticsData = {
       "adj_pace_10": 101.60993442865419,
       "sos_10": 3.510138994177261,
       "latent_strength": 11.701044463567804,
-      "form_state": 2,
+      "form_state": 0,
       "shooting_entropy": 3.321928094887362,
       "factors": {
         "efg": 0.5857406442859878,
@@ -5306,7 +5306,7 @@ const analyticsData = {
       "adj_pace_10": 101.19152333158567,
       "sos_10": -1.5756467840982442,
       "latent_strength": -6.1037482940050465,
-      "form_state": 0,
+      "form_state": 2,
       "shooting_entropy": 3.321928094887362,
       "factors": {
         "efg": 0.5266638323672715,
@@ -22849,881 +22849,6 @@ const analyticsData = {
   ],
   "upcoming_matches": [
     {
-      "matchId": "odds_73719910",
-      "matchTime": 1797393600,
-      "gameStatus": "04:00 AM ET",
-      "homeTeam": "POR",
-      "awayTeam": "DEN",
-      "homeName": "Portland Trail Blazers",
-      "awayName": "Denver Nuggets",
-      "is_odds_fallback": true,
-      "prediction": {
-        "main": {
-          "ptsA": 118.58432133200044,
-          "ptsB": 118.12880662184017,
-          "total": 236.71312795384063,
-          "spread": -0.4555147101602728,
-          "win_prob_A": 51.242752697340165,
-          "ml_prob_A": 0.5293985210807411,
-          "mc_win_A": 0.466,
-          "base_win_prob_A": 0.5150942214434369,
-          "market_prob_A": null,
-          "market": {
-            "ml": {
-              "home": null,
-              "away": null
-            },
-            "spread": {
-              "hdp": null,
-              "home": null,
-              "away": null
-            },
-            "total": {
-              "hdp": null,
-              "over": null,
-              "under": null
-            }
-          }
-        },
-        "advanced": {
-          "blowout_risk": 0.11853559847642359,
-          "recommended_bet": 0.0,
-          "market_edge": null,
-          "latent_strength_A": 1.2594966904526308,
-          "latent_strength_B": 5.837411202872655,
-          "form_state_A": 2,
-          "form_state_B": 1,
-          "entropy_A": 3.321928094887362
-        },
-        "halves": {
-          "h1_ptsA": 58.500852489900446,
-          "h1_ptsB": 58.95571148701986,
-          "h2_ptsA": 58.500852489900446,
-          "h2_ptsB": 58.95571148701986
-        },
-        "quarters": [
-          {
-            "q": 1,
-            "ptsA": 29.250426244950223,
-            "ptsB": 29.47785574350993
-          },
-          {
-            "q": 2,
-            "ptsA": 29.250426244950223,
-            "ptsB": 29.47785574350993
-          },
-          {
-            "q": 3,
-            "ptsA": 29.250426244950223,
-            "ptsB": 29.47785574350993
-          },
-          {
-            "q": 4,
-            "ptsA": 29.250426244950223,
-            "ptsB": 29.47785574350993
-          }
-        ],
-        "players": [
-          {
-            "player": "Blake Wesley",
-            "team": "POR",
-            "proj_pts": 4.7128212659134645,
-            "proj_reb": 0.4021984347911489,
-            "proj_ast": 1.5082441304668084,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Caleb Love",
-            "team": "POR",
-            "proj_pts": 11.531371182554222,
-            "proj_reb": 2.0109921739557444,
-            "proj_ast": 3.117037869631404,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Deni Avdija",
-            "team": "POR",
-            "proj_pts": 16.34446524135946,
-            "proj_reb": 5.530228478378297,
-            "proj_ast": 6.435174956658383,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Donovan Clingan",
-            "team": "POR",
-            "proj_pts": 12.433826318580206,
-            "proj_reb": 12.468151478525616,
-            "proj_ast": 2.8153890435380418,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Duop Reath",
-            "team": "POR",
-            "proj_pts": 1.905183064943741,
-            "proj_reb": 1.910442565257957,
-            "proj_ast": 0.4021984347911489,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Javonte Cooke",
-            "team": "POR",
-            "proj_pts": 0.601636757350655,
-            "proj_reb": 0.904946478280085,
-            "proj_ast": 0.0,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Jayson Kent",
-            "team": "POR",
-            "proj_pts": 2.005455857835517,
-            "proj_reb": 1.0054960869778722,
-            "proj_ast": 0.0,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Jerami Grant",
-            "team": "POR",
-            "proj_pts": 18.951557856545634,
-            "proj_reb": 3.318137087026978,
-            "proj_ast": 2.212091391351319,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Jrue Holiday",
-            "team": "POR",
-            "proj_pts": 17.948829927627873,
-            "proj_reb": 4.6252820000982116,
-            "proj_ast": 5.932426913169446,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Kris Murray",
-            "team": "POR",
-            "proj_pts": 5.214185230372344,
-            "proj_reb": 3.0164882609336168,
-            "proj_ast": 0.8043968695822978,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Matisse Thybulle",
-            "team": "POR",
-            "proj_pts": 4.111184508562809,
-            "proj_reb": 1.7093433478623827,
-            "proj_ast": 1.1060456956756595,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Rayan Rupert",
-            "team": "POR",
-            "proj_pts": 3.6098205441039304,
-            "proj_reb": 2.212091391351319,
-            "proj_ast": 0.7038472608845104,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Robert Williams III",
-            "team": "POR",
-            "proj_pts": 8.222369017125619,
-            "proj_reb": 8.144518304520764,
-            "proj_ast": 0.7038472608845104,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Scoot Henderson",
-            "team": "POR",
-            "proj_pts": 14.038191004848617,
-            "proj_reb": 2.413190608746893,
-            "proj_ast": 3.2175874783291913,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Shaedon Sharpe",
-            "team": "POR",
-            "proj_pts": 20.7564681285976,
-            "proj_reb": 4.122533956609276,
-            "proj_ast": 2.5137402174446803,
-            "status": "Out",
-            "injury": "Calf",
-            "market_line": null
-          },
-          {
-            "player": "Sidy Cissoko",
-            "team": "POR",
-            "proj_pts": 3.4092749583203785,
-            "proj_reb": 1.6087937391645957,
-            "proj_ast": 1.2065953043734465,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Toumani Camara",
-            "team": "POR",
-            "proj_pts": 11.030007218095342,
-            "proj_reb": 5.3291292609827225,
-            "proj_ast": 2.6142898261424676,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "V\u00edt Krej\u010d\u00ed",
-            "team": "POR",
-            "proj_pts": 6.417458745073654,
-            "proj_reb": 3.61978591312034,
-            "proj_ast": 1.910442565257957,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Yang Hansen",
-            "team": "POR",
-            "proj_pts": 1.905183064943741,
-            "proj_reb": 0.8043968695822978,
-            "proj_ast": 0.10054960869778723,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Aaron Gordon",
-            "team": "DEN",
-            "proj_pts": 13.40174144770608,
-            "proj_reb": 5.831877304471658,
-            "proj_ast": 3.820885130515914,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Bruce Brown",
-            "team": "DEN",
-            "proj_pts": 6.889627645651717,
-            "proj_reb": 3.0164882609336168,
-            "proj_ast": 1.7093433478623827,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Cameron Johnson",
-            "team": "DEN",
-            "proj_pts": 10.476009159826583,
-            "proj_reb": 3.9214347392137014,
-            "proj_ast": 2.413190608746893,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Christian Braun",
-            "team": "DEN",
-            "proj_pts": 13.118606065008064,
-            "proj_reb": 5.731327695773872,
-            "proj_ast": 2.915938652235829,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Curtis Jones",
-            "team": "DEN",
-            "proj_pts": 1.4156769134900788,
-            "proj_reb": 0.8379134058148935,
-            "proj_ast": 0.5027480434889361,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "DaRon Holmes II",
-            "team": "DEN",
-            "proj_pts": 3.963895357772221,
-            "proj_reb": 1.4076945217690209,
-            "proj_ast": 0.30164882609336163,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "David Roddy",
-            "team": "DEN",
-            "proj_pts": 0.9437846089933859,
-            "proj_reb": 2.0109921739557444,
-            "proj_ast": 1.0054960869778722,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Hunter Tyson",
-            "team": "DEN",
-            "proj_pts": 3.208867670577512,
-            "proj_reb": 2.212091391351319,
-            "proj_ast": 1.4076945217690209,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Jalen Pickett",
-            "team": "DEN",
-            "proj_pts": 3.0201107487788352,
-            "proj_reb": 0.904946478280085,
-            "proj_ast": 0.7038472608845104,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Jamal Murray",
-            "team": "DEN",
-            "proj_pts": 24.160885990230682,
-            "proj_reb": 4.424182782702638,
-            "proj_ast": 5.530228478378297,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Jonas Valan\u010di\u016bnas",
-            "team": "DEN",
-            "proj_pts": 5.190815349463622,
-            "proj_reb": 3.61978591312034,
-            "proj_ast": 0.8043968695822978,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Julian Strawther",
-            "team": "DEN",
-            "proj_pts": 6.606492262953701,
-            "proj_reb": 1.5082441304668084,
-            "proj_ast": 0.7038472608845104,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "KJ Simpson",
-            "team": "DEN",
-            "proj_pts": 5.190815349463622,
-            "proj_reb": 2.0109921739557444,
-            "proj_ast": 2.5137402174446803,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Nikola Joki\u0107",
-            "team": "DEN",
-            "proj_pts": 24.255264451130017,
-            "proj_reb": 13.171998739410125,
-            "proj_ast": 11.261556174152167,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Peyton Watson",
-            "team": "DEN",
-            "proj_pts": 18.309421414471686,
-            "proj_reb": 4.424182782702638,
-            "proj_ast": 2.413190608746893,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Spencer Jones",
-            "team": "DEN",
-            "proj_pts": 5.3795722712623,
-            "proj_reb": 4.122533956609276,
-            "proj_ast": 0.7038472608845104,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Tim Hardaway Jr.",
-            "team": "DEN",
-            "proj_pts": 12.457956838712693,
-            "proj_reb": 2.6142898261424676,
-            "proj_ast": 1.5082441304668084,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Tyus Jones",
-            "team": "DEN",
-            "proj_pts": 3.0201107487788352,
-            "proj_reb": 1.0054960869778722,
-            "proj_ast": 2.212091391351319,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Zeke Nnaji",
-            "team": "DEN",
-            "proj_pts": 1.4156769134900788,
-            "proj_reb": 1.910442565257957,
-            "proj_ast": 0.30164882609336163,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          }
-        ],
-        "factors": {
-          "teamA": {
-            "efg": 0.5278167610573037,
-            "tov": 0.1490926400947112,
-            "orb": 0.2949927047272585,
-            "ftr": 0.2759079614473887,
-            "sos": -2.63007257569559,
-            "rest": 275,
-            "is_b2b": 0,
-            "ml_influence": {
-              "roll_efg_pct_10": -0.0036815938740357977,
-              "roll_tov_pct_10": -0.017998941528085694,
-              "roll_orb_pct_10": 0.012334482426812201,
-              "roll_ft_rate_10": -0.0033312825512585675,
-              "p_tov": -0.022524580264095703
-            }
-          },
-          "teamB": {
-            "efg": 0.568796185515523,
-            "tov": 0.12154140010866335,
-            "orb": 0.21350215174165066,
-            "ftr": 0.3351645557303077,
-            "sos": 3.453082192613934,
-            "rest": 274,
-            "is_b2b": 0
-          }
-        },
-        "margins": {
-          "1-5": 0.16594001608622885,
-          "6-10": 0.0699921735345409,
-          "11+": 0.1045849291440631
-        },
-        "formA": [
-          {
-            "date": "2026-02-26",
-            "opponent": "CHI",
-            "result": "W",
-            "score": "121-112",
-            "quarters": [
-              30,
-              30,
-              30,
-              30
-            ],
-            "halves": [
-              60,
-              60
-            ]
-          },
-          {
-            "date": "2026-02-28",
-            "opponent": "CHA",
-            "result": "L",
-            "score": "93-109",
-            "quarters": [
-              23,
-              23,
-              23,
-              23
-            ],
-            "halves": [
-              46,
-              46
-            ]
-          },
-          {
-            "date": "2026-03-01",
-            "opponent": "ATL",
-            "result": "L",
-            "score": "101-135",
-            "quarters": [
-              25,
-              25,
-              25,
-              25
-            ],
-            "halves": [
-              50,
-              50
-            ]
-          },
-          {
-            "date": "2026-03-04",
-            "opponent": "MEM",
-            "result": "W",
-            "score": "122-114",
-            "quarters": [
-              30,
-              30,
-              30,
-              30
-            ],
-            "halves": [
-              60,
-              60
-            ]
-          },
-          {
-            "date": "2026-03-06",
-            "opponent": "HOU",
-            "result": "L",
-            "score": "99-106",
-            "quarters": [
-              24,
-              24,
-              24,
-              24
-            ],
-            "halves": [
-              48,
-              48
-            ]
-          },
-          {
-            "date": "2026-03-08",
-            "opponent": "IND",
-            "result": "W",
-            "score": "131-111",
-            "quarters": [
-              32,
-              32,
-              32,
-              32
-            ],
-            "halves": [
-              64,
-              64
-            ]
-          },
-          {
-            "date": "2026-03-10",
-            "opponent": "CHA",
-            "result": "L",
-            "score": "101-103",
-            "quarters": [
-              25,
-              25,
-              25,
-              25
-            ],
-            "halves": [
-              50,
-              50
-            ]
-          },
-          {
-            "date": "2026-03-13",
-            "opponent": "UTA",
-            "result": "W",
-            "score": "124-114",
-            "quarters": [
-              31,
-              31,
-              31,
-              31
-            ],
-            "halves": [
-              62,
-              62
-            ]
-          },
-          {
-            "date": "2026-03-15",
-            "opponent": "PHI",
-            "result": "L",
-            "score": "103-109",
-            "quarters": [
-              25,
-              25,
-              25,
-              25
-            ],
-            "halves": [
-              50,
-              50
-            ]
-          },
-          {
-            "date": "2026-03-16",
-            "opponent": "BKN",
-            "result": "W",
-            "score": "114-95",
-            "quarters": [
-              28,
-              28,
-              28,
-              28
-            ],
-            "halves": [
-              56,
-              56
-            ]
-          }
-        ],
-        "formB": [
-          {
-            "date": "2026-02-27",
-            "opponent": "OKC",
-            "result": "L",
-            "score": "121-127",
-            "quarters": [
-              30,
-              30,
-              30,
-              30
-            ],
-            "halves": [
-              60,
-              60
-            ]
-          },
-          {
-            "date": "2026-03-01",
-            "opponent": "MIN",
-            "result": "L",
-            "score": "108-117",
-            "quarters": [
-              27,
-              27,
-              27,
-              27
-            ],
-            "halves": [
-              54,
-              54
-            ]
-          },
-          {
-            "date": "2026-03-02",
-            "opponent": "UTA",
-            "result": "W",
-            "score": "128-125",
-            "quarters": [
-              32,
-              32,
-              32,
-              32
-            ],
-            "halves": [
-              64,
-              64
-            ]
-          },
-          {
-            "date": "2026-03-05",
-            "opponent": "LAL",
-            "result": "W",
-            "score": "120-113",
-            "quarters": [
-              30,
-              30,
-              30,
-              30
-            ],
-            "halves": [
-              60,
-              60
-            ]
-          },
-          {
-            "date": "2026-03-06",
-            "opponent": "NYK",
-            "result": "L",
-            "score": "103-142",
-            "quarters": [
-              25,
-              25,
-              25,
-              25
-            ],
-            "halves": [
-              50,
-              50
-            ]
-          },
-          {
-            "date": "2026-03-09",
-            "opponent": "OKC",
-            "result": "L",
-            "score": "126-129",
-            "quarters": [
-              31,
-              31,
-              31,
-              31
-            ],
-            "halves": [
-              62,
-              62
-            ]
-          },
-          {
-            "date": "2026-03-11",
-            "opponent": "HOU",
-            "result": "W",
-            "score": "129-93",
-            "quarters": [
-              32,
-              32,
-              32,
-              32
-            ],
-            "halves": [
-              64,
-              64
-            ]
-          },
-          {
-            "date": "2026-03-12",
-            "opponent": "SAS",
-            "result": "W",
-            "score": "136-131",
-            "quarters": [
-              34,
-              34,
-              34,
-              34
-            ],
-            "halves": [
-              68,
-              68
-            ]
-          },
-          {
-            "date": "2026-03-14",
-            "opponent": "LAL",
-            "result": "L",
-            "score": "125-127",
-            "quarters": [
-              31,
-              31,
-              31,
-              31
-            ],
-            "halves": [
-              62,
-              62
-            ]
-          },
-          {
-            "date": "2026-03-17",
-            "opponent": "PHI",
-            "result": "W",
-            "score": "124-96",
-            "quarters": [
-              31,
-              31,
-              31,
-              31
-            ],
-            "halves": [
-              62,
-              62
-            ]
-          }
-        ],
-        "shap_explanation": {
-          "adj_ortg_10": -0.025332722881459945,
-          "adj_drtg_10": 0.046837213321968815,
-          "adj_pace_10": -0.0012335535681167898,
-          "net_rating": 0.018630952242710778,
-          "roll_efg_pct_10": -0.0036815938740357977,
-          "roll_tov_pct_10": -0.017998941528085694,
-          "roll_orb_pct_10": 0.012334482426812201,
-          "roll_ft_rate_10": -0.0033312825512585675,
-          "sos_10": -0.007059094941760122,
-          "is_b2b": 0.00021873674316054802,
-          "p_pts": 0.01638116325639288,
-          "p_reb": -0.0076097460226231565,
-          "p_ast": 0.0022695447157887825,
-          "p_stl": 0.008103620111902927,
-          "p_blk": 0.0006202294059416147,
-          "p_tov": -0.022524580264095703,
-          "p_pf": -0.01099574729884381,
-          "p_pm": -0.007075671853848036,
-          "p_usage": 0.009846446707704501,
-          "p_eff": 0.00809181979283288,
-          "opp_adj_ortg_10": -0.05383952345465616,
-          "opp_adj_drtg_10": 0.03749493739870552,
-          "opp_sos_10": 0.0062347946045228754,
-          "opp_is_b2b": -0.0009228580812072096
-        },
-        "match_id": "odds_73719910",
-        "time": "TBD"
-      },
-      "ml_prob_A": 0.5293985210807411,
-      "mc_win_A": 0.466,
-      "shap_explanation": {
-        "adj_ortg_10": -0.025332722881459945,
-        "adj_drtg_10": 0.046837213321968815,
-        "adj_pace_10": -0.0012335535681167898,
-        "net_rating": 0.018630952242710778,
-        "roll_efg_pct_10": -0.0036815938740357977,
-        "roll_tov_pct_10": -0.017998941528085694,
-        "roll_orb_pct_10": 0.012334482426812201,
-        "roll_ft_rate_10": -0.0033312825512585675,
-        "sos_10": -0.007059094941760122,
-        "is_b2b": 0.00021873674316054802,
-        "p_pts": 0.01638116325639288,
-        "p_reb": -0.0076097460226231565,
-        "p_ast": 0.0022695447157887825,
-        "p_stl": 0.008103620111902927,
-        "p_blk": 0.0006202294059416147,
-        "p_tov": -0.022524580264095703,
-        "p_pf": -0.01099574729884381,
-        "p_pm": -0.007075671853848036,
-        "p_usage": 0.009846446707704501,
-        "p_eff": 0.00809181979283288,
-        "opp_adj_ortg_10": -0.05383952345465616,
-        "opp_adj_drtg_10": 0.03749493739870552,
-        "opp_sos_10": 0.0062347946045228754,
-        "opp_is_b2b": -0.0009228580812072096
-      },
-      "is_b2b_home": 0,
-      "is_b2b_away": 0,
-      "rest_home": 275,
-      "rest_away": 274
-    },
-    {
       "matchId": "odds_73719912",
       "matchTime": 1797465600,
       "gameStatus": "12:00 AM ET",
@@ -23734,14 +22859,14 @@ const analyticsData = {
       "is_odds_fallback": true,
       "prediction": {
         "main": {
-          "ptsA": 127.18505149067187,
-          "ptsB": 109.99493063142106,
-          "total": 237.17998212209292,
-          "spread": -17.19012085925081,
-          "win_prob_A": 72.64137549580019,
+          "ptsA": 126.83505149067187,
+          "ptsB": 110.34493063142106,
+          "total": 237.17998212209295,
+          "spread": -16.49012085925081,
+          "win_prob_A": 72.53074476988628,
           "ml_prob_A": 0.6281218693513078,
-          "mc_win_A": 0.7108,
-          "base_win_prob_A": 0.9006427342744932,
+          "mc_win_A": 0.718,
+          "base_win_prob_A": 0.8921550434106962,
           "market_prob_A": null,
           "market": {
             "ml": {
@@ -23766,7 +22891,7 @@ const analyticsData = {
           "market_edge": null,
           "latent_strength_A": 7.091850752870968,
           "latent_strength_B": -11.538579090957425,
-          "form_state_A": 1,
+          "form_state_A": 0,
           "form_state_B": 0,
           "entropy_A": 3.321928094887362
         },
@@ -24288,9 +23413,9 @@ const analyticsData = {
           }
         },
         "margins": {
-          "1-5": 0.26250688174416076,
-          "6-10": 0.11432022352432163,
-          "11+": 0.20474770274084456
+          "1-5": 0.26107601159292104,
+          "6-10": 0.11356638270986014,
+          "11+": 0.20197313319902743
         },
         "formA": [
           {
@@ -24646,7 +23771,7 @@ const analyticsData = {
         "time": "TBD"
       },
       "ml_prob_A": 0.6281218693513078,
-      "mc_win_A": 0.7108,
+      "mc_win_A": 0.718,
       "shap_explanation": {
         "adj_ortg_10": 0.018970540278291422,
         "adj_drtg_10": 0.025109294807073752,
@@ -24689,14 +23814,14 @@ const analyticsData = {
       "is_odds_fallback": true,
       "prediction": {
         "main": {
-          "ptsA": 119.53436664689119,
-          "ptsB": 112.65919568298416,
+          "ptsA": 120.23436664689119,
+          "ptsB": 111.95919568298416,
           "total": 232.19356232987536,
-          "spread": -6.875170963907024,
-          "win_prob_A": 59.11723871931921,
+          "spread": -8.27517096390703,
+          "win_prob_A": 60.60135910579274,
           "ml_prob_A": 0.5528490568177697,
-          "mc_win_A": 0.5116,
-          "base_win_prob_A": 0.7080928626143572,
+          "mc_win_A": 0.533,
+          "base_win_prob_A": 0.7432968754968083,
           "market_prob_A": null,
           "market": {
             "ml": {
@@ -24721,8 +23846,8 @@ const analyticsData = {
           "market_edge": null,
           "latent_strength_A": 7.5024314190974115,
           "latent_strength_B": -1.164924748401413,
-          "form_state_A": 1,
-          "form_state_B": 1,
+          "form_state_A": 2,
+          "form_state_B": 0,
           "entropy_A": 3.321928094887362
         },
         "halves": {
@@ -25173,9 +24298,9 @@ const analyticsData = {
           }
         },
         "margins": {
-          "1-5": 0.21927442294626429,
-          "6-10": 0.09374111640157626,
-          "11+": 0.15066810343247022
+          "1-5": 0.22824413472499389,
+          "6-10": 0.097841774748938,
+          "11+": 0.15968459563696924
         },
         "formA": [
           {
@@ -25531,7 +24656,7 @@ const analyticsData = {
         "time": "TBD"
       },
       "ml_prob_A": 0.5528490568177697,
-      "mc_win_A": 0.5116,
+      "mc_win_A": 0.533,
       "shap_explanation": {
         "adj_ortg_10": 0.033054232666010534,
         "adj_drtg_10": 0.009521418820575462,
@@ -25574,14 +24699,14 @@ const analyticsData = {
       "is_odds_fallback": true,
       "prediction": {
         "main": {
-          "ptsA": 119.67031502036517,
-          "ptsB": 114.9346478632913,
+          "ptsA": 120.37031502036517,
+          "ptsB": 114.2346478632913,
           "total": 234.60496288365647,
-          "spread": -4.735667157073863,
-          "win_prob_A": 59.00189101058275,
+          "spread": -6.135667157073868,
+          "win_prob_A": 60.41943070165192,
           "ml_prob_A": 0.5884113963900736,
-          "mc_win_A": 0.5056,
-          "base_win_prob_A": 0.6489773730359689,
+          "mc_win_A": 0.5174,
+          "base_win_prob_A": 0.6883620294049416,
           "market_prob_A": null,
           "market": {
             "ml": {
@@ -25607,7 +24732,7 @@ const analyticsData = {
           "latent_strength_A": 8.583838975026982,
           "latent_strength_B": 4.390603830960883,
           "form_state_A": 0,
-          "form_state_B": 2,
+          "form_state_B": 0,
           "entropy_A": 3.321928094887362
         },
         "halves": {
@@ -26138,9 +25263,9 @@ const analyticsData = {
           }
         },
         "margins": {
-          "1-5": 0.2036001041543369,
-          "6-10": 0.08666658644454354,
-          "11+": 0.13602204799627243
+          "1-5": 0.21412134764722393,
+          "6-10": 0.09140391988795395,
+          "11+": 0.14571642099090487
         },
         "formA": [
           {
@@ -26496,7 +25621,7 @@ const analyticsData = {
         "time": "TBD"
       },
       "ml_prob_A": 0.5884113963900736,
-      "mc_win_A": 0.5056,
+      "mc_win_A": 0.5174,
       "shap_explanation": {
         "adj_ortg_10": 0.02177178651827731,
         "adj_drtg_10": 0.045275063393187626,
@@ -26539,14 +25664,14 @@ const analyticsData = {
       "is_odds_fallback": true,
       "prediction": {
         "main": {
-          "ptsA": 114.55245973497142,
-          "ptsB": 123.08746248501869,
+          "ptsA": 114.20245973497141,
+          "ptsB": 123.4374624850187,
           "total": 237.63992221999013,
-          "spread": 8.53500275004727,
-          "win_prob_A": 40.71310239036633,
+          "spread": 9.235002750047286,
+          "win_prob_A": 40.25773409816093,
           "ml_prob_A": 0.5254100081324999,
-          "mc_win_A": 0.3464,
-          "base_win_prob_A": 0.2504867327913777,
+          "mc_win_A": 0.348,
+          "base_win_prob_A": 0.23424112305119782,
           "market_prob_A": null,
           "market": {
             "ml": {
@@ -26571,8 +25696,8 @@ const analyticsData = {
           "market_edge": null,
           "latent_strength_A": -13.733185111787689,
           "latent_strength_B": -2.8732842108687136,
-          "form_state_A": 1,
-          "form_state_B": 0,
+          "form_state_A": 2,
+          "form_state_B": 2,
           "entropy_A": 3.321928094887362
         },
         "halves": {
@@ -27113,9 +26238,9 @@ const analyticsData = {
           }
         },
         "margins": {
-          "1-5": 0.07679728712215819,
-          "6-10": 0.03293719940719132,
-          "11+": 0.053907523427418426
+          "1-5": 0.0715167197964985,
+          "6-10": 0.03071322231160446,
+          "11+": 0.050648979315745205
         },
         "formA": [
           {
@@ -27471,7 +26596,7 @@ const analyticsData = {
         "time": "TBD"
       },
       "ml_prob_A": 0.5254100081324999,
-      "mc_win_A": 0.3464,
+      "mc_win_A": 0.348,
       "shap_explanation": {
         "adj_ortg_10": -0.022103831693656276,
         "adj_drtg_10": -0.05431496527187505,
@@ -27518,9 +26643,9 @@ const analyticsData = {
           "ptsB": 117.6142874271247,
           "total": 235.82396988302088,
           "spread": -0.5953950287714918,
-          "win_prob_A": 53.1776404886815,
+          "win_prob_A": 53.00564048868148,
           "ml_prob_A": 0.5388481654234839,
-          "mc_win_A": 0.5322,
+          "mc_win_A": 0.5236,
           "base_win_prob_A": 0.5197077405835765,
           "market_prob_A": null,
           "market": {
@@ -28366,7 +27491,7 @@ const analyticsData = {
         "time": "TBD"
       },
       "ml_prob_A": 0.5388481654234839,
-      "mc_win_A": 0.5322,
+      "mc_win_A": 0.5236,
       "shap_explanation": {
         "adj_ortg_10": 0.021473908048486125,
         "adj_drtg_10": 0.025625251457763766,
@@ -28409,14 +27534,14 @@ const analyticsData = {
       "is_odds_fallback": true,
       "prediction": {
         "main": {
-          "ptsA": 115.6637474483167,
-          "ptsB": 114.52813351649684,
+          "ptsA": 114.9637474483167,
+          "ptsB": 115.22813351649684,
           "total": 230.19188096481355,
-          "spread": -1.1356139318198615,
-          "win_prob_A": 49.53919187933283,
+          "spread": 0.2643860681801442,
+          "win_prob_A": 48.41353990822196,
           "ml_prob_A": 0.4767348338312855,
-          "mc_win_A": 0.479,
-          "base_win_prob_A": 0.5374150062589518,
+          "mc_win_A": 0.492,
+          "base_win_prob_A": 0.49122660722192296,
           "market_prob_A": null,
           "market": {
             "ml": {
@@ -28441,7 +27566,7 @@ const analyticsData = {
           "market_edge": null,
           "latent_strength_A": -13.547446377571957,
           "latent_strength_B": -10.618255735009239,
-          "form_state_A": 2,
+          "form_state_A": 0,
           "form_state_B": 1,
           "entropy_A": 3.321928094887362
         },
@@ -28943,9 +28068,9 @@ const analyticsData = {
           }
         },
         "margins": {
-          "1-5": 0.17239519088285105,
-          "6-10": 0.07282447690417604,
-          "11+": 0.10968543078387433
+          "1-5": 0.15844090470641364,
+          "6-10": 0.06680059613802126,
+          "11+": 0.0995922551197334
         },
         "formA": [
           {
@@ -29301,7 +28426,7 @@ const analyticsData = {
         "time": "TBD"
       },
       "ml_prob_A": 0.4767348338312855,
-      "mc_win_A": 0.479,
+      "mc_win_A": 0.492,
       "shap_explanation": {
         "adj_ortg_10": -0.024519498129997003,
         "adj_drtg_10": -0.04887028407821084,
@@ -29344,14 +28469,14 @@ const analyticsData = {
       "is_odds_fallback": true,
       "prediction": {
         "main": {
-          "ptsA": 113.82769771948634,
-          "ptsB": 120.7490427599975,
-          "total": 234.57674047948382,
-          "spread": 6.921345040511156,
-          "win_prob_A": 41.143753669578246,
+          "ptsA": 114.52769771948634,
+          "ptsB": 120.0490427599975,
+          "total": 234.57674047948385,
+          "spread": 5.521345040511164,
+          "win_prob_A": 42.42478722397838,
           "ml_prob_A": 0.5048546226615885,
-          "mc_win_A": 0.359,
-          "base_win_prob_A": 0.2907007512166273,
+          "mc_win_A": 0.3662,
+          "base_win_prob_A": 0.3286018696966315,
           "market_prob_A": null,
           "market": {
             "ml": {
@@ -29377,7 +28502,7 @@ const analyticsData = {
           "latent_strength_A": 1.9461049922231322,
           "latent_strength_B": 11.701044463567804,
           "form_state_A": 0,
-          "form_state_B": 2,
+          "form_state_B": 0,
           "entropy_A": 3.321928094887362
         },
         "halves": {
@@ -29828,9 +28953,9 @@ const analyticsData = {
           }
         },
         "margins": {
-          "1-5": 0.08999589959167684,
-          "6-10": 0.0384772801924697,
-          "11+": 0.061875145620005526
+          "1-5": 0.1025971642855092,
+          "6-10": 0.043742539783581905,
+          "11+": 0.06925981292197925
         },
         "formA": [
           {
@@ -30186,7 +29311,7 @@ const analyticsData = {
         "time": "TBD"
       },
       "ml_prob_A": 0.5048546226615885,
-      "mc_win_A": 0.359,
+      "mc_win_A": 0.3662,
       "shap_explanation": {
         "adj_ortg_10": -0.0018646774433236147,
         "adj_drtg_10": 0.00806735799274378,
@@ -30229,14 +29354,14 @@ const analyticsData = {
       "is_odds_fallback": true,
       "prediction": {
         "main": {
-          "ptsA": 122.41851036082905,
-          "ptsB": 115.70356348218317,
+          "ptsA": 121.36851036082905,
+          "ptsB": 116.75356348218318,
           "total": 238.12207384301223,
-          "spread": -6.7149468786458755,
-          "win_prob_A": 58.28807323555537,
+          "spread": -4.614946878645867,
+          "win_prob_A": 56.579467796466645,
           "ml_prob_A": 0.5374315625400493,
-          "mc_win_A": 0.515,
-          "base_win_prob_A": 0.7038831702850968,
+          "mc_win_A": 0.5172,
+          "base_win_prob_A": 0.6454629889821392,
           "market_prob_A": null,
           "market": {
             "ml": {
@@ -30261,8 +29386,8 @@ const analyticsData = {
           "market_edge": null,
           "latent_strength_A": -2.9535234490350355,
           "latent_strength_B": -6.1037482940050465,
-          "form_state_A": 1,
-          "form_state_B": 0,
+          "form_state_A": 0,
+          "form_state_B": 2,
           "entropy_A": 3.321928094887362
         },
         "halves": {
@@ -30823,9 +29948,9 @@ const analyticsData = {
           }
         },
         "margins": {
-          "1-5": 0.21818210283543338,
-          "6-10": 0.09324465384162611,
-          "11+": 0.14960587988320562
+          "1-5": 0.2026472396824083,
+          "6-10": 0.08623959063995552,
+          "11+": 0.1351682840099099
         },
         "formA": [
           {
@@ -31181,7 +30306,7 @@ const analyticsData = {
         "time": "TBD"
       },
       "ml_prob_A": 0.5374315625400493,
-      "mc_win_A": 0.515,
+      "mc_win_A": 0.5172,
       "shap_explanation": {
         "adj_ortg_10": -0.010224862035327647,
         "adj_drtg_10": 0.003416871563497068,
@@ -31224,14 +30349,14 @@ const analyticsData = {
       "is_odds_fallback": true,
       "prediction": {
         "main": {
-          "ptsA": 118.83202354756928,
-          "ptsB": 122.94052893447733,
+          "ptsA": 119.18202354756927,
+          "ptsB": 122.59052893447732,
           "total": 241.7725524820466,
-          "spread": 4.10850538690805,
-          "win_prob_A": 41.99366150160044,
+          "spread": 3.408505386908047,
+          "win_prob_A": 42.94773414023375,
           "ml_prob_A": 0.47882905386533897,
-          "mc_win_A": 0.3484,
-          "base_win_prob_A": 0.36947362694444985,
+          "mc_win_A": 0.3644,
+          "base_win_prob_A": 0.3906093815655603,
           "market_prob_A": null,
           "market": {
             "ml": {
@@ -31257,7 +30382,7 @@ const analyticsData = {
           "latent_strength_A": -8.587878479366402,
           "latent_strength_B": 3.346266748432738,
           "form_state_A": 2,
-          "form_state_B": 2,
+          "form_state_B": 1,
           "entropy_A": 3.321928094887362
         },
         "halves": {
@@ -31778,9 +30903,9 @@ const analyticsData = {
           }
         },
         "margins": {
-          "1-5": 0.11635940273692029,
-          "6-10": 0.049466700223333514,
-          "11+": 0.07709041188043127
+          "1-5": 0.12354676097706081,
+          "6-10": 0.05244538470961827,
+          "11+": 0.08108592558463149
         },
         "formA": [
           {
@@ -32136,7 +31261,7 @@ const analyticsData = {
         "time": "TBD"
       },
       "ml_prob_A": 0.47882905386533897,
-      "mc_win_A": 0.3484,
+      "mc_win_A": 0.3644,
       "shap_explanation": {
         "adj_ortg_10": 0.00046206314623105984,
         "adj_drtg_10": -0.03269667083504913,
@@ -32179,14 +31304,14 @@ const analyticsData = {
       "is_odds_fallback": true,
       "prediction": {
         "main": {
-          "ptsA": 116.24003279659196,
-          "ptsB": 117.75549016087783,
-          "total": 233.9955229574698,
-          "spread": 1.515457364285865,
-          "win_prob_A": 48.3687418145653,
+          "ptsA": 115.89003279659195,
+          "ptsB": 118.10549016087782,
+          "total": 233.99552295746977,
+          "spread": 2.215457364285868,
+          "win_prob_A": 47.80369915667705,
           "ml_prob_A": 0.5331437040375482,
-          "mc_win_A": 0.4102,
-          "base_win_prob_A": 0.4502518870895963,
+          "mc_win_A": 0.4156,
+          "base_win_prob_A": 0.4278171318266547,
           "market_prob_A": null,
           "market": {
             "ml": {
@@ -32211,7 +31336,7 @@ const analyticsData = {
           "market_edge": null,
           "latent_strength_A": 4.366050665867785,
           "latent_strength_B": 10.342643187752282,
-          "form_state_A": 2,
+          "form_state_A": 1,
           "form_state_B": 0,
           "entropy_A": 3.321928094887362
         },
@@ -32653,9 +31778,9 @@ const analyticsData = {
           }
         },
         "margins": {
-          "1-5": 0.14409249462083434,
-          "6-10": 0.06091931776851548,
-          "11+": 0.09216037846586549
+          "1-5": 0.13631782911036353,
+          "6-10": 0.05771988849712732,
+          "11+": 0.08802976286101828
         },
         "formA": [
           {
@@ -33011,7 +32136,7 @@ const analyticsData = {
         "time": "TBD"
       },
       "ml_prob_A": 0.5331437040375482,
-      "mc_win_A": 0.4102,
+      "mc_win_A": 0.4156,
       "shap_explanation": {
         "adj_ortg_10": 0.028298791081019202,
         "adj_drtg_10": 0.004431531092848502,
@@ -33054,14 +32179,14 @@ const analyticsData = {
       "is_odds_fallback": true,
       "prediction": {
         "main": {
-          "ptsA": 122.02846427693687,
-          "ptsB": 110.10352596951434,
+          "ptsA": 121.67846427693686,
+          "ptsB": 110.45352596951435,
           "total": 232.1319902464512,
-          "spread": -11.924938307422536,
-          "win_prob_A": 65.4733523145611,
+          "spread": -11.22493830742252,
+          "win_prob_A": 65.07838414303642,
           "ml_prob_A": 0.5829710003232198,
-          "mc_win_A": 0.5842,
-          "base_win_prob_A": 0.8213600766133369,
+          "mc_win_A": 0.5846,
+          "base_win_prob_A": 0.8079278042291809,
           "market_prob_A": null,
           "market": {
             "ml": {
@@ -33086,7 +32211,7 @@ const analyticsData = {
           "market_edge": null,
           "latent_strength_A": 6.1475816204586655,
           "latent_strength_B": -6.94613037736287,
-          "form_state_A": 2,
+          "form_state_A": 1,
           "form_state_B": 1,
           "entropy_A": 3.321928094887362
         },
@@ -33558,9 +32683,9 @@ const analyticsData = {
           }
         },
         "margins": {
-          "1-5": 0.24681007063401322,
-          "6-10": 0.106519701334581,
-          "11+": 0.18075530165508083
+          "1-5": 0.24377624179565932,
+          "6-10": 0.10507739693543981,
+          "11+": 0.17699838428132095
         },
         "formA": [
           {
@@ -33916,7 +33041,7 @@ const analyticsData = {
         "time": "TBD"
       },
       "ml_prob_A": 0.5829710003232198,
-      "mc_win_A": 0.5842,
+      "mc_win_A": 0.5846,
       "shap_explanation": {
         "adj_ortg_10": -0.01337515246145088,
         "adj_drtg_10": 0.04702413980610018,
@@ -33959,14 +33084,14 @@ const analyticsData = {
       "is_odds_fallback": true,
       "prediction": {
         "main": {
-          "ptsA": 118.31245017124947,
-          "ptsB": 111.30429851630412,
+          "ptsA": 117.61245017124948,
+          "ptsB": 112.00429851630412,
           "total": 229.61674868755358,
-          "spread": -7.008151654945351,
-          "win_prob_A": 63.88571444415625,
+          "spread": -5.60815165494536,
+          "win_prob_A": 62.84572481869181,
           "ml_prob_A": 0.6114188942262427,
-          "mc_win_A": 0.5984,
-          "base_win_prob_A": 0.7115589910948037,
+          "mc_win_A": 0.603,
+          "base_win_prob_A": 0.6738260035793224,
           "market_prob_A": null,
           "market": {
             "ml": {
@@ -33991,7 +33116,7 @@ const analyticsData = {
           "market_edge": null,
           "latent_strength_A": -3.0522040387036955,
           "latent_strength_B": -9.425415769640134,
-          "form_state_A": 2,
+          "form_state_A": 0,
           "form_state_B": 2,
           "entropy_A": 3.321928094887362
         },
@@ -34393,9 +33518,9 @@ const analyticsData = {
           }
         },
         "margins": {
-          "1-5": 0.22017080331461075,
-          "6-10": 0.09414896169436983,
-          "11+": 0.15154513219572663
+          "1-5": 0.21027300149962347,
+          "6-10": 0.08966610405978019,
+          "11+": 0.1421103969800693
         },
         "formA": [
           {
@@ -34751,7 +33876,7 @@ const analyticsData = {
         "time": "TBD"
       },
       "ml_prob_A": 0.6114188942262427,
-      "mc_win_A": 0.5984,
+      "mc_win_A": 0.603,
       "shap_explanation": {
         "adj_ortg_10": -0.015972269165982027,
         "adj_drtg_10": -0.047934421957572936,
@@ -34798,9 +33923,9 @@ const analyticsData = {
           "ptsB": 119.46943983088354,
           "total": 233.02478716713307,
           "spread": 5.914092494634005,
-          "win_prob_A": 33.97350828928665,
+          "win_prob_A": 33.92550828928665,
           "ml_prob_A": 0.3546915813273305,
-          "mc_win_A": 0.3354,
+          "mc_win_A": 0.333,
           "base_win_prob_A": 0.3176976407640042,
           "market_prob_A": null,
           "market": {
@@ -34826,8 +33951,8 @@ const analyticsData = {
           "market_edge": null,
           "latent_strength_A": -1.9556884864469732,
           "latent_strength_B": 6.870047814537148,
-          "form_state_A": 2,
-          "form_state_B": 2,
+          "form_state_A": 0,
+          "form_state_B": 0,
           "entropy_A": 3.321928094887362
         },
         "halves": {
@@ -35646,7 +34771,7 @@ const analyticsData = {
         "time": "TBD"
       },
       "ml_prob_A": 0.3546915813273305,
-      "mc_win_A": 0.3354,
+      "mc_win_A": 0.333,
       "shap_explanation": {
         "adj_ortg_10": -0.023788632514253436,
         "adj_drtg_10": -0.0022720062205998206,
@@ -35689,14 +34814,14 @@ const analyticsData = {
       "is_odds_fallback": true,
       "prediction": {
         "main": {
-          "ptsA": 110.2607203470878,
-          "ptsB": 123.30237691379283,
+          "ptsA": 110.6107203470878,
+          "ptsB": 122.95237691379282,
           "total": 233.56309726088062,
-          "spread": 13.04165656670503,
-          "win_prob_A": 33.653261943793375,
+          "spread": 12.341656566705012,
+          "win_prob_A": 34.226189698876375,
           "ml_prob_A": 0.45617343059555765,
-          "mc_win_A": 0.3042,
-          "base_win_prob_A": 0.15868634713384966,
+          "mc_win_A": 0.3144,
+          "base_win_prob_A": 0.17098393896994962,
           "market_prob_A": null,
           "market": {
             "ml": {
@@ -35721,7 +34846,7 @@ const analyticsData = {
           "market_edge": null,
           "latent_strength_A": -13.733185111787689,
           "latent_strength_B": 1.2594966904526308,
-          "form_state_A": 1,
+          "form_state_A": 2,
           "form_state_B": 2,
           "entropy_A": 3.321928094887362
         },
@@ -36243,9 +35368,9 @@ const analyticsData = {
           }
         },
         "margins": {
-          "1-5": 0.04737272222272601,
-          "6-10": 0.020485996331447126,
-          "11+": 0.0351708161241147
+          "1-5": 0.05125338747051233,
+          "6-10": 0.02213671802887279,
+          "11+": 0.037728557720845865
         },
         "formA": [
           {
@@ -36601,7 +35726,7 @@ const analyticsData = {
         "time": "TBD"
       },
       "ml_prob_A": 0.45617343059555765,
-      "mc_win_A": 0.3042,
+      "mc_win_A": 0.3144,
       "shap_explanation": {
         "adj_ortg_10": -0.030520274202601384,
         "adj_drtg_10": -0.05322620131959027,
@@ -36648,9 +35773,9 @@ const analyticsData = {
           "ptsB": 114.29950286829258,
           "total": 230.4949851744617,
           "spread": -1.8959794378765622,
-          "win_prob_A": 52.79347407074352,
+          "win_prob_A": 52.70547407074352,
           "ml_prob_A": 0.5058732070483032,
-          "mc_win_A": 0.532,
+          "mc_win_A": 0.5276,
           "base_win_prob_A": 0.5619937906109453,
           "market_prob_A": null,
           "market": {
@@ -37556,7 +36681,7 @@ const analyticsData = {
         "time": "TBD"
       },
       "ml_prob_A": 0.5058732070483032,
-      "mc_win_A": 0.532,
+      "mc_win_A": 0.5276,
       "shap_explanation": {
         "adj_ortg_10": -0.01919759133260584,
         "adj_drtg_10": -0.008761318051654997,
@@ -37603,9 +36728,9 @@ const analyticsData = {
           "ptsB": 122.2429085289382,
           "total": 239.57444575589358,
           "spread": 4.911371301982825,
-          "win_prob_A": 42.18290822318792,
+          "win_prob_A": 42.306908223187925,
           "ml_prob_A": 0.5128141388335425,
-          "mc_win_A": 0.3082,
+          "mc_win_A": 0.3144,
           "base_win_prob_A": 0.3459400427170266,
           "market_prob_A": null,
           "market": {
@@ -37631,8 +36756,8 @@ const analyticsData = {
           "market_edge": null,
           "latent_strength_A": 5.837411202872655,
           "latent_strength_B": 11.188497712009733,
-          "form_state_A": 1,
-          "form_state_B": 1,
+          "form_state_A": 0,
+          "form_state_B": 0,
           "entropy_A": 3.321928094887362
         },
         "halves": {
@@ -38471,7 +37596,7 @@ const analyticsData = {
         "time": "TBD"
       },
       "ml_prob_A": 0.5128141388335425,
-      "mc_win_A": 0.3082,
+      "mc_win_A": 0.3144,
       "shap_explanation": {
         "adj_ortg_10": 0.03242403301898832,
         "adj_drtg_10": -0.02622087416948915,
@@ -38514,14 +37639,14 @@ const analyticsData = {
       "is_odds_fallback": true,
       "prediction": {
         "main": {
-          "ptsA": 116.00230195749056,
-          "ptsB": 110.60560889250442,
+          "ptsA": 116.35230195749057,
+          "ptsB": 110.25560889250443,
           "total": 226.607910849995,
-          "spread": -5.396693064986138,
-          "win_prob_A": 55.65083148009203,
+          "spread": -6.096693064986141,
+          "win_prob_A": 56.19303254546557,
           "ml_prob_A": 0.49492003309130944,
-          "mc_win_A": 0.5434,
-          "base_win_prob_A": 0.6678943275175521,
+          "mc_win_A": 0.5414,
+          "base_win_prob_A": 0.68730102969667,
           "market_prob_A": null,
           "market": {
             "ml": {
@@ -38547,7 +37672,7 @@ const analyticsData = {
           "latent_strength_A": 8.583838975026982,
           "latent_strength_B": 6.1475816204586655,
           "form_state_A": 0,
-          "form_state_B": 2,
+          "form_state_B": 1,
           "entropy_A": 3.321928094887362
         },
         "halves": {
@@ -39008,9 +38133,9 @@ const analyticsData = {
           }
         },
         "margins": {
-          "1-5": 0.20869063121712428,
-          "6-10": 0.0889532919230988,
-          "11+": 0.1406485562271151
+          "1-5": 0.2138419015218561,
+          "6-10": 0.09127751883924004,
+          "11+": 0.1454520452481669
         },
         "formA": [
           {
@@ -39366,7 +38491,7 @@ const analyticsData = {
         "time": "TBD"
       },
       "ml_prob_A": 0.49492003309130944,
-      "mc_win_A": 0.5434,
+      "mc_win_A": 0.5414,
       "shap_explanation": {
         "adj_ortg_10": 0.014722973769308112,
         "adj_drtg_10": 0.04391391612070379,
@@ -39413,9 +38538,9 @@ const analyticsData = {
           "ptsB": 127.24327004120973,
           "total": 238.64943929505273,
           "spread": 15.837100787366708,
-          "win_prob_A": 33.412630940072006,
+          "win_prob_A": 33.36463094007201,
           "ml_prob_A": 0.5015968570885092,
-          "mc_win_A": 0.2422,
+          "mc_win_A": 0.2398,
           "base_win_prob_A": 0.11629293618821834,
           "market_prob_A": null,
           "market": {
@@ -40321,7 +39446,7 @@ const analyticsData = {
         "time": "TBD"
       },
       "ml_prob_A": 0.5015968570885092,
-      "mc_win_A": 0.2422,
+      "mc_win_A": 0.2398,
       "shap_explanation": {
         "adj_ortg_10": 0.0015661282153178035,
         "adj_drtg_10": -0.023898475716973806,
@@ -40364,14 +39489,14 @@ const analyticsData = {
       "is_odds_fallback": true,
       "prediction": {
         "main": {
-          "ptsA": 119.11143630432073,
-          "ptsB": 114.18378630553975,
-          "total": 233.2952226098605,
-          "spread": -4.9276499987809785,
-          "win_prob_A": 58.56446095044026,
+          "ptsA": 118.41143630432073,
+          "ptsB": 114.88378630553974,
+          "total": 233.29522260986047,
+          "spread": -3.527649998780987,
+          "win_prob_A": 57.543392458592166,
           "ml_prob_A": 0.5696118888801253,
-          "mc_win_A": 0.5224,
-          "base_win_prob_A": 0.6545288835477997,
+          "mc_win_A": 0.5336,
+          "base_win_prob_A": 0.6130266004861967,
           "market_prob_A": null,
           "market": {
             "ml": {
@@ -40397,7 +39522,7 @@ const analyticsData = {
           "latent_strength_A": 1.9461049922231322,
           "latent_strength_B": -2.8732842108687136,
           "form_state_A": 0,
-          "form_state_B": 0,
+          "form_state_B": 2,
           "entropy_A": 3.321928094887362
         },
         "halves": {
@@ -40858,9 +39983,9 @@ const analyticsData = {
           }
         },
         "margins": {
-          "1-5": 0.20510080903617822,
-          "6-10": 0.08733972879951864,
-          "11+": 0.1373743084562921
+          "1-5": 0.19375328806517256,
+          "6-10": 0.08226853616321311,
+          "11+": 0.12736812004729897
         },
         "formA": [
           {
@@ -41216,7 +40341,7 @@ const analyticsData = {
         "time": "TBD"
       },
       "ml_prob_A": 0.5696118888801253,
-      "mc_win_A": 0.5224,
+      "mc_win_A": 0.5336,
       "shap_explanation": {
         "adj_ortg_10": -0.0012241921992369952,
         "adj_drtg_10": 0.008406655226313689,
@@ -41259,14 +40384,14 @@ const analyticsData = {
       "is_odds_fallback": true,
       "prediction": {
         "main": {
-          "ptsA": 121.59078039297586,
-          "ptsB": 109.39373796409288,
+          "ptsA": 120.54078039297586,
+          "ptsB": 110.44373796409288,
           "total": 230.98451835706874,
-          "spread": -12.19704242888298,
-          "win_prob_A": 70.87960259413222,
+          "spread": -10.097042428882986,
+          "win_prob_A": 69.44261861083803,
           "ml_prob_A": 0.6585593973855954,
-          "mc_win_A": 0.658,
-          "base_win_prob_A": 0.8263877574950818,
+          "mc_win_A": 0.6486,
+          "base_win_prob_A": 0.7847549580519417,
           "market_prob_A": null,
           "market": {
             "ml": {
@@ -41291,8 +40416,8 @@ const analyticsData = {
           "market_edge": null,
           "latent_strength_A": 7.091850752870968,
           "latent_strength_B": -6.1037482940050465,
-          "form_state_A": 1,
-          "form_state_B": 0,
+          "form_state_A": 0,
+          "form_state_B": 2,
           "entropy_A": 3.321928094887362
         },
         "halves": {
@@ -41783,9 +40908,9 @@ const analyticsData = {
           }
         },
         "margins": {
-          "1-5": 0.24792447965116465,
-          "6-10": 0.10705280460893146,
-          "11+": 0.1821788343130271
+          "1-5": 0.2383697151001209,
+          "6-10": 0.10253431935625659,
+          "11+": 0.17065830211965385
         },
         "formA": [
           {
@@ -42141,7 +41266,7 @@ const analyticsData = {
         "time": "TBD"
       },
       "ml_prob_A": 0.6585593973855954,
-      "mc_win_A": 0.658,
+      "mc_win_A": 0.6486,
       "shap_explanation": {
         "adj_ortg_10": 0.022023345732802967,
         "adj_drtg_10": 0.027546877930238054,
@@ -42184,14 +41309,14 @@ const analyticsData = {
       "is_odds_fallback": true,
       "prediction": {
         "main": {
-          "ptsA": 111.03658425910581,
-          "ptsB": 121.29316804975583,
+          "ptsA": 110.3365842591058,
+          "ptsB": 121.99316804975584,
           "total": 232.32975230886166,
-          "spread": 10.256583790650026,
-          "win_prob_A": 31.533529666564377,
+          "spread": 11.656583790650032,
+          "win_prob_A": 30.853103622900324,
           "ml_prob_A": 0.4033995562964757,
-          "mc_win_A": 0.2504,
-          "base_win_prob_A": 0.21185172839135302,
+          "mc_win_A": 0.2586,
+          "base_win_prob_A": 0.18370419360255136,
           "market_prob_A": null,
           "market": {
             "ml": {
@@ -42216,7 +41341,7 @@ const analyticsData = {
           "market_edge": null,
           "latent_strength_A": -13.547446377571957,
           "latent_strength_B": 3.8521453438927282,
-          "form_state_A": 2,
+          "form_state_A": 0,
           "form_state_B": 0,
           "entropy_A": 3.321928094887362
         },
@@ -42658,9 +41783,9 @@ const analyticsData = {
           }
         },
         "margins": {
-          "1-5": 0.06428919087958193,
-          "6-10": 0.027662061378873833,
-          "11+": 0.046119207377011716
+          "1-5": 0.0552883432896224,
+          "6-10": 0.023850140984211794,
+          "11+": 0.040357784172252685
         },
         "formA": [
           {
@@ -43016,7 +42141,7 @@ const analyticsData = {
         "time": "TBD"
       },
       "ml_prob_A": 0.4033995562964757,
-      "mc_win_A": 0.2504,
+      "mc_win_A": 0.2586,
       "shap_explanation": {
         "adj_ortg_10": -0.02805444544584333,
         "adj_drtg_10": -0.04882417007365639,
@@ -43059,14 +42184,14 @@ const analyticsData = {
       "is_odds_fallback": true,
       "prediction": {
         "main": {
-          "ptsA": 118.8735076783939,
-          "ptsB": 115.6462725786946,
+          "ptsA": 119.2235076783939,
+          "ptsB": 115.29627257869461,
           "total": 234.5197802570885,
-          "spread": -3.2272350996993,
-          "win_prob_A": 55.375984541996345,
+          "spread": -3.9272350996992884,
+          "win_prob_A": 55.93428851674611,
           "ml_prob_A": 0.5363419755150335,
-          "mc_win_A": 0.5222,
-          "base_win_prob_A": 0.6038295255414892,
+          "mc_win_A": 0.5182,
+          "base_win_prob_A": 0.6251063246998145,
           "market_prob_A": null,
           "market": {
             "ml": {
@@ -43091,7 +42216,7 @@ const analyticsData = {
           "market_edge": null,
           "latent_strength_A": 7.5024314190974115,
           "latent_strength_B": 5.505910660887272,
-          "form_state_A": 1,
+          "form_state_A": 2,
           "form_state_B": 2,
           "entropy_A": 3.321928094887362
         },
@@ -43583,9 +42708,9 @@ const analyticsData = {
           }
         },
         "margins": {
-          "1-5": 0.1912003554088527,
-          "6-10": 0.08113320500721163,
-          "11+": 0.12518138005910662
+          "1-5": 0.19708593270313413,
+          "6-10": 0.08375356871938175,
+          "11+": 0.13025662727895845
         },
         "formA": [
           {
@@ -43941,7 +43066,7 @@ const analyticsData = {
         "time": "TBD"
       },
       "ml_prob_A": 0.5363419755150335,
-      "mc_win_A": 0.5222,
+      "mc_win_A": 0.5182,
       "shap_explanation": {
         "adj_ortg_10": 0.028614260839565732,
         "adj_drtg_10": 0.00973055941879693,
@@ -43984,14 +43109,14 @@ const analyticsData = {
       "is_odds_fallback": true,
       "prediction": {
         "main": {
-          "ptsA": 119.85709504869929,
-          "ptsB": 122.2708694879875,
+          "ptsA": 120.2070950486993,
+          "ptsB": 121.92086948798749,
           "total": 242.1279645366868,
-          "spread": 2.413774439288204,
-          "win_prob_A": 46.33554543135298,
+          "spread": 1.713774439288187,
+          "win_prob_A": 47.1650908815877,
           "ml_prob_A": 0.49538853926115783,
-          "mc_win_A": 0.446,
-          "base_win_prob_A": 0.4215372822765033,
+          "mc_win_A": 0.454,
+          "base_win_prob_A": 0.44385546395099373,
           "market_prob_A": null,
           "market": {
             "ml": {
@@ -44016,8 +43141,8 @@ const analyticsData = {
           "market_edge": null,
           "latent_strength_A": 3.346266748432738,
           "latent_strength_B": 4.390603830960883,
-          "form_state_A": 2,
-          "form_state_B": 2,
+          "form_state_A": 1,
+          "form_state_B": 0,
           "entropy_A": 3.321928094887362
         },
         "halves": {
@@ -44508,9 +43633,9 @@ const analyticsData = {
           }
         },
         "margins": {
-          "1-5": 0.13415165941803892,
-          "6-10": 0.056826904246761685,
-          "11+": 0.0868659071824705
+          "1-5": 0.14187006638233235,
+          "6-10": 0.060005643298861565,
+          "11+": 0.09098705548546912
         },
         "formA": [
           {
@@ -44866,7 +43991,7 @@ const analyticsData = {
         "time": "TBD"
       },
       "ml_prob_A": 0.49538853926115783,
-      "mc_win_A": 0.446,
+      "mc_win_A": 0.454,
       "shap_explanation": {
         "adj_ortg_10": 0.029391569983117163,
         "adj_drtg_10": 0.007057946882188162,
@@ -44909,14 +44034,14 @@ const analyticsData = {
       "is_odds_fallback": true,
       "prediction": {
         "main": {
-          "ptsA": 117.03165645811436,
-          "ptsB": 117.7707527312634,
+          "ptsA": 117.73165645811436,
+          "ptsB": 117.0707527312634,
           "total": 234.80240918937776,
-          "spread": 0.7390962731490447,
-          "win_prob_A": 47.662561329923,
+          "spread": -0.660903726850961,
+          "win_prob_A": 49.17956577906999,
           "ml_prob_A": 0.4749525983623096,
-          "mc_win_A": 0.4824,
-          "base_win_prob_A": 0.4755643803935843,
+          "mc_win_A": 0.4888,
+          "base_win_prob_A": 0.5218645286984835,
           "market_prob_A": null,
           "market": {
             "ml": {
@@ -44942,7 +44067,7 @@ const analyticsData = {
           "latent_strength_A": -8.587878479366402,
           "latent_strength_B": -3.0522040387036955,
           "form_state_A": 2,
-          "form_state_B": 2,
+          "form_state_B": 0,
           "entropy_A": 3.321928094887362
         },
         "halves": {
@@ -45443,9 +44568,9 @@ const analyticsData = {
           }
         },
         "margins": {
-          "1-5": 0.1529332276997121,
-          "6-10": 0.06454667999005875,
-          "11+": 0.09676889635687734
+          "1-5": 0.16790476756804393,
+          "6-10": 0.07085324824779224,
+          "11+": 0.10612663231742755
         },
         "formA": [
           {
@@ -45801,7 +44926,7 @@ const analyticsData = {
         "time": "TBD"
       },
       "ml_prob_A": 0.4749525983623096,
-      "mc_win_A": 0.4824,
+      "mc_win_A": 0.4888,
       "shap_explanation": {
         "adj_ortg_10": -0.0035510230525011366,
         "adj_drtg_10": -0.03015205539357993,
@@ -45844,14 +44969,14 @@ const analyticsData = {
       "is_odds_fallback": true,
       "prediction": {
         "main": {
-          "ptsA": 112.91219605733262,
-          "ptsB": 118.54434997213187,
-          "total": 231.4565460294645,
-          "spread": 5.632153914799247,
-          "win_prob_A": 37.015580879398705,
+          "ptsA": 113.26219605733262,
+          "ptsB": 118.19434997213186,
+          "total": 231.45654602946448,
+          "spread": 4.932153914799244,
+          "win_prob_A": 37.374690366899635,
           "ml_prob_A": 0.4201289461620019,
-          "mc_win_A": 0.3122,
-          "base_win_prob_A": 0.3255044523766204,
+          "mc_win_A": 0.3004,
+          "base_win_prob_A": 0.34534143529331773,
           "market_prob_A": null,
           "market": {
             "ml": {
@@ -45877,7 +45002,7 @@ const analyticsData = {
           "latent_strength_A": -9.425415769640134,
           "latent_strength_B": -1.164924748401413,
           "form_state_A": 2,
-          "form_state_B": 1,
+          "form_state_B": 0,
           "entropy_A": 3.321928094887362
         },
         "halves": {
@@ -46318,9 +45443,9 @@ const analyticsData = {
           }
         },
         "margins": {
-          "1-5": 0.10156152683567003,
-          "6-10": 0.043310683815504396,
-          "11+": 0.06866077895497079
+          "1-5": 0.10821196711311175,
+          "6-10": 0.04608119747414749,
+          "11+": 0.07248353661595551
         },
         "formA": [
           {
@@ -46676,7 +45801,7 @@ const analyticsData = {
         "time": "TBD"
       },
       "ml_prob_A": 0.4201289461620019,
-      "mc_win_A": 0.3122,
+      "mc_win_A": 0.3004,
       "shap_explanation": {
         "adj_ortg_10": -0.030299914226175773,
         "adj_drtg_10": -0.050550009805359224,
@@ -46723,9 +45848,9 @@ const analyticsData = {
           "ptsB": 119.46943983088354,
           "total": 233.02478716713307,
           "spread": 5.914092494634005,
-          "win_prob_A": 33.88950828928665,
+          "win_prob_A": 33.977508289286654,
           "ml_prob_A": 0.3546915813273305,
-          "mc_win_A": 0.3312,
+          "mc_win_A": 0.3356,
           "base_win_prob_A": 0.3176976407640042,
           "market_prob_A": null,
           "market": {
@@ -46751,8 +45876,8 @@ const analyticsData = {
           "market_edge": null,
           "latent_strength_A": -1.9556884864469732,
           "latent_strength_B": 6.870047814537148,
-          "form_state_A": 2,
-          "form_state_B": 2,
+          "form_state_A": 0,
+          "form_state_B": 0,
           "entropy_A": 3.321928094887362
         },
         "halves": {
@@ -47571,7 +46696,7 @@ const analyticsData = {
         "time": "TBD"
       },
       "ml_prob_A": 0.3546915813273305,
-      "mc_win_A": 0.3312,
+      "mc_win_A": 0.3356,
       "shap_explanation": {
         "adj_ortg_10": -0.023788632514253436,
         "adj_drtg_10": -0.0022720062205998206,
@@ -47614,14 +46739,14 @@ const analyticsData = {
       "is_odds_fallback": true,
       "prediction": {
         "main": {
-          "ptsA": 125.79507603438867,
-          "ptsB": 113.36684692991956,
+          "ptsA": 125.44507603438868,
+          "ptsB": 113.71684692991956,
           "total": 239.16192296430825,
-          "spread": -12.42822910446911,
-          "win_prob_A": 64.88981573409787,
+          "spread": -11.728229104469122,
+          "win_prob_A": 64.81431085084373,
           "ml_prob_A": 0.5691313020858827,
-          "mc_win_A": 0.5758,
-          "base_win_prob_A": 0.8305750209934579,
+          "mc_win_A": 0.5914,
+          "base_win_prob_A": 0.8176581915516532,
           "market_prob_A": null,
           "market": {
             "ml": {
@@ -47646,7 +46771,7 @@ const analyticsData = {
           "market_edge": null,
           "latent_strength_A": 4.366050665867785,
           "latent_strength_B": -6.94613037736287,
-          "form_state_A": 2,
+          "form_state_A": 1,
           "form_state_B": 1,
           "entropy_A": 3.321928094887362
         },
@@ -48108,9 +47233,9 @@ const analyticsData = {
           }
         },
         "margins": {
-          "1-5": 0.24884321017786223,
-          "6-10": 0.10749378949132815,
-          "11+": 0.18337211591646968
+          "1-5": 0.24598196023039418,
+          "6-10": 0.10612475864757376,
+          "11+": 0.17971335701305574
         },
         "formA": [
           {
@@ -48466,7 +47591,7 @@ const analyticsData = {
         "time": "TBD"
       },
       "ml_prob_A": 0.5691313020858827,
-      "mc_win_A": 0.5758,
+      "mc_win_A": 0.5914,
       "shap_explanation": {
         "adj_ortg_10": 0.020665394672414125,
         "adj_drtg_10": 0.008363303263436421,
@@ -48509,14 +47634,14 @@ const analyticsData = {
       "is_odds_fallback": true,
       "prediction": {
         "main": {
-          "ptsA": 124.86642328772486,
-          "ptsB": 113.73125135243426,
+          "ptsA": 124.51642328772485,
+          "ptsB": 114.08125135243426,
           "total": 238.5976746401591,
-          "spread": -11.1351719352906,
-          "win_prob_A": 65.26029070003305,
+          "spread": -10.435171935290583,
+          "win_prob_A": 64.6927445349722,
           "ml_prob_A": 0.5622340317486269,
-          "mc_win_A": 0.6482,
-          "base_win_prob_A": 0.8061529704200571,
+          "mc_win_A": 0.6412,
+          "base_win_prob_A": 0.7919014315846954,
           "market_prob_A": null,
           "market": {
             "ml": {
@@ -48541,8 +47666,8 @@ const analyticsData = {
           "market_edge": null,
           "latent_strength_A": 11.701044463567804,
           "latent_strength_B": -2.9535234490350355,
-          "form_state_A": 2,
-          "form_state_B": 1,
+          "form_state_A": 0,
+          "form_state_B": 0,
           "entropy_A": 3.321928094887362
         },
         "halves": {
@@ -49073,9 +48198,9 @@ const analyticsData = {
           }
         },
         "margins": {
-          "1-5": 0.2433695688760863,
-          "6-10": 0.10488497319430766,
-          "11+": 0.17650672757767774
+          "1-5": 0.24005865959677486,
+          "6-10": 0.10332543587306135,
+          "11+": 0.1725959501208989
         },
         "formA": [
           {
@@ -49431,7 +48556,7 @@ const analyticsData = {
         "time": "TBD"
       },
       "ml_prob_A": 0.5622340317486269,
-      "mc_win_A": 0.6482,
+      "mc_win_A": 0.6412,
       "shap_explanation": {
         "adj_ortg_10": 0.012376016752410521,
         "adj_drtg_10": 0.012708700655574319,
