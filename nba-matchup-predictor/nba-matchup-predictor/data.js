@@ -42,7 +42,7 @@ const analyticsData = {
       "adj_pace_10": 102.80957461363694,
       "sos_10": -9.250098758164969,
       "latent_strength": 11.188497712009733,
-      "form_state": 2,
+      "form_state": 0,
       "shooting_entropy": 3.321928094887362,
       "factors": {
         "efg": 0.5626566017838438,
@@ -230,7 +230,7 @@ const analyticsData = {
       "adj_pace_10": 100.58998487004719,
       "sos_10": 5.017274364988298,
       "latent_strength": -13.547446377571957,
-      "form_state": 1,
+      "form_state": 2,
       "shooting_entropy": 3.321928094887362,
       "factors": {
         "efg": 0.518543216502516,
@@ -418,7 +418,7 @@ const analyticsData = {
       "adj_pace_10": 96.89706179312411,
       "sos_10": -1.1461543075564808,
       "latent_strength": 7.091850752870968,
-      "form_state": 0,
+      "form_state": 1,
       "shooting_entropy": 3.321928094887362,
       "factors": {
         "efg": 0.5555151899161151,
@@ -606,7 +606,7 @@ const analyticsData = {
       "adj_pace_10": 99.61504835270482,
       "sos_10": -0.5873290595574725,
       "latent_strength": 8.583838975026982,
-      "form_state": 2,
+      "form_state": 1,
       "shooting_entropy": 3.321928094887362,
       "factors": {
         "efg": 0.5501519471473828,
@@ -794,7 +794,7 @@ const analyticsData = {
       "adj_pace_10": 105.33777974184207,
       "sos_10": 0.12609118927576074,
       "latent_strength": -2.9535234490350355,
-      "form_state": 2,
+      "form_state": 1,
       "shooting_entropy": 3.321928094887362,
       "factors": {
         "efg": 0.551011335857835,
@@ -1170,7 +1170,7 @@ const analyticsData = {
       "adj_pace_10": 102.44666860586938,
       "sos_10": 5.670759128668195,
       "latent_strength": -10.618255735009239,
-      "form_state": 0,
+      "form_state": 2,
       "shooting_entropy": 3.321928094887362,
       "factors": {
         "efg": 0.497388539687562,
@@ -1358,7 +1358,7 @@ const analyticsData = {
       "adj_pace_10": 104.27036480840103,
       "sos_10": 3.453082192613934,
       "latent_strength": 5.837411202872655,
-      "form_state": 1,
+      "form_state": 0,
       "shooting_entropy": 3.321928094887362,
       "factors": {
         "efg": 0.568796185515523,
@@ -1546,7 +1546,7 @@ const analyticsData = {
       "adj_pace_10": 100.27439512645745,
       "sos_10": -1.4079026901994962,
       "latent_strength": 7.5024314190974115,
-      "form_state": 2,
+      "form_state": 1,
       "shooting_entropy": 3.321928094887362,
       "factors": {
         "efg": 0.5496121611539099,
@@ -1734,7 +1734,7 @@ const analyticsData = {
       "adj_pace_10": 100.78352333158567,
       "sos_10": -1.1071306320688743,
       "latent_strength": -2.8732842108687136,
-      "form_state": 2,
+      "form_state": 0,
       "shooting_entropy": 3.321928094887362,
       "factors": {
         "efg": 0.5309610017743458,
@@ -1922,7 +1922,7 @@ const analyticsData = {
       "adj_pace_10": 99.45042623199583,
       "sos_10": 1.6334978935257922,
       "latent_strength": -3.0522040387036955,
-      "form_state": 0,
+      "form_state": 2,
       "shooting_entropy": 3.321928094887362,
       "factors": {
         "efg": 0.5268050399579487,
@@ -2486,7 +2486,7 @@ const analyticsData = {
       "adj_pace_10": 101.75295922902154,
       "sos_10": -2.7034910652100628,
       "latent_strength": 6.870047814537148,
-      "form_state": 0,
+      "form_state": 2,
       "shooting_entropy": 3.321928094887362,
       "factors": {
         "efg": 0.5780753275432202,
@@ -2674,7 +2674,7 @@ const analyticsData = {
       "adj_pace_10": 103.37819246576208,
       "sos_10": -3.993266010038102,
       "latent_strength": -8.587878479366402,
-      "form_state": 2,
+      "form_state": 1,
       "shooting_entropy": 3.321928094887362,
       "factors": {
         "efg": 0.5443658578662921,
@@ -2862,7 +2862,7 @@ const analyticsData = {
       "adj_pace_10": 104.84507366916053,
       "sos_10": -2.2285996537857087,
       "latent_strength": 3.346266748432738,
-      "form_state": 1,
+      "form_state": 0,
       "shooting_entropy": 3.321928094887362,
       "factors": {
         "efg": 0.5384286060508854,
@@ -3050,7 +3050,7 @@ const analyticsData = {
       "adj_pace_10": 99.74608743414977,
       "sos_10": 2.0991903859160606,
       "latent_strength": -9.425415769640134,
-      "form_state": 0,
+      "form_state": 1,
       "shooting_entropy": 3.321928094887362,
       "factors": {
         "efg": 0.5528536475022033,
@@ -3614,7 +3614,7 @@ const analyticsData = {
       "adj_pace_10": 99.22293524829601,
       "sos_10": -1.0037607266162287,
       "latent_strength": 10.342643187752282,
-      "form_state": 0,
+      "form_state": 1,
       "shooting_entropy": 3.321928094887362,
       "factors": {
         "efg": 0.5599335781178418,
@@ -3990,7 +3990,7 @@ const analyticsData = {
       "adj_pace_10": 103.6831130751754,
       "sos_10": -0.47402304588076155,
       "latent_strength": 3.8521453438927282,
-      "form_state": 1,
+      "form_state": 0,
       "shooting_entropy": 3.321928094887362,
       "factors": {
         "efg": 0.5409368307683738,
@@ -4554,7 +4554,7 @@ const analyticsData = {
       "adj_pace_10": 103.13666860586937,
       "sos_10": -2.63007257569559,
       "latent_strength": 1.2594966904526308,
-      "form_state": 0,
+      "form_state": 1,
       "shooting_entropy": 3.321928094887362,
       "factors": {
         "efg": 0.5278167610573037,
@@ -4930,7 +4930,7 @@ const analyticsData = {
       "adj_pace_10": 101.60993442865419,
       "sos_10": 3.510138994177261,
       "latent_strength": 11.701044463567804,
-      "form_state": 2,
+      "form_state": 0,
       "shooting_entropy": 3.321928094887362,
       "factors": {
         "efg": 0.5857406442859878,
@@ -5118,7 +5118,7 @@ const analyticsData = {
       "adj_pace_10": 100.3344781800478,
       "sos_10": 3.047519908876628,
       "latent_strength": 1.9461049922231322,
-      "form_state": 0,
+      "form_state": 1,
       "shooting_entropy": 3.321928094887362,
       "factors": {
         "efg": 0.5427073718696395,
@@ -22849,4471 +22849,6 @@ const analyticsData = {
   ],
   "upcoming_matches": [
     {
-      "matchId": "odds_73682600",
-      "matchTime": 1798218000,
-      "gameStatus": "05:00 PM ET",
-      "homeTeam": "NYK",
-      "awayTeam": "SAS",
-      "homeName": "New York Knicks",
-      "awayName": "San Antonio Spurs",
-      "is_odds_fallback": true,
-      "prediction": {
-        "main": {
-          "ptsA": 116.65350181930825,
-          "ptsB": 116.26796303559281,
-          "total": 232.92146485490105,
-          "spread": -0.3855387837154325,
-          "win_prob_A": 54.29554758377424,
-          "ml_prob_A": 0.5814415938849797,
-          "mc_win_A": 0.492,
-          "base_win_prob_A": 0.5127822629841753,
-          "market_prob_A": null,
-          "market": {
-            "ml": {
-              "home": null,
-              "away": null
-            },
-            "spread": {
-              "hdp": null,
-              "home": null,
-              "away": null
-            },
-            "total": {
-              "hdp": null,
-              "over": null,
-              "under": null
-            }
-          }
-        },
-        "advanced": {
-          "blowout_risk": 0.11853559847642359,
-          "recommended_bet": 0.0,
-          "market_edge": null,
-          "latent_strength_A": 10.342643187752282,
-          "latent_strength_B": 11.701044463567804,
-          "form_state_A": 0,
-          "form_state_B": 2,
-          "entropy_A": 3.321928094887362
-        },
-        "halves": {
-          "h1_ptsA": 57.861019709732936,
-          "h1_ptsB": 57.699712717717595,
-          "h2_ptsA": 57.861019709732936,
-          "h2_ptsB": 57.699712717717595
-        },
-        "quarters": [
-          {
-            "q": 1,
-            "ptsA": 28.930509854866468,
-            "ptsB": 28.849856358858798
-          },
-          {
-            "q": 2,
-            "ptsA": 28.930509854866468,
-            "ptsB": 28.849856358858798
-          },
-          {
-            "q": 3,
-            "ptsA": 28.930509854866468,
-            "ptsB": 28.849856358858798
-          },
-          {
-            "q": 4,
-            "ptsA": 28.930509854866468,
-            "ptsB": 28.849856358858798
-          }
-        ],
-        "players": [
-          {
-            "player": "Ariel Hukporti",
-            "team": "NYK",
-            "proj_pts": 0.9712514472338294,
-            "proj_reb": 2.327665469183538,
-            "proj_ast": 0.40481138594496313,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Dillon Jones",
-            "team": "NYK",
-            "proj_pts": 1.359752026127361,
-            "proj_reb": 1.2144341578348894,
-            "proj_ast": 0.8096227718899263,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Guerschon Yabusele",
-            "team": "NYK",
-            "proj_pts": 1.5540023155741272,
-            "proj_reb": 1.9228540832385748,
-            "proj_ast": 0.30360853945872235,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Jalen Brunson",
-            "team": "NYK",
-            "proj_pts": 23.40715987833529,
-            "proj_reb": 3.9469110129633904,
-            "proj_ast": 9.209459030247912,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Jeremy Sochan",
-            "team": "NYK",
-            "proj_pts": 1.2626268814039783,
-            "proj_reb": 1.3156370043211303,
-            "proj_ast": 0.40481138594496313,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Jordan Clarkson",
-            "team": "NYK",
-            "proj_pts": 8.061387012040784,
-            "proj_reb": 1.2144341578348894,
-            "proj_ast": 0.8096227718899263,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Jose Alvarado",
-            "team": "NYK",
-            "proj_pts": 3.6907554994885516,
-            "proj_reb": 1.1132313113486487,
-            "proj_ast": 4.250519552422113,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Josh Hart",
-            "team": "NYK",
-            "proj_pts": 12.820519103486546,
-            "proj_reb": 8.197430565385503,
-            "proj_ast": 4.452925245394595,
-            "status": "Out",
-            "injury": "Knee",
-            "market_line": null
-          },
-          {
-            "player": "Karl-Anthony Towns",
-            "team": "NYK",
-            "proj_pts": 19.813529523570118,
-            "proj_reb": 12.852761503752578,
-            "proj_ast": 3.137288241073464,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Kevin McCullar Jr.",
-            "team": "NYK",
-            "proj_pts": 0.7770011577870636,
-            "proj_reb": 0.6072170789174447,
-            "proj_ast": 0.40481138594496313,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Landry Shamet",
-            "team": "NYK",
-            "proj_pts": 8.741263025104464,
-            "proj_reb": 1.9228540832385748,
-            "proj_ast": 1.2144341578348894,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Mikal Bridges",
-            "team": "NYK",
-            "proj_pts": 9.712514472338293,
-            "proj_reb": 4.250519552422113,
-            "proj_ast": 2.833679701614742,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Miles McBride",
-            "team": "NYK",
-            "proj_pts": 13.20901968238008,
-            "proj_reb": 2.6312740086422606,
-            "proj_ast": 3.8457081664771495,
-            "status": "Out",
-            "injury": "Pelvis",
-            "market_line": null
-          },
-          {
-            "player": "Mitchell Robinson",
-            "team": "NYK",
-            "proj_pts": 6.216009262296509,
-            "proj_reb": 9.715473262679115,
-            "proj_ast": 1.1132313113486487,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Mohamed Diawara",
-            "team": "NYK",
-            "proj_pts": 5.924633828126359,
-            "proj_reb": 2.1252597762110566,
-            "proj_ast": 0.910825618376167,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "OG Anunoby",
-            "team": "NYK",
-            "proj_pts": 19.327903799953205,
-            "proj_reb": 5.667359403229484,
-            "proj_ast": 2.0240569297248157,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Pac\u00f4me Dadiet",
-            "team": "NYK",
-            "proj_pts": 2.2338783286378074,
-            "proj_reb": 0.910825618376167,
-            "proj_ast": 0.40481138594496313,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Tosan Evbuomwan",
-            "team": "NYK",
-            "proj_pts": 0.0,
-            "proj_reb": 0.40481138594496313,
-            "proj_ast": 0.0,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Trey Jemison III",
-            "team": "NYK",
-            "proj_pts": 0.8741263025104464,
-            "proj_reb": 1.416839850807371,
-            "proj_ast": 0.30360853945872235,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Tyler Kolek",
-            "team": "NYK",
-            "proj_pts": 1.4568771708507442,
-            "proj_reb": 0.5060142324312039,
-            "proj_ast": 2.1252597762110566,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Bismack Biyombo",
-            "team": "SAS",
-            "proj_pts": 0.7554776718249758,
-            "proj_reb": 1.2144341578348894,
-            "proj_ast": 0.20240569297248157,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Carter Bryant",
-            "team": "SAS",
-            "proj_pts": 6.421560210512294,
-            "proj_reb": 3.744505319990909,
-            "proj_ast": 0.910825618376167,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "David Jones Garcia",
-            "team": "SAS",
-            "proj_pts": 2.5497371424092936,
-            "proj_reb": 1.2144341578348894,
-            "proj_ast": 1.6192455437798525,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "De'Aaron Fox",
-            "team": "SAS",
-            "proj_pts": 17.753725287886933,
-            "proj_reb": 3.744505319990909,
-            "proj_ast": 6.982996407550615,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Devin Vassell",
-            "team": "SAS",
-            "proj_pts": 13.126424547958955,
-            "proj_reb": 4.250519552422113,
-            "proj_ast": 3.0360853945872233,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Dylan Harper",
-            "team": "SAS",
-            "proj_pts": 12.087642749199613,
-            "proj_reb": 3.238491087559705,
-            "proj_ast": 4.655330938367076,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Harrison Barnes",
-            "team": "SAS",
-            "proj_pts": 8.026950263140368,
-            "proj_reb": 2.833679701614742,
-            "proj_ast": 1.7204483902660932,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Harrison Ingram",
-            "team": "SAS",
-            "proj_pts": 1.6998247616061954,
-            "proj_reb": 0.6072170789174447,
-            "proj_ast": 0.20240569297248157,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Jeremy Sochan",
-            "team": "SAS",
-            "proj_pts": 0.9443470897812197,
-            "proj_reb": 1.0120284648624078,
-            "proj_ast": 0.30360853945872235,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Jordan McLaughlin",
-            "team": "SAS",
-            "proj_pts": 1.5109553436499517,
-            "proj_reb": 0.6072170789174447,
-            "proj_ast": 0.7084199254036855,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Julian Champagnie",
-            "team": "SAS",
-            "proj_pts": 9.53790560679032,
-            "proj_reb": 5.768562249715725,
-            "proj_ast": 1.416839850807371,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Keldon Johnson",
-            "team": "SAS",
-            "proj_pts": 9.915644442702806,
-            "proj_reb": 4.756533784853317,
-            "proj_ast": 0.7084199254036855,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Kelly Olynyk",
-            "team": "SAS",
-            "proj_pts": 2.4553024334311715,
-            "proj_reb": 1.821651236752334,
-            "proj_ast": 0.910825618376167,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Lindy Waters III",
-            "team": "SAS",
-            "proj_pts": 2.6441718513874153,
-            "proj_reb": 0.5060142324312039,
-            "proj_ast": 0.5060142324312039,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Luke Kornet",
-            "team": "SAS",
-            "proj_pts": 3.966257777081123,
-            "proj_reb": 4.554128091880835,
-            "proj_ast": 1.5180426972936116,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Mason Plumlee",
-            "team": "SAS",
-            "proj_pts": 1.9831288885405616,
-            "proj_reb": 3.5420996270184273,
-            "proj_ast": 1.416839850807371,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Riley Minix",
-            "team": "SAS",
-            "proj_pts": 2.833041269343659,
-            "proj_reb": 0.6746856432416052,
-            "proj_ast": 0.3373428216208026,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Stanley Umude",
-            "team": "SAS",
-            "proj_pts": 0.9443470897812197,
-            "proj_reb": 0.0,
-            "proj_ast": 0.5060142324312039,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Stephon Castle",
-            "team": "SAS",
-            "proj_pts": 14.82624930956515,
-            "proj_reb": 5.566156556743243,
-            "proj_ast": 8.602241951330466,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Victor Wembanyama",
-            "team": "SAS",
-            "proj_pts": 23.703111953508618,
-            "proj_reb": 10.828704574027762,
-            "proj_ast": 3.238491087559705,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          }
-        ],
-        "factors": {
-          "teamA": {
-            "efg": 0.5599335781178418,
-            "tov": 0.12835313397666637,
-            "orb": 0.32082751362126644,
-            "ftr": 0.21759832748233188,
-            "sos": -1.0037607266162287,
-            "rest": 283,
-            "is_b2b": 0,
-            "ml_influence": {
-              "roll_efg_pct_10": 0.0006650460826654126,
-              "roll_tov_pct_10": 0.005890778736971925,
-              "roll_orb_pct_10": 0.012151026804196476,
-              "roll_ft_rate_10": -0.00307245687988285,
-              "p_tov": -0.0007258274522750696
-            }
-          },
-          "teamB": {
-            "efg": 0.5857406442859878,
-            "tov": 0.11148269222701508,
-            "orb": 0.24598345442841113,
-            "ftr": 0.2610124461852198,
-            "sos": 3.510138994177261,
-            "rest": 283,
-            "is_b2b": 0
-          }
-        },
-        "margins": {
-          "1-5": 0.16526775139884428,
-          "6-10": 0.06969774046523526,
-          "11+": 0.10405951532743024
-        },
-        "formA": [
-          {
-            "date": "2026-03-01",
-            "opponent": "SAS",
-            "result": "W",
-            "score": "114-89",
-            "quarters": [
-              28,
-              28,
-              28,
-              28
-            ],
-            "halves": [
-              56,
-              56
-            ]
-          },
-          {
-            "date": "2026-03-03",
-            "opponent": "TOR",
-            "result": "W",
-            "score": "111-95",
-            "quarters": [
-              27,
-              27,
-              27,
-              27
-            ],
-            "halves": [
-              54,
-              54
-            ]
-          },
-          {
-            "date": "2026-03-04",
-            "opponent": "OKC",
-            "result": "L",
-            "score": "100-103",
-            "quarters": [
-              25,
-              25,
-              25,
-              25
-            ],
-            "halves": [
-              50,
-              50
-            ]
-          },
-          {
-            "date": "2026-03-06",
-            "opponent": "DEN",
-            "result": "W",
-            "score": "142-103",
-            "quarters": [
-              35,
-              35,
-              35,
-              35
-            ],
-            "halves": [
-              70,
-              70
-            ]
-          },
-          {
-            "date": "2026-03-08",
-            "opponent": "LAL",
-            "result": "L",
-            "score": "97-110",
-            "quarters": [
-              24,
-              24,
-              24,
-              24
-            ],
-            "halves": [
-              48,
-              48
-            ]
-          },
-          {
-            "date": "2026-03-09",
-            "opponent": "LAC",
-            "result": "L",
-            "score": "118-126",
-            "quarters": [
-              29,
-              29,
-              29,
-              29
-            ],
-            "halves": [
-              58,
-              58
-            ]
-          },
-          {
-            "date": "2026-03-11",
-            "opponent": "UTA",
-            "result": "W",
-            "score": "134-117",
-            "quarters": [
-              33,
-              33,
-              33,
-              33
-            ],
-            "halves": [
-              66,
-              66
-            ]
-          },
-          {
-            "date": "2026-03-13",
-            "opponent": "IND",
-            "result": "W",
-            "score": "101-92",
-            "quarters": [
-              25,
-              25,
-              25,
-              25
-            ],
-            "halves": [
-              50,
-              50
-            ]
-          },
-          {
-            "date": "2026-03-15",
-            "opponent": "GSW",
-            "result": "W",
-            "score": "110-107",
-            "quarters": [
-              27,
-              27,
-              27,
-              27
-            ],
-            "halves": [
-              54,
-              54
-            ]
-          },
-          {
-            "date": "2026-03-17",
-            "opponent": "IND",
-            "result": "W",
-            "score": "136-110",
-            "quarters": [
-              34,
-              34,
-              34,
-              34
-            ],
-            "halves": [
-              68,
-              68
-            ]
-          }
-        ],
-        "formB": [
-          {
-            "date": "2026-03-01",
-            "opponent": "NYK",
-            "result": "L",
-            "score": "89-114",
-            "quarters": [
-              22,
-              22,
-              22,
-              22
-            ],
-            "halves": [
-              44,
-              44
-            ]
-          },
-          {
-            "date": "2026-03-03",
-            "opponent": "PHI",
-            "result": "W",
-            "score": "131-91",
-            "quarters": [
-              32,
-              32,
-              32,
-              32
-            ],
-            "halves": [
-              64,
-              64
-            ]
-          },
-          {
-            "date": "2026-03-05",
-            "opponent": "DET",
-            "result": "W",
-            "score": "121-106",
-            "quarters": [
-              30,
-              30,
-              30,
-              30
-            ],
-            "halves": [
-              60,
-              60
-            ]
-          },
-          {
-            "date": "2026-03-06",
-            "opponent": "LAC",
-            "result": "W",
-            "score": "116-112",
-            "quarters": [
-              29,
-              29,
-              29,
-              29
-            ],
-            "halves": [
-              58,
-              58
-            ]
-          },
-          {
-            "date": "2026-03-08",
-            "opponent": "HOU",
-            "result": "W",
-            "score": "145-120",
-            "quarters": [
-              36,
-              36,
-              36,
-              36
-            ],
-            "halves": [
-              72,
-              72
-            ]
-          },
-          {
-            "date": "2026-03-10",
-            "opponent": "BOS",
-            "result": "W",
-            "score": "125-116",
-            "quarters": [
-              31,
-              31,
-              31,
-              31
-            ],
-            "halves": [
-              62,
-              62
-            ]
-          },
-          {
-            "date": "2026-03-12",
-            "opponent": "DEN",
-            "result": "L",
-            "score": "131-136",
-            "quarters": [
-              32,
-              32,
-              32,
-              32
-            ],
-            "halves": [
-              64,
-              64
-            ]
-          },
-          {
-            "date": "2026-03-14",
-            "opponent": "CHA",
-            "result": "W",
-            "score": "115-102",
-            "quarters": [
-              28,
-              28,
-              28,
-              28
-            ],
-            "halves": [
-              56,
-              56
-            ]
-          },
-          {
-            "date": "2026-03-16",
-            "opponent": "LAC",
-            "result": "W",
-            "score": "119-115",
-            "quarters": [
-              29,
-              29,
-              29,
-              29
-            ],
-            "halves": [
-              58,
-              58
-            ]
-          },
-          {
-            "date": "2026-03-17",
-            "opponent": "SAC",
-            "result": "W",
-            "score": "132-104",
-            "quarters": [
-              33,
-              33,
-              33,
-              33
-            ],
-            "halves": [
-              66,
-              66
-            ]
-          }
-        ],
-        "shap_explanation": {
-          "adj_ortg_10": 0.02600713339246564,
-          "adj_drtg_10": 0.036286809296782394,
-          "adj_pace_10": 0.004837441381928293,
-          "net_rating": 0.020763591426311016,
-          "roll_efg_pct_10": 0.0006650460826654126,
-          "roll_tov_pct_10": 0.005890778736971925,
-          "roll_orb_pct_10": 0.012151026804196476,
-          "roll_ft_rate_10": -0.00307245687988285,
-          "sos_10": -0.004578278040748813,
-          "is_b2b": 0.0007442349372151114,
-          "p_pts": 0.009136988327366495,
-          "p_reb": 0.0037210490316103772,
-          "p_ast": -0.01477759919744912,
-          "p_stl": 0.005687883647106453,
-          "p_blk": 7.429884284547939e-05,
-          "p_tov": -0.0007258274522750696,
-          "p_pf": -0.005178847201016836,
-          "p_pm": 0.008695128278097713,
-          "p_usage": 0.005223708412496535,
-          "p_eff": 0.006428462446915262,
-          "opp_adj_ortg_10": -0.03463704675350215,
-          "opp_adj_drtg_10": -0.02988792323415076,
-          "opp_sos_10": 0.0049811536476394025,
-          "opp_is_b2b": -0.000935056158733687
-        },
-        "match_id": "odds_73682600",
-        "time": "TBD"
-      },
-      "ml_prob_A": 0.5814415938849797,
-      "mc_win_A": 0.492,
-      "shap_explanation": {
-        "adj_ortg_10": 0.02600713339246564,
-        "adj_drtg_10": 0.036286809296782394,
-        "adj_pace_10": 0.004837441381928293,
-        "net_rating": 0.020763591426311016,
-        "roll_efg_pct_10": 0.0006650460826654126,
-        "roll_tov_pct_10": 0.005890778736971925,
-        "roll_orb_pct_10": 0.012151026804196476,
-        "roll_ft_rate_10": -0.00307245687988285,
-        "sos_10": -0.004578278040748813,
-        "is_b2b": 0.0007442349372151114,
-        "p_pts": 0.009136988327366495,
-        "p_reb": 0.0037210490316103772,
-        "p_ast": -0.01477759919744912,
-        "p_stl": 0.005687883647106453,
-        "p_blk": 7.429884284547939e-05,
-        "p_tov": -0.0007258274522750696,
-        "p_pf": -0.005178847201016836,
-        "p_pm": 0.008695128278097713,
-        "p_usage": 0.005223708412496535,
-        "p_eff": 0.006428462446915262,
-        "opp_adj_ortg_10": -0.03463704675350215,
-        "opp_adj_drtg_10": -0.02988792323415076,
-        "opp_sos_10": 0.0049811536476394025,
-        "opp_is_b2b": -0.000935056158733687
-      },
-      "is_b2b_home": 0,
-      "is_b2b_away": 0,
-      "rest_home": 283,
-      "rest_away": 283
-    },
-    {
-      "matchId": "odds_73682658",
-      "matchTime": 1798227000,
-      "gameStatus": "07:30 PM ET",
-      "homeTeam": "BOS",
-      "awayTeam": "MIA",
-      "homeName": "Boston Celtics",
-      "awayName": "Miami Heat",
-      "is_odds_fallback": true,
-      "prediction": {
-        "main": {
-          "ptsA": 120.19603861439114,
-          "ptsB": 112.79642212917152,
-          "total": 232.99246074356267,
-          "spread": -7.3996164852196245,
-          "win_prob_A": 58.758559216427095,
-          "ml_prob_A": 0.5272422254531699,
-          "mc_win_A": 0.5374,
-          "base_win_prob_A": 0.7216149314589533,
-          "market_prob_A": null,
-          "market": {
-            "ml": {
-              "home": null,
-              "away": null
-            },
-            "spread": {
-              "hdp": null,
-              "home": null,
-              "away": null
-            },
-            "total": {
-              "hdp": null,
-              "over": null,
-              "under": null
-            }
-          }
-        },
-        "advanced": {
-          "blowout_risk": 0.11853559847642359,
-          "recommended_bet": 0.0,
-          "market_edge": null,
-          "latent_strength_A": 7.091850752870968,
-          "latent_strength_B": 3.346266748432738,
-          "form_state_A": 0,
-          "form_state_B": 1,
-          "entropy_A": 3.321928094887362
-        },
-        "halves": {
-          "h1_ptsA": 58.2197338593275,
-          "h1_ptsB": 57.37649651245383,
-          "h2_ptsA": 58.2197338593275,
-          "h2_ptsB": 57.37649651245383
-        },
-        "quarters": [
-          {
-            "q": 1,
-            "ptsA": 29.10986692966375,
-            "ptsB": 28.688248256226917
-          },
-          {
-            "q": 2,
-            "ptsA": 29.10986692966375,
-            "ptsB": 28.688248256226917
-          },
-          {
-            "q": 3,
-            "ptsA": 29.10986692966375,
-            "ptsB": 28.688248256226917
-          },
-          {
-            "q": 4,
-            "ptsA": 29.10986692966375,
-            "ptsB": 28.688248256226917
-          }
-        ],
-        "players": [
-          {
-            "player": "Amari Williams",
-            "team": "BOS",
-            "proj_pts": 1.4981929543402628,
-            "proj_reb": 2.082025313553939,
-            "proj_ast": 0.5205063283884848,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Anfernee Simons",
-            "team": "BOS",
-            "proj_pts": 16.879640618900293,
-            "proj_reb": 2.810734173297818,
-            "proj_ast": 1.8738227821985451,
-            "status": "Out",
-            "injury": "Wrist",
-            "market_line": null
-          },
-          {
-            "player": "Baylor Scheierman",
-            "team": "BOS",
-            "proj_pts": 8.989157726041578,
-            "proj_reb": 5.829670877951029,
-            "proj_ast": 2.9148354389755147,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Chris Boucher",
-            "team": "BOS",
-            "proj_pts": 2.330522373418187,
-            "proj_reb": 2.082025313553939,
-            "proj_ast": 0.34700421892565647,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Dalano Banton",
-            "team": "BOS",
-            "proj_pts": 1.9975906057870172,
-            "proj_reb": 0.2082025313553939,
-            "proj_ast": 0.8328101254215756,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Derrick White",
-            "team": "BOS",
-            "proj_pts": 19.57638793671277,
-            "proj_reb": 4.580455689818666,
-            "proj_ast": 5.829670877951029,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Hugo Gonz\u00e1lez",
-            "team": "BOS",
-            "proj_pts": 5.493374165914298,
-            "proj_reb": 4.3722531584632724,
-            "proj_ast": 0.7287088597438787,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Jaylen Brown",
-            "team": "BOS",
-            "proj_pts": 24.370605390601607,
-            "proj_reb": 7.495291128794181,
-            "proj_ast": 6.766582269050302,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Jayson Tatum",
-            "team": "BOS",
-            "proj_pts": 19.975906057870173,
-            "proj_reb": 8.53630378557115,
-            "proj_ast": 4.580455689818666,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "John Tonje",
-            "team": "BOS",
-            "proj_pts": 0.665863535262339,
-            "proj_reb": 0.6940084378513129,
-            "proj_ast": 0.34700421892565647,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Jordan Walsh",
-            "team": "BOS",
-            "proj_pts": 3.695542620705982,
-            "proj_reb": 3.0189367046532114,
-            "proj_ast": 0.2082025313553939,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Josh Minott",
-            "team": "BOS",
-            "proj_pts": 2.3971087269444205,
-            "proj_reb": 1.1451139224546665,
-            "proj_ast": 0.2082025313553939,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Luka Garza",
-            "team": "BOS",
-            "proj_pts": 6.4921694688078055,
-            "proj_reb": 3.0189367046532114,
-            "proj_ast": 0.9369113910992726,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Max Shulga",
-            "team": "BOS",
-            "proj_pts": 0.0,
-            "proj_reb": 0.0,
-            "proj_ast": 0.0,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Neemias Queta",
-            "team": "BOS",
-            "proj_pts": 10.48735068038184,
-            "proj_reb": 8.119898722860363,
-            "proj_ast": 1.5615189851654543,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Nikola Vu\u010devi\u0107",
-            "team": "BOS",
-            "proj_pts": 10.28759161980314,
-            "proj_reb": 7.078886066083393,
-            "proj_ast": 1.8738227821985451,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Payton Pritchard",
-            "team": "BOS",
-            "proj_pts": 12.285182225590157,
-            "proj_reb": 3.5394430330416964,
-            "proj_ast": 5.205063283884847,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Ron Harper Jr.",
-            "team": "BOS",
-            "proj_pts": 4.8940969841781925,
-            "proj_reb": 1.2492151881323634,
-            "proj_ast": 0.6246075940661817,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Sam Hauser",
-            "team": "BOS",
-            "proj_pts": 9.188916786620279,
-            "proj_reb": 4.996860752529454,
-            "proj_ast": 1.4574177194877573,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Xavier Tillman",
-            "team": "BOS",
-            "proj_pts": 1.598072484629614,
-            "proj_reb": 1.4574177194877573,
-            "proj_ast": 0.31230379703309086,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Andrew Wiggins",
-            "team": "MIA",
-            "proj_pts": 16.92754579060386,
-            "proj_reb": 6.4542784720172115,
-            "proj_ast": 2.6025316419424236,
-            "status": "Questionable",
-            "injury": "Toe",
-            "market_line": null
-          },
-          {
-            "player": "Bam Adebayo",
-            "team": "MIA",
-            "proj_pts": 28.41055930937607,
-            "proj_reb": 9.88962023938121,
-            "proj_ast": 2.9148354389755147,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Davion Mitchell",
-            "team": "MIA",
-            "proj_pts": 8.612260139079156,
-            "proj_reb": 3.2271392360086057,
-            "proj_ast": 4.684556955496363,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Dru Smith",
-            "team": "MIA",
-            "proj_pts": 4.553608809168289,
-            "proj_reb": 2.810734173297818,
-            "proj_ast": 2.082025313553939,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Jahmir Young",
-            "team": "MIA",
-            "proj_pts": 1.7818469253267222,
-            "proj_reb": 0.31230379703309086,
-            "proj_ast": 0.5205063283884848,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Jaime Jaquez Jr.",
-            "team": "MIA",
-            "proj_pts": 14.848724377722686,
-            "proj_reb": 4.164050627107878,
-            "proj_ast": 5.725569612273333,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Kasparas Jaku\u010dionis",
-            "team": "MIA",
-            "proj_pts": 7.226379197158373,
-            "proj_reb": 3.3312405016863025,
-            "proj_ast": 2.290227844909333,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Kel'el Ware",
-            "team": "MIA",
-            "proj_pts": 10.592090056108848,
-            "proj_reb": 9.785518973703514,
-            "proj_ast": 0.6246075940661817,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Keshad Johnson",
-            "team": "MIA",
-            "proj_pts": 4.949574792574229,
-            "proj_reb": 1.5615189851654543,
-            "proj_ast": 0.2082025313553939,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Myron Gardner",
-            "team": "MIA",
-            "proj_pts": 2.4747873962871143,
-            "proj_reb": 3.3312405016863025,
-            "proj_ast": 0.8328101254215756,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Nikola Jovi\u0107",
-            "team": "MIA",
-            "proj_pts": 4.157642825762352,
-            "proj_reb": 2.290227844909333,
-            "proj_ast": 0.7287088597438787,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Norman Powell",
-            "team": "MIA",
-            "proj_pts": 19.204350195188006,
-            "proj_reb": 3.1230379703309086,
-            "proj_ast": 2.290227844909333,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Pelle Larsson",
-            "team": "MIA",
-            "proj_pts": 13.4628434358019,
-            "proj_reb": 3.435341767363999,
-            "proj_ast": 3.5394430330416964,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Simone Fontecchio",
-            "team": "MIA",
-            "proj_pts": 7.721336676415796,
-            "proj_reb": 2.3943291105870297,
-            "proj_ast": 0.9369113910992726,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Trevor Keels",
-            "team": "MIA",
-            "proj_pts": 0.0,
-            "proj_reb": 0.5205063283884848,
-            "proj_ast": 0.0,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Tyler Herro",
-            "team": "MIA",
-            "proj_pts": 20.392248145405823,
-            "proj_reb": 5.100962018207151,
-            "proj_ast": 5.309164549562544,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Vladislav Goldin",
-            "team": "MIA",
-            "proj_pts": 0.7919319668118766,
-            "proj_reb": 0.8328101254215756,
-            "proj_ast": 0.4164050627107878,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          }
-        ],
-        "factors": {
-          "teamA": {
-            "efg": 0.5555151899161151,
-            "tov": 0.1159373669197821,
-            "orb": 0.2848773247368937,
-            "ftr": 0.23009417581054165,
-            "sos": -1.1461543075564808,
-            "rest": 284,
-            "is_b2b": 0,
-            "ml_influence": {
-              "roll_efg_pct_10": 0.004484358559062543,
-              "roll_tov_pct_10": 0.014960994741056482,
-              "roll_orb_pct_10": 0.003518376154633529,
-              "roll_ft_rate_10": -0.0018498010867266145,
-              "p_tov": -0.004777095482725713
-            }
-          },
-          "teamB": {
-            "efg": 0.5384286060508854,
-            "tov": 0.10878448158069254,
-            "orb": 0.27475328913557406,
-            "ftr": 0.32243325939884065,
-            "sos": -2.2285996537857087,
-            "rest": 283,
-            "is_b2b": 0
-          }
-        },
-        "margins": {
-          "1-5": 0.2227556084284363,
-          "6-10": 0.09532732636243917,
-          "11+": 0.15410233515281932
-        },
-        "formA": [
-          {
-            "date": "2026-02-27",
-            "opponent": "BKN",
-            "result": "W",
-            "score": "148-111",
-            "quarters": [
-              37,
-              37,
-              37,
-              37
-            ],
-            "halves": [
-              74,
-              74
-            ]
-          },
-          {
-            "date": "2026-03-01",
-            "opponent": "PHI",
-            "result": "W",
-            "score": "114-98",
-            "quarters": [
-              28,
-              28,
-              28,
-              28
-            ],
-            "halves": [
-              56,
-              56
-            ]
-          },
-          {
-            "date": "2026-03-02",
-            "opponent": "MIL",
-            "result": "W",
-            "score": "108-81",
-            "quarters": [
-              27,
-              27,
-              27,
-              27
-            ],
-            "halves": [
-              54,
-              54
-            ]
-          },
-          {
-            "date": "2026-03-04",
-            "opponent": "CHA",
-            "result": "L",
-            "score": "89-118",
-            "quarters": [
-              22,
-              22,
-              22,
-              22
-            ],
-            "halves": [
-              44,
-              44
-            ]
-          },
-          {
-            "date": "2026-03-06",
-            "opponent": "DAL",
-            "result": "W",
-            "score": "120-100",
-            "quarters": [
-              30,
-              30,
-              30,
-              30
-            ],
-            "halves": [
-              60,
-              60
-            ]
-          },
-          {
-            "date": "2026-03-08",
-            "opponent": "CLE",
-            "result": "W",
-            "score": "109-98",
-            "quarters": [
-              27,
-              27,
-              27,
-              27
-            ],
-            "halves": [
-              54,
-              54
-            ]
-          },
-          {
-            "date": "2026-03-10",
-            "opponent": "SAS",
-            "result": "L",
-            "score": "116-125",
-            "quarters": [
-              29,
-              29,
-              29,
-              29
-            ],
-            "halves": [
-              58,
-              58
-            ]
-          },
-          {
-            "date": "2026-03-12",
-            "opponent": "OKC",
-            "result": "L",
-            "score": "102-104",
-            "quarters": [
-              25,
-              25,
-              25,
-              25
-            ],
-            "halves": [
-              50,
-              50
-            ]
-          },
-          {
-            "date": "2026-03-14",
-            "opponent": "WAS",
-            "result": "W",
-            "score": "111-100",
-            "quarters": [
-              27,
-              27,
-              27,
-              27
-            ],
-            "halves": [
-              54,
-              54
-            ]
-          },
-          {
-            "date": "2026-03-16",
-            "opponent": "PHX",
-            "result": "W",
-            "score": "120-112",
-            "quarters": [
-              30,
-              30,
-              30,
-              30
-            ],
-            "halves": [
-              60,
-              60
-            ]
-          }
-        ],
-        "formB": [
-          {
-            "date": "2026-02-26",
-            "opponent": "PHI",
-            "result": "L",
-            "score": "117-124",
-            "quarters": [
-              29,
-              29,
-              29,
-              29
-            ],
-            "halves": [
-              58,
-              58
-            ]
-          },
-          {
-            "date": "2026-02-28",
-            "opponent": "HOU",
-            "result": "W",
-            "score": "115-105",
-            "quarters": [
-              28,
-              28,
-              28,
-              28
-            ],
-            "halves": [
-              56,
-              56
-            ]
-          },
-          {
-            "date": "2026-03-03",
-            "opponent": "BKN",
-            "result": "W",
-            "score": "124-98",
-            "quarters": [
-              31,
-              31,
-              31,
-              31
-            ],
-            "halves": [
-              62,
-              62
-            ]
-          },
-          {
-            "date": "2026-03-05",
-            "opponent": "BKN",
-            "result": "W",
-            "score": "126-110",
-            "quarters": [
-              31,
-              31,
-              31,
-              31
-            ],
-            "halves": [
-              62,
-              62
-            ]
-          },
-          {
-            "date": "2026-03-06",
-            "opponent": "CHA",
-            "result": "W",
-            "score": "128-120",
-            "quarters": [
-              32,
-              32,
-              32,
-              32
-            ],
-            "halves": [
-              64,
-              64
-            ]
-          },
-          {
-            "date": "2026-03-08",
-            "opponent": "DET",
-            "result": "W",
-            "score": "121-110",
-            "quarters": [
-              30,
-              30,
-              30,
-              30
-            ],
-            "halves": [
-              60,
-              60
-            ]
-          },
-          {
-            "date": "2026-03-10",
-            "opponent": "WAS",
-            "result": "W",
-            "score": "150-129",
-            "quarters": [
-              37,
-              37,
-              37,
-              37
-            ],
-            "halves": [
-              74,
-              74
-            ]
-          },
-          {
-            "date": "2026-03-12",
-            "opponent": "MIL",
-            "result": "W",
-            "score": "112-105",
-            "quarters": [
-              28,
-              28,
-              28,
-              28
-            ],
-            "halves": [
-              56,
-              56
-            ]
-          },
-          {
-            "date": "2026-03-14",
-            "opponent": "ORL",
-            "result": "L",
-            "score": "117-121",
-            "quarters": [
-              29,
-              29,
-              29,
-              29
-            ],
-            "halves": [
-              58,
-              58
-            ]
-          },
-          {
-            "date": "2026-03-17",
-            "opponent": "CHA",
-            "result": "L",
-            "score": "106-136",
-            "quarters": [
-              26,
-              26,
-              26,
-              26
-            ],
-            "halves": [
-              52,
-              52
-            ]
-          }
-        ],
-        "shap_explanation": {
-          "adj_ortg_10": 0.029718960415689395,
-          "adj_drtg_10": 0.02397003562924965,
-          "adj_pace_10": 0.010067627753221516,
-          "net_rating": -0.012632896143830407,
-          "roll_efg_pct_10": 0.004484358559062543,
-          "roll_tov_pct_10": 0.014960994741056482,
-          "roll_orb_pct_10": 0.003518376154633529,
-          "roll_ft_rate_10": -0.0018498010867266145,
-          "sos_10": -0.004926858411417072,
-          "is_b2b": 0.00024892475635283516,
-          "p_pts": 0.0016614274755718838,
-          "p_reb": 0.008851449974134909,
-          "p_ast": -0.014488356707252308,
-          "p_stl": 0.001545192877194097,
-          "p_blk": 0.007714730154549656,
-          "p_tov": -0.004777095482725713,
-          "p_pf": -0.011795172701773993,
-          "p_pm": -0.008070700880494712,
-          "p_usage": 0.02487255109969695,
-          "p_eff": 0.00829609473361252,
-          "opp_adj_ortg_10": -0.04081559877566292,
-          "opp_adj_drtg_10": -0.040081773669676864,
-          "opp_sos_10": 0.00413615313799312,
-          "opp_is_b2b": -0.0013062957948207555
-        },
-        "match_id": "odds_73682658",
-        "time": "TBD"
-      },
-      "ml_prob_A": 0.5272422254531699,
-      "mc_win_A": 0.5374,
-      "shap_explanation": {
-        "adj_ortg_10": 0.029718960415689395,
-        "adj_drtg_10": 0.02397003562924965,
-        "adj_pace_10": 0.010067627753221516,
-        "net_rating": -0.012632896143830407,
-        "roll_efg_pct_10": 0.004484358559062543,
-        "roll_tov_pct_10": 0.014960994741056482,
-        "roll_orb_pct_10": 0.003518376154633529,
-        "roll_ft_rate_10": -0.0018498010867266145,
-        "sos_10": -0.004926858411417072,
-        "is_b2b": 0.00024892475635283516,
-        "p_pts": 0.0016614274755718838,
-        "p_reb": 0.008851449974134909,
-        "p_ast": -0.014488356707252308,
-        "p_stl": 0.001545192877194097,
-        "p_blk": 0.007714730154549656,
-        "p_tov": -0.004777095482725713,
-        "p_pf": -0.011795172701773993,
-        "p_pm": -0.008070700880494712,
-        "p_usage": 0.02487255109969695,
-        "p_eff": 0.00829609473361252,
-        "opp_adj_ortg_10": -0.04081559877566292,
-        "opp_adj_drtg_10": -0.040081773669676864,
-        "opp_sos_10": 0.00413615313799312,
-        "opp_is_b2b": -0.0013062957948207555
-      },
-      "is_b2b_home": 0,
-      "is_b2b_away": 0,
-      "rest_home": 284,
-      "rest_away": 283
-    },
-    {
-      "matchId": "odds_73682660",
-      "matchTime": 1798236000,
-      "gameStatus": "10:00 PM ET",
-      "homeTeam": "LAL",
-      "awayTeam": "PHI",
-      "homeName": "Los Angeles Lakers",
-      "awayName": "Philadelphia 76ers",
-      "is_odds_fallback": true,
-      "prediction": {
-        "main": {
-          "ptsA": 124.50641709175184,
-          "ptsB": 107.81983927593427,
-          "total": 232.3262563676861,
-          "spread": -16.68657781581757,
-          "win_prob_A": 72.64166236873515,
-          "ml_prob_A": 0.6274359643330287,
-          "mc_win_A": 0.7216,
-          "base_win_prob_A": 0.8945954717361242,
-          "market_prob_A": null,
-          "market": {
-            "ml": {
-              "home": null,
-              "away": null
-            },
-            "spread": {
-              "hdp": null,
-              "home": null,
-              "away": null
-            },
-            "total": {
-              "hdp": null,
-              "over": null,
-              "under": null
-            }
-          }
-        },
-        "advanced": {
-          "blowout_risk": 0.11853559847642359,
-          "recommended_bet": 0.0,
-          "market_edge": null,
-          "latent_strength_A": 6.870047814537148,
-          "latent_strength_B": -6.388660634860212,
-          "form_state_A": 0,
-          "form_state_B": 1,
-          "entropy_A": 3.321928094887362
-        },
-        "halves": {
-          "h1_ptsA": 59.99422468878596,
-          "h1_ptsB": 55.268903495057096,
-          "h2_ptsA": 59.99422468878596,
-          "h2_ptsB": 55.268903495057096
-        },
-        "quarters": [
-          {
-            "q": 1,
-            "ptsA": 29.99711234439298,
-            "ptsB": 27.634451747528548
-          },
-          {
-            "q": 2,
-            "ptsA": 29.99711234439298,
-            "ptsB": 27.634451747528548
-          },
-          {
-            "q": 3,
-            "ptsA": 29.99711234439298,
-            "ptsB": 27.634451747528548
-          },
-          {
-            "q": 4,
-            "ptsA": 29.99711234439298,
-            "ptsB": 27.634451747528548
-          }
-        ],
-        "players": [
-          {
-            "player": "Adou Thiero",
-            "team": "LAL",
-            "proj_pts": 1.7888381630781232,
-            "proj_reb": 1.4065027846016982,
-            "proj_ast": 0.5023224230720351,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Austin Reaves",
-            "team": "LAL",
-            "proj_pts": 21.167918263091124,
-            "proj_reb": 4.219508353805095,
-            "proj_ast": 5.42508216917798,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Bronny James",
-            "team": "LAL",
-            "proj_pts": 3.080776836412323,
-            "proj_reb": 0.5023224230720351,
-            "proj_ast": 1.3060382999872913,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Chris Ma\u00f1on",
-            "team": "LAL",
-            "proj_pts": 0.33126632649594867,
-            "proj_reb": 1.0046448461440702,
-            "proj_ast": 0.16744080769067837,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Christian Koloko",
-            "team": "LAL",
-            "proj_pts": 0.0,
-            "proj_reb": 0.5023224230720351,
-            "proj_ast": 0.0,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Dalton Knecht",
-            "team": "LAL",
-            "proj_pts": 1.9875979589756922,
-            "proj_reb": 1.0046448461440702,
-            "proj_ast": 0.3013934538432211,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Deandre Ayton",
-            "team": "LAL",
-            "proj_pts": 8.944190815390614,
-            "proj_reb": 7.836229799923748,
-            "proj_ast": 0.8037158769152563,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Drew Timme",
-            "team": "LAL",
-            "proj_pts": 3.4782964282074613,
-            "proj_reb": 1.1051093307584774,
-            "proj_ast": 0.5023224230720351,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Gabe Vincent",
-            "team": "LAL",
-            "proj_pts": 4.074575815900169,
-            "proj_reb": 0.9041803615296632,
-            "proj_ast": 1.1051093307584774,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Jake LaRavia",
-            "team": "LAL",
-            "proj_pts": 5.863413978978293,
-            "proj_reb": 3.516256961504246,
-            "proj_ast": 1.8083607230593264,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Jarred Vanderbilt",
-            "team": "LAL",
-            "proj_pts": 1.7888381630781232,
-            "proj_reb": 2.71254108458899,
-            "proj_ast": 0.8037158769152563,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Jaxson Hayes",
-            "team": "LAL",
-            "proj_pts": 6.360313468722215,
-            "proj_reb": 4.219508353805095,
-            "proj_ast": 0.7032513923008491,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Kobe Bufkin",
-            "team": "LAL",
-            "proj_pts": 2.981396938463538,
-            "proj_reb": 0.8037158769152563,
-            "proj_ast": 0.4018579384576281,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "LeBron James",
-            "team": "LAL",
-            "proj_pts": 19.080940406166643,
-            "proj_reb": 5.42508216917798,
-            "proj_ast": 6.027869076864421,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Luka Don\u010di\u0107",
-            "team": "LAL",
-            "proj_pts": 33.29226581284284,
-            "proj_reb": 8.74041016145341,
-            "proj_ast": 7.735765315309341,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Luke Kennard",
-            "team": "LAL",
-            "proj_pts": 8.64605112154426,
-            "proj_reb": 1.9088252076737333,
-            "proj_ast": 2.1097541769025474,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Marcus Smart",
-            "team": "LAL",
-            "proj_pts": 10.434889284622384,
-            "proj_reb": 2.4111476307457687,
-            "proj_ast": 2.71254108458899,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Maxi Kleber",
-            "team": "LAL",
-            "proj_pts": 2.5838773466684,
-            "proj_reb": 2.210218661516955,
-            "proj_ast": 0.3013934538432211,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Nick Smith Jr.",
-            "team": "LAL",
-            "proj_pts": 2.285737652822046,
-            "proj_reb": 0.3013934538432211,
-            "proj_ast": 0.8037158769152563,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Rui Hachimura",
-            "team": "LAL",
-            "proj_pts": 9.739229998980893,
-            "proj_reb": 2.5116121153601756,
-            "proj_ast": 0.8037158769152563,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Adem Bona",
-            "team": "PHI",
-            "proj_pts": 5.666266933179563,
-            "proj_reb": 5.42508216917798,
-            "proj_ast": 0.9041803615296632,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Andre Drummond",
-            "team": "PHI",
-            "proj_pts": 4.53301354654365,
-            "proj_reb": 8.338552222995784,
-            "proj_ast": 1.8083607230593264,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Cameron Payne",
-            "team": "PHI",
-            "proj_pts": 9.160464875306959,
-            "proj_reb": 2.1097541769025474,
-            "proj_ast": 3.0139345384322107,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Charles Bassey",
-            "team": "PHI",
-            "proj_pts": 2.8331334665897816,
-            "proj_reb": 5.023224230720351,
-            "proj_ast": 0.6697632307627135,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Dalen Terry",
-            "team": "PHI",
-            "proj_pts": 4.53301354654365,
-            "proj_reb": 1.8083607230593264,
-            "proj_ast": 2.0092896922881405,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Dominick Barlow",
-            "team": "PHI",
-            "proj_pts": 7.932773706451388,
-            "proj_reb": 4.42043732303391,
-            "proj_ast": 1.3060382999872913,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Eric Gordon",
-            "team": "PHI",
-            "proj_pts": 5.194078022081266,
-            "proj_reb": 0.33488161538135675,
-            "proj_ast": 0.5023224230720351,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Hunter Sallis",
-            "team": "PHI",
-            "proj_pts": 0.9443778221965938,
-            "proj_reb": 0.14352069230629574,
-            "proj_ast": 0.574082769225183,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Jabari Walker",
-            "team": "PHI",
-            "proj_pts": 7.838335924231729,
-            "proj_reb": 3.516256961504246,
-            "proj_ast": 0.6027869076864422,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Jared McCain",
-            "team": "PHI",
-            "proj_pts": 6.421769190936838,
-            "proj_reb": 1.0046448461440702,
-            "proj_ast": 1.5069672692161054,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Joel Embiid",
-            "team": "PHI",
-            "proj_pts": 30.314528092510663,
-            "proj_reb": 8.941339130682225,
-            "proj_ast": 5.42508216917798,
-            "status": "Questionable",
-            "injury": "Oblique",
-            "market_line": null
-          },
-          {
-            "player": "Johni Broome",
-            "team": "PHI",
-            "proj_pts": 0.5666266933179562,
-            "proj_reb": 1.4065027846016982,
-            "proj_ast": 0.3013934538432211,
-            "status": "Out",
-            "injury": "Knee",
-            "market_line": null
-          },
-          {
-            "player": "Justin Edwards",
-            "team": "PHI",
-            "proj_pts": 9.25490265752662,
-            "proj_reb": 2.5116121153601756,
-            "proj_ast": 2.4111476307457687,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Kelly Oubre Jr.",
-            "team": "PHI",
-            "proj_pts": 15.015607372925842,
-            "proj_reb": 5.525546653792386,
-            "proj_ast": 2.4111476307457687,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Kyle Lowry",
-            "team": "PHI",
-            "proj_pts": 1.0388156044162533,
-            "proj_reb": 0.9041803615296632,
-            "proj_ast": 1.0046448461440702,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "MarJon Beauchamp",
-            "team": "PHI",
-            "proj_pts": 8.634311517226001,
-            "proj_reb": 2.870413846125915,
-            "proj_ast": 1.291686230756662,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Patrick Baldwin Jr.",
-            "team": "PHI",
-            "proj_pts": 3.1479260739886463,
-            "proj_reb": 0.6697632307627135,
-            "proj_ast": 0.0,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Paul George",
-            "team": "PHI",
-            "proj_pts": 15.204482937365162,
-            "proj_reb": 4.6213662922627226,
-            "proj_ast": 4.219508353805095,
-            "status": "Out",
-            "injury": "Suspension",
-            "market_line": null
-          },
-          {
-            "player": "Quentin Grimes",
-            "team": "PHI",
-            "proj_pts": 16.43217410622073,
-            "proj_reb": 3.8176504153474666,
-            "proj_ast": 2.5116121153601756,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Trendon Watford",
-            "team": "PHI",
-            "proj_pts": 7.555022577572751,
-            "proj_reb": 3.214863507661025,
-            "proj_ast": 2.6120765999745825,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Tyrese Martin",
-            "team": "PHI",
-            "proj_pts": 2.3609445554914847,
-            "proj_reb": 1.7078962384449194,
-            "proj_ast": 1.1051093307584774,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Tyrese Maxey",
-            "team": "PHI",
-            "proj_pts": 27.953583537019178,
-            "proj_reb": 3.918114899961874,
-            "proj_ast": 5.8269401076356075,
-            "status": "Out",
-            "injury": "Finger",
-            "market_line": null
-          },
-          {
-            "player": "VJ Edgecombe",
-            "team": "PHI",
-            "proj_pts": 15.959985195122435,
-            "proj_reb": 6.027869076864421,
-            "proj_ast": 3.214863507661025,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          }
-        ],
-        "factors": {
-          "teamA": {
-            "efg": 0.5780753275432202,
-            "tov": 0.11158933678254193,
-            "orb": 0.23518860635575844,
-            "ftr": 0.2616055945202051,
-            "sos": -2.7034910652100628,
-            "rest": 284,
-            "is_b2b": 0,
-            "ml_influence": {
-              "roll_efg_pct_10": 0.0042233462896500385,
-              "roll_tov_pct_10": 0.013282924011907796,
-              "roll_orb_pct_10": -0.007292715177908633,
-              "roll_ft_rate_10": -0.003291358089853702,
-              "p_tov": -0.0022333724219475927
-            }
-          },
-          "teamB": {
-            "efg": 0.5010979297507788,
-            "tov": 0.1240465240639588,
-            "orb": 0.24359308339312774,
-            "ftr": 0.26035162065276546,
-            "sos": 1.7617539979661447,
-            "rest": 283,
-            "is_b2b": 0
-          }
-        },
-        "margins": {
-          "1-5": 0.26149581966796226,
-          "6-10": 0.1137858869545724,
-          "11+": 0.20276393907950857
-        },
-        "formA": [
-          {
-            "date": "2026-02-28",
-            "opponent": "GSW",
-            "result": "W",
-            "score": "129-101",
-            "quarters": [
-              32,
-              32,
-              32,
-              32
-            ],
-            "halves": [
-              64,
-              64
-            ]
-          },
-          {
-            "date": "2026-03-01",
-            "opponent": "SAC",
-            "result": "W",
-            "score": "128-104",
-            "quarters": [
-              32,
-              32,
-              32,
-              32
-            ],
-            "halves": [
-              64,
-              64
-            ]
-          },
-          {
-            "date": "2026-03-03",
-            "opponent": "NOP",
-            "result": "W",
-            "score": "110-101",
-            "quarters": [
-              27,
-              27,
-              27,
-              27
-            ],
-            "halves": [
-              54,
-              54
-            ]
-          },
-          {
-            "date": "2026-03-05",
-            "opponent": "DEN",
-            "result": "L",
-            "score": "113-120",
-            "quarters": [
-              28,
-              28,
-              28,
-              28
-            ],
-            "halves": [
-              56,
-              56
-            ]
-          },
-          {
-            "date": "2026-03-06",
-            "opponent": "IND",
-            "result": "W",
-            "score": "128-117",
-            "quarters": [
-              32,
-              32,
-              32,
-              32
-            ],
-            "halves": [
-              64,
-              64
-            ]
-          },
-          {
-            "date": "2026-03-08",
-            "opponent": "NYK",
-            "result": "W",
-            "score": "110-97",
-            "quarters": [
-              27,
-              27,
-              27,
-              27
-            ],
-            "halves": [
-              54,
-              54
-            ]
-          },
-          {
-            "date": "2026-03-10",
-            "opponent": "MIN",
-            "result": "W",
-            "score": "120-106",
-            "quarters": [
-              30,
-              30,
-              30,
-              30
-            ],
-            "halves": [
-              60,
-              60
-            ]
-          },
-          {
-            "date": "2026-03-12",
-            "opponent": "CHI",
-            "result": "W",
-            "score": "142-130",
-            "quarters": [
-              35,
-              35,
-              35,
-              35
-            ],
-            "halves": [
-              70,
-              70
-            ]
-          },
-          {
-            "date": "2026-03-14",
-            "opponent": "DEN",
-            "result": "W",
-            "score": "127-125",
-            "quarters": [
-              31,
-              31,
-              31,
-              31
-            ],
-            "halves": [
-              62,
-              62
-            ]
-          },
-          {
-            "date": "2026-03-16",
-            "opponent": "HOU",
-            "result": "W",
-            "score": "100-92",
-            "quarters": [
-              25,
-              25,
-              25,
-              25
-            ],
-            "halves": [
-              50,
-              50
-            ]
-          }
-        ],
-        "formB": [
-          {
-            "date": "2026-03-01",
-            "opponent": "BOS",
-            "result": "L",
-            "score": "98-114",
-            "quarters": [
-              24,
-              24,
-              24,
-              24
-            ],
-            "halves": [
-              48,
-              48
-            ]
-          },
-          {
-            "date": "2026-03-03",
-            "opponent": "SAS",
-            "result": "L",
-            "score": "91-131",
-            "quarters": [
-              22,
-              22,
-              22,
-              22
-            ],
-            "halves": [
-              44,
-              44
-            ]
-          },
-          {
-            "date": "2026-03-04",
-            "opponent": "UTA",
-            "result": "W",
-            "score": "106-102",
-            "quarters": [
-              26,
-              26,
-              26,
-              26
-            ],
-            "halves": [
-              52,
-              52
-            ]
-          },
-          {
-            "date": "2026-03-07",
-            "opponent": "ATL",
-            "result": "L",
-            "score": "116-125",
-            "quarters": [
-              29,
-              29,
-              29,
-              29
-            ],
-            "halves": [
-              58,
-              58
-            ]
-          },
-          {
-            "date": "2026-03-09",
-            "opponent": "CLE",
-            "result": "L",
-            "score": "101-115",
-            "quarters": [
-              25,
-              25,
-              25,
-              25
-            ],
-            "halves": [
-              50,
-              50
-            ]
-          },
-          {
-            "date": "2026-03-10",
-            "opponent": "MEM",
-            "result": "W",
-            "score": "139-129",
-            "quarters": [
-              34,
-              34,
-              34,
-              34
-            ],
-            "halves": [
-              68,
-              68
-            ]
-          },
-          {
-            "date": "2026-03-12",
-            "opponent": "DET",
-            "result": "L",
-            "score": "109-131",
-            "quarters": [
-              27,
-              27,
-              27,
-              27
-            ],
-            "halves": [
-              54,
-              54
-            ]
-          },
-          {
-            "date": "2026-03-14",
-            "opponent": "BKN",
-            "result": "W",
-            "score": "104-97",
-            "quarters": [
-              26,
-              26,
-              26,
-              26
-            ],
-            "halves": [
-              52,
-              52
-            ]
-          },
-          {
-            "date": "2026-03-15",
-            "opponent": "POR",
-            "result": "W",
-            "score": "109-103",
-            "quarters": [
-              27,
-              27,
-              27,
-              27
-            ],
-            "halves": [
-              54,
-              54
-            ]
-          },
-          {
-            "date": "2026-03-17",
-            "opponent": "DEN",
-            "result": "L",
-            "score": "96-124",
-            "quarters": [
-              24,
-              24,
-              24,
-              24
-            ],
-            "halves": [
-              48,
-              48
-            ]
-          }
-        ],
-        "shap_explanation": {
-          "adj_ortg_10": 0.028092041188443773,
-          "adj_drtg_10": 0.027226309472588923,
-          "adj_pace_10": 0.007996517575140558,
-          "net_rating": -0.0064112133789396356,
-          "roll_efg_pct_10": 0.0042233462896500385,
-          "roll_tov_pct_10": 0.013282924011907796,
-          "roll_orb_pct_10": -0.007292715177908633,
-          "roll_ft_rate_10": -0.003291358089853702,
-          "sos_10": 0.0020418744458528693,
-          "is_b2b": 0.0005963386551403005,
-          "p_pts": 0.0005371932940415291,
-          "p_reb": 0.004173554374968163,
-          "p_ast": -0.008834801026610535,
-          "p_stl": 0.0038099730566231926,
-          "p_blk": 0.006704206317541405,
-          "p_tov": -0.0022333724219475927,
-          "p_pf": -0.0030518078065320253,
-          "p_pm": -0.001060847838762271,
-          "p_usage": -0.009837255351141182,
-          "p_eff": 0.003987346193779047,
-          "opp_adj_ortg_10": 0.03740965516027814,
-          "opp_adj_drtg_10": 0.01588034968026072,
-          "opp_sos_10": -0.009093915451852296,
-          "opp_is_b2b": -0.001358272031714023
-        },
-        "match_id": "odds_73682660",
-        "time": "TBD"
-      },
-      "ml_prob_A": 0.6274359643330287,
-      "mc_win_A": 0.7216,
-      "shap_explanation": {
-        "adj_ortg_10": 0.028092041188443773,
-        "adj_drtg_10": 0.027226309472588923,
-        "adj_pace_10": 0.007996517575140558,
-        "net_rating": -0.0064112133789396356,
-        "roll_efg_pct_10": 0.0042233462896500385,
-        "roll_tov_pct_10": 0.013282924011907796,
-        "roll_orb_pct_10": -0.007292715177908633,
-        "roll_ft_rate_10": -0.003291358089853702,
-        "sos_10": 0.0020418744458528693,
-        "is_b2b": 0.0005963386551403005,
-        "p_pts": 0.0005371932940415291,
-        "p_reb": 0.004173554374968163,
-        "p_ast": -0.008834801026610535,
-        "p_stl": 0.0038099730566231926,
-        "p_blk": 0.006704206317541405,
-        "p_tov": -0.0022333724219475927,
-        "p_pf": -0.0030518078065320253,
-        "p_pm": -0.001060847838762271,
-        "p_usage": -0.009837255351141182,
-        "p_eff": 0.003987346193779047,
-        "opp_adj_ortg_10": 0.03740965516027814,
-        "opp_adj_drtg_10": 0.01588034968026072,
-        "opp_sos_10": -0.009093915451852296,
-        "opp_is_b2b": -0.001358272031714023
-      },
-      "is_b2b_home": 0,
-      "is_b2b_away": 0,
-      "rest_home": 284,
-      "rest_away": 283
-    },
-    {
-      "matchId": "odds_73682664",
-      "matchTime": 1798246800,
-      "gameStatus": "01:00 AM ET",
-      "homeTeam": "MIN",
-      "awayTeam": "OKC",
-      "homeName": "Minnesota Timberwolves",
-      "awayName": "Oklahoma City Thunder",
-      "is_odds_fallback": true,
-      "prediction": {
-        "main": {
-          "ptsA": 113.29712625500791,
-          "ptsB": 115.57640977035571,
-          "total": 228.87353602536362,
-          "spread": 2.2792835153477995,
-          "win_prob_A": 42.33392664748886,
-          "ml_prob_A": 0.4312032312058425,
-          "mc_win_A": 0.4,
-          "base_win_prob_A": 0.42579216957322447,
-          "market_prob_A": null,
-          "market": {
-            "ml": {
-              "home": null,
-              "away": null
-            },
-            "spread": {
-              "hdp": null,
-              "home": null,
-              "away": null
-            },
-            "total": {
-              "hdp": null,
-              "over": null,
-              "under": null
-            }
-          }
-        },
-        "advanced": {
-          "blowout_risk": 0.11853559847642359,
-          "recommended_bet": 0.0,
-          "market_edge": null,
-          "latent_strength_A": -1.9556884864469732,
-          "latent_strength_B": 6.1475816204586655,
-          "form_state_A": 2,
-          "form_state_B": 2,
-          "entropy_A": 3.321928094887362
-        },
-        "halves": {
-          "h1_ptsA": 55.912868560756706,
-          "h1_ptsB": 57.6238994519251,
-          "h2_ptsA": 55.912868560756706,
-          "h2_ptsB": 57.6238994519251
-        },
-        "quarters": [
-          {
-            "q": 1,
-            "ptsA": 27.956434280378353,
-            "ptsB": 28.81194972596255
-          },
-          {
-            "q": 2,
-            "ptsA": 27.956434280378353,
-            "ptsB": 28.81194972596255
-          },
-          {
-            "q": 3,
-            "ptsA": 27.956434280378353,
-            "ptsB": 28.81194972596255
-          },
-          {
-            "q": 4,
-            "ptsA": 27.956434280378353,
-            "ptsB": 28.81194972596255
-          }
-        ],
-        "players": [
-          {
-            "player": "Anthony Edwards",
-            "team": "MIN",
-            "proj_pts": 27.27935350507572,
-            "proj_reb": 4.131209989525971,
-            "proj_ast": 4.131209989525971,
-            "status": "Out",
-            "injury": "Knee",
-            "market_line": null
-          },
-          {
-            "player": "Ayo Dosunmu",
-            "team": "MIN",
-            "proj_pts": 11.134430002071722,
-            "proj_reb": 3.02283657770193,
-            "proj_ast": 2.418269262161544,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Bones Hyland",
-            "team": "MIN",
-            "proj_pts": 8.907544001657378,
-            "proj_reb": 1.00761219256731,
-            "proj_ast": 2.519030481418275,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Donte DiVincenzo",
-            "team": "MIN",
-            "proj_pts": 8.814757084973447,
-            "proj_reb": 4.231971208782703,
-            "proj_ast": 3.02283657770193,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Enrique Freeman",
-            "team": "MIN",
-            "proj_pts": 0.0,
-            "proj_reb": 1.511418288850965,
-            "proj_ast": 0.0,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Jaden McDaniels",
-            "team": "MIN",
-            "proj_pts": 10.113773918548482,
-            "proj_reb": 3.425881454728854,
-            "proj_ast": 2.2167468236480823,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Jaylen Clark",
-            "team": "MIN",
-            "proj_pts": 3.1547551672536547,
-            "proj_reb": 1.00761219256731,
-            "proj_ast": 0.20152243851346202,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Joan Beringer",
-            "team": "MIN",
-            "proj_pts": 2.5980336671500686,
-            "proj_reb": 1.209134631080772,
-            "proj_ast": 0.302283657770193,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Joe Ingles",
-            "team": "MIN",
-            "proj_pts": 0.4639345834196551,
-            "proj_reb": 0.302283657770193,
-            "proj_ast": 0.9068509733105791,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Johnny Juzang",
-            "team": "MIN",
-            "proj_pts": 2.6908205838339994,
-            "proj_reb": 1.209134631080772,
-            "proj_ast": 0.302283657770193,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Julian Phillips",
-            "team": "MIN",
-            "proj_pts": 3.0619682505697234,
-            "proj_reb": 0.604567315540386,
-            "proj_ast": 0.10076121925673101,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Julius Randle",
-            "team": "MIN",
-            "proj_pts": 15.866562752952206,
-            "proj_reb": 7.154046567227901,
-            "proj_ast": 3.7281651124990476,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Kyle Anderson",
-            "team": "MIN",
-            "proj_pts": 4.546558917512621,
-            "proj_reb": 3.425881454728854,
-            "proj_ast": 1.914463165877889,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Leonard Miller",
-            "team": "MIN",
-            "proj_pts": 2.6908205838339994,
-            "proj_reb": 1.410657069594234,
-            "proj_ast": 0.10076121925673101,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Mike Conley",
-            "team": "MIN",
-            "proj_pts": 1.2062299168911033,
-            "proj_reb": 1.8137019466211581,
-            "proj_ast": 2.3175080429048127,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Naz Reid",
-            "team": "MIN",
-            "proj_pts": 10.206560835232413,
-            "proj_reb": 5.239583401350012,
-            "proj_ast": 1.511418288850965,
-            "status": "Questionable",
-            "injury": "Ankle",
-            "market_line": null
-          },
-          {
-            "player": "Rob Dillingham",
-            "team": "MIN",
-            "proj_pts": 2.5980336671500686,
-            "proj_reb": 0.9068509733105791,
-            "proj_ast": 0.9068509733105791,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Rocco Zikarsky",
-            "team": "MIN",
-            "proj_pts": 1.3918037502589653,
-            "proj_reb": 1.2595152407091375,
-            "proj_ast": 0.0,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Rudy Gobert",
-            "team": "MIN",
-            "proj_pts": 7.979674834818067,
-            "proj_reb": 11.285256556753872,
-            "proj_ast": 2.2167468236480823,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Terrence Shannon Jr.",
-            "team": "MIN",
-            "proj_pts": 2.5052467504661378,
-            "proj_reb": 0.10076121925673101,
-            "proj_ast": 0.604567315540386,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Aaron Wiggins",
-            "team": "OKC",
-            "proj_pts": 7.439604026152598,
-            "proj_reb": 2.7205529199317375,
-            "proj_ast": 1.511418288850965,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Ajay Mitchell",
-            "team": "OKC",
-            "proj_pts": 14.680818611607796,
-            "proj_reb": 3.7281651124990476,
-            "proj_ast": 3.6274038932423163,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Alex Caruso",
-            "team": "OKC",
-            "proj_pts": 7.7371881871987025,
-            "proj_reb": 3.425881454728854,
-            "proj_ast": 1.6121795081076962,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Branden Carlson",
-            "team": "OKC",
-            "proj_pts": 3.075036330809741,
-            "proj_reb": 2.821314139188468,
-            "proj_ast": 0.40304487702692404,
-            "status": "Doubtful",
-            "injury": "Back",
-            "market_line": null
-          },
-          {
-            "player": "Brooks Barnhizer",
-            "team": "OKC",
-            "proj_pts": 1.7855049662766238,
-            "proj_reb": 1.6121795081076962,
-            "proj_ast": 0.9068509733105791,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Buddy Boeheim",
-            "team": "OKC",
-            "proj_pts": 1.4879208052305197,
-            "proj_reb": 0.0,
-            "proj_ast": 0.0,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Cason Wallace",
-            "team": "OKC",
-            "proj_pts": 8.729135390685716,
-            "proj_reb": 3.02283657770193,
-            "proj_ast": 3.828926331755778,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Chet Holmgren",
-            "team": "OKC",
-            "proj_pts": 16.66471301858182,
-            "proj_reb": 11.083734118240411,
-            "proj_ast": 2.1159856043913514,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Chris Youngblood",
-            "team": "OKC",
-            "proj_pts": 2.678257449414936,
-            "proj_reb": 0.9068509733105791,
-            "proj_ast": 0.503806096283655,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Isaiah Hartenstein",
-            "team": "OKC",
-            "proj_pts": 6.745240983711689,
-            "proj_reb": 7.456330224998095,
-            "proj_ast": 4.231971208782703,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Isaiah Joe",
-            "team": "OKC",
-            "proj_pts": 10.61383507731104,
-            "proj_reb": 3.2243590162153923,
-            "proj_ast": 1.00761219256731,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Jalen Williams",
-            "team": "OKC",
-            "proj_pts": 18.35102326450974,
-            "proj_reb": 3.6274038932423163,
-            "proj_ast": 5.5418670591202055,
-            "status": "Doubtful",
-            "injury": "Hamstring",
-            "market_line": null
-          },
-          {
-            "player": "Jared McCain",
-            "team": "OKC",
-            "proj_pts": 11.506587560449352,
-            "proj_reb": 1.6121795081076962,
-            "proj_ast": 0.8060897540538481,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Jaylin Williams",
-            "team": "OKC",
-            "proj_pts": 12.597729484285066,
-            "proj_reb": 7.96013632128175,
-            "proj_ast": 2.922075358445199,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Kenrich Williams",
-            "team": "OKC",
-            "proj_pts": 5.5549043395272735,
-            "proj_reb": 2.821314139188468,
-            "proj_ast": 0.8060897540538481,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Luguentz Dort",
-            "team": "OKC",
-            "proj_pts": 6.348462102316884,
-            "proj_reb": 3.929687551012509,
-            "proj_ast": 1.1083734118240411,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Nikola Topi\u0107",
-            "team": "OKC",
-            "proj_pts": 3.174231051158442,
-            "proj_reb": 1.6121795081076962,
-            "proj_ast": 2.01522438513462,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Ousmane Dieng",
-            "team": "OKC",
-            "proj_pts": 2.5790627290662345,
-            "proj_reb": 1.209134631080772,
-            "proj_ast": 1.309895850337503,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Shai Gilgeous-Alexander",
-            "team": "OKC",
-            "proj_pts": 30.0560002656565,
-            "proj_reb": 4.836538524323088,
-            "proj_ast": 8.564703636822136,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          }
-        ],
-        "factors": {
-          "teamA": {
-            "efg": 0.5609039891841255,
-            "tov": 0.14738721590019405,
-            "orb": 0.23528362287469246,
-            "ftr": 0.3184854143816248,
-            "sos": 2.600767743972654,
-            "rest": 284,
-            "is_b2b": 0,
-            "ml_influence": {
-              "roll_efg_pct_10": -0.0003993318356714326,
-              "roll_tov_pct_10": -0.016717285643698718,
-              "roll_orb_pct_10": -0.009518402701119158,
-              "roll_ft_rate_10": 0.00861269091708806,
-              "p_tov": -0.014453135756265566
-            }
-          },
-          "teamB": {
-            "efg": 0.5213843052463358,
-            "tov": 0.09811289459513786,
-            "orb": 0.19106999366496344,
-            "ftr": 0.24634092704043936,
-            "sos": 1.824814286493281,
-            "rest": 284,
-            "is_b2b": 0
-          }
-        },
-        "margins": {
-          "1-5": 0.13561886069846615,
-          "6-10": 0.05743181907174037,
-          "11+": 0.08765483536563878
-        },
-        "formA": [
-          {
-            "date": "2026-02-26",
-            "opponent": "LAC",
-            "result": "W",
-            "score": "94-88",
-            "quarters": [
-              23,
-              23,
-              23,
-              23
-            ],
-            "halves": [
-              46,
-              46
-            ]
-          },
-          {
-            "date": "2026-03-01",
-            "opponent": "DEN",
-            "result": "W",
-            "score": "117-108",
-            "quarters": [
-              29,
-              29,
-              29,
-              29
-            ],
-            "halves": [
-              58,
-              58
-            ]
-          },
-          {
-            "date": "2026-03-03",
-            "opponent": "MEM",
-            "result": "W",
-            "score": "117-110",
-            "quarters": [
-              29,
-              29,
-              29,
-              29
-            ],
-            "halves": [
-              58,
-              58
-            ]
-          },
-          {
-            "date": "2026-03-05",
-            "opponent": "TOR",
-            "result": "W",
-            "score": "115-107",
-            "quarters": [
-              28,
-              28,
-              28,
-              28
-            ],
-            "halves": [
-              56,
-              56
-            ]
-          },
-          {
-            "date": "2026-03-07",
-            "opponent": "ORL",
-            "result": "L",
-            "score": "92-119",
-            "quarters": [
-              23,
-              23,
-              23,
-              23
-            ],
-            "halves": [
-              46,
-              46
-            ]
-          },
-          {
-            "date": "2026-03-10",
-            "opponent": "LAL",
-            "result": "L",
-            "score": "106-120",
-            "quarters": [
-              26,
-              26,
-              26,
-              26
-            ],
-            "halves": [
-              52,
-              52
-            ]
-          },
-          {
-            "date": "2026-03-11",
-            "opponent": "LAC",
-            "result": "L",
-            "score": "128-153",
-            "quarters": [
-              32,
-              32,
-              32,
-              32
-            ],
-            "halves": [
-              64,
-              64
-            ]
-          },
-          {
-            "date": "2026-03-13",
-            "opponent": "GSW",
-            "result": "W",
-            "score": "127-117",
-            "quarters": [
-              31,
-              31,
-              31,
-              31
-            ],
-            "halves": [
-              62,
-              62
-            ]
-          },
-          {
-            "date": "2026-03-15",
-            "opponent": "OKC",
-            "result": "L",
-            "score": "103-116",
-            "quarters": [
-              25,
-              25,
-              25,
-              25
-            ],
-            "halves": [
-              50,
-              50
-            ]
-          },
-          {
-            "date": "2026-03-17",
-            "opponent": "PHX",
-            "result": "W",
-            "score": "116-104",
-            "quarters": [
-              29,
-              29,
-              29,
-              29
-            ],
-            "halves": [
-              58,
-              58
-            ]
-          }
-        ],
-        "formB": [
-          {
-            "date": "2026-02-25",
-            "opponent": "DET",
-            "result": "L",
-            "score": "116-124",
-            "quarters": [
-              29,
-              29,
-              29,
-              29
-            ],
-            "halves": [
-              58,
-              58
-            ]
-          },
-          {
-            "date": "2026-02-27",
-            "opponent": "DEN",
-            "result": "W",
-            "score": "127-121",
-            "quarters": [
-              31,
-              31,
-              31,
-              31
-            ],
-            "halves": [
-              62,
-              62
-            ]
-          },
-          {
-            "date": "2026-03-01",
-            "opponent": "DAL",
-            "result": "W",
-            "score": "100-87",
-            "quarters": [
-              25,
-              25,
-              25,
-              25
-            ],
-            "halves": [
-              50,
-              50
-            ]
-          },
-          {
-            "date": "2026-03-03",
-            "opponent": "CHI",
-            "result": "W",
-            "score": "116-108",
-            "quarters": [
-              29,
-              29,
-              29,
-              29
-            ],
-            "halves": [
-              58,
-              58
-            ]
-          },
-          {
-            "date": "2026-03-04",
-            "opponent": "NYK",
-            "result": "W",
-            "score": "103-100",
-            "quarters": [
-              25,
-              25,
-              25,
-              25
-            ],
-            "halves": [
-              50,
-              50
-            ]
-          },
-          {
-            "date": "2026-03-07",
-            "opponent": "GSW",
-            "result": "W",
-            "score": "104-97",
-            "quarters": [
-              26,
-              26,
-              26,
-              26
-            ],
-            "halves": [
-              52,
-              52
-            ]
-          },
-          {
-            "date": "2026-03-09",
-            "opponent": "DEN",
-            "result": "W",
-            "score": "129-126",
-            "quarters": [
-              32,
-              32,
-              32,
-              32
-            ],
-            "halves": [
-              64,
-              64
-            ]
-          },
-          {
-            "date": "2026-03-12",
-            "opponent": "BOS",
-            "result": "W",
-            "score": "104-102",
-            "quarters": [
-              26,
-              26,
-              26,
-              26
-            ],
-            "halves": [
-              52,
-              52
-            ]
-          },
-          {
-            "date": "2026-03-15",
-            "opponent": "MIN",
-            "result": "W",
-            "score": "116-103",
-            "quarters": [
-              29,
-              29,
-              29,
-              29
-            ],
-            "halves": [
-              58,
-              58
-            ]
-          },
-          {
-            "date": "2026-03-17",
-            "opponent": "ORL",
-            "result": "W",
-            "score": "113-108",
-            "quarters": [
-              28,
-              28,
-              28,
-              28
-            ],
-            "halves": [
-              56,
-              56
-            ]
-          }
-        ],
-        "shap_explanation": {
-          "adj_ortg_10": -0.01974811558969691,
-          "adj_drtg_10": 0.001921389080082463,
-          "adj_pace_10": 0.00015575797378929222,
-          "net_rating": -0.004160046312413215,
-          "roll_efg_pct_10": -0.0003993318356714326,
-          "roll_tov_pct_10": -0.016717285643698718,
-          "roll_orb_pct_10": -0.009518402701119158,
-          "roll_ft_rate_10": 0.00861269091708806,
-          "sos_10": 0.0022920856615530737,
-          "is_b2b": 3.278729444389228e-05,
-          "p_pts": 0.002077711306932315,
-          "p_reb": 0.012396876568878952,
-          "p_ast": 0.0019456270533075326,
-          "p_stl": -0.0034502993061499864,
-          "p_blk": 0.002636746236323404,
-          "p_tov": -0.014453135756265566,
-          "p_pf": -0.007686772514707059,
-          "p_pm": -0.004227885321052583,
-          "p_usage": 0.017910853799274946,
-          "p_eff": 0.012301517461944229,
-          "opp_adj_ortg_10": 0.03111124635372562,
-          "opp_adj_drtg_10": -0.10027691929496228,
-          "opp_sos_10": -0.004516424318410799,
-          "opp_is_b2b": -0.0009773420864206627
-        },
-        "match_id": "odds_73682664",
-        "time": "TBD"
-      },
-      "ml_prob_A": 0.4312032312058425,
-      "mc_win_A": 0.4,
-      "shap_explanation": {
-        "adj_ortg_10": -0.01974811558969691,
-        "adj_drtg_10": 0.001921389080082463,
-        "adj_pace_10": 0.00015575797378929222,
-        "net_rating": -0.004160046312413215,
-        "roll_efg_pct_10": -0.0003993318356714326,
-        "roll_tov_pct_10": -0.016717285643698718,
-        "roll_orb_pct_10": -0.009518402701119158,
-        "roll_ft_rate_10": 0.00861269091708806,
-        "sos_10": 0.0022920856615530737,
-        "is_b2b": 3.278729444389228e-05,
-        "p_pts": 0.002077711306932315,
-        "p_reb": 0.012396876568878952,
-        "p_ast": 0.0019456270533075326,
-        "p_stl": -0.0034502993061499864,
-        "p_blk": 0.002636746236323404,
-        "p_tov": -0.014453135756265566,
-        "p_pf": -0.007686772514707059,
-        "p_pm": -0.004227885321052583,
-        "p_usage": 0.017910853799274946,
-        "p_eff": 0.012301517461944229,
-        "opp_adj_ortg_10": 0.03111124635372562,
-        "opp_adj_drtg_10": -0.10027691929496228,
-        "opp_sos_10": -0.004516424318410799,
-        "opp_is_b2b": -0.0009773420864206627
-      },
-      "is_b2b_home": 0,
-      "is_b2b_away": 0,
-      "rest_home": 284,
-      "rest_away": 284
-    },
-    {
-      "matchId": "odds_73682668",
-      "matchTime": 1798255800,
-      "gameStatus": "03:30 AM ET",
-      "homeTeam": "GSW",
-      "awayTeam": "DEN",
-      "homeName": "Golden State Warriors",
-      "awayName": "Denver Nuggets",
-      "is_odds_fallback": true,
-      "prediction": {
-        "main": {
-          "ptsA": 118.85790584526258,
-          "ptsB": 122.02835112821212,
-          "total": 240.8862569734747,
-          "spread": 3.1704452829495438,
-          "win_prob_A": 43.02104624281697,
-          "ml_prob_A": 0.45054902747068565,
-          "mc_win_A": 0.4278,
-          "base_win_prob_A": 0.3979198289760897,
-          "market_prob_A": null,
-          "market": {
-            "ml": {
-              "home": null,
-              "away": null
-            },
-            "spread": {
-              "hdp": null,
-              "home": null,
-              "away": null
-            },
-            "total": {
-              "hdp": null,
-              "over": null,
-              "under": null
-            }
-          }
-        },
-        "advanced": {
-          "blowout_risk": 0.11853559847642359,
-          "recommended_bet": 0.0,
-          "market_edge": null,
-          "latent_strength_A": -2.8732842108687136,
-          "latent_strength_B": 5.837411202872655,
-          "form_state_A": 2,
-          "form_state_B": 1,
-          "entropy_A": 3.321928094887362
-        },
-        "halves": {
-          "h1_ptsA": 59.09467236389216,
-          "h1_ptsB": 60.448456122845194,
-          "h2_ptsA": 59.09467236389216,
-          "h2_ptsB": 60.448456122845194
-        },
-        "quarters": [
-          {
-            "q": 1,
-            "ptsA": 29.54733618194608,
-            "ptsB": 30.224228061422597
-          },
-          {
-            "q": 2,
-            "ptsA": 29.54733618194608,
-            "ptsB": 30.224228061422597
-          },
-          {
-            "q": 3,
-            "ptsA": 29.54733618194608,
-            "ptsB": 30.224228061422597
-          },
-          {
-            "q": 4,
-            "ptsA": 29.54733618194608,
-            "ptsB": 30.224228061422597
-          }
-        ],
-        "players": [
-          {
-            "player": "Al Horford",
-            "team": "GSW",
-            "proj_pts": 10.652229182644946,
-            "proj_reb": 5.289953075066575,
-            "proj_ast": 3.4588154721589137,
-            "status": "Out",
-            "injury": "Calf",
-            "market_line": null
-          },
-          {
-            "player": "Brandin Podziemski",
-            "team": "GSW",
-            "proj_pts": 17.855165106147723,
-            "proj_reb": 6.714171210661421,
-            "proj_ast": 4.476114140440948,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Buddy Hield",
-            "team": "GSW",
-            "proj_pts": 10.652229182644946,
-            "proj_reb": 2.44151680387688,
-            "proj_ast": 1.8311376029076605,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "De'Anthony Melton",
-            "team": "GSW",
-            "proj_pts": 18.666763520063526,
-            "proj_reb": 3.9674648062999305,
-            "proj_ast": 3.0518960048461006,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Draymond Green",
-            "team": "GSW",
-            "proj_pts": 8.927582553073862,
-            "proj_reb": 5.595142675551184,
-            "proj_ast": 6.510711477005015,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Gary Payton II",
-            "team": "GSW",
-            "proj_pts": 12.985574622652889,
-            "proj_reb": 5.18822320823837,
-            "proj_ast": 2.034597336564067,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Gui Santos",
-            "team": "GSW",
-            "proj_pts": 16.130518476576636,
-            "proj_reb": 6.205521876520404,
-            "proj_ast": 4.476114140440948,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Jimmy Butler III",
-            "team": "GSW",
-            "proj_pts": 21.304458365289893,
-            "proj_reb": 5.493412808722981,
-            "proj_ast": 4.88303360775376,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Jonathan Kuminga",
-            "team": "GSW",
-            "proj_pts": 8.21743394089753,
-            "proj_reb": 4.679573874097354,
-            "proj_ast": 1.9328674697358637,
-            "status": "Out",
-            "injury": "Knee",
-            "market_line": null
-          },
-          {
-            "player": "Kristaps Porzi\u0146\u0123is",
-            "team": "GSW",
-            "proj_pts": 15.724719269618731,
-            "proj_reb": 3.5605453389871173,
-            "proj_ast": 2.1363272033922707,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "LJ Cryer",
-            "team": "GSW",
-            "proj_pts": 7.101486121763298,
-            "proj_reb": 1.695497780470056,
-            "proj_ast": 0.565165926823352,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Malevy Leons",
-            "team": "GSW",
-            "proj_pts": 3.4492932591421734,
-            "proj_reb": 2.44151680387688,
-            "proj_ast": 0.8138389346256268,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Moses Moody",
-            "team": "GSW",
-            "proj_pts": 15.927618873097682,
-            "proj_reb": 4.069194673128134,
-            "proj_ast": 2.543246670705084,
-            "status": "Out",
-            "injury": "Wrist",
-            "market_line": null
-          },
-          {
-            "player": "Nate Williams",
-            "team": "GSW",
-            "proj_pts": 5.9601758521941965,
-            "proj_reb": 1.6531103359583046,
-            "proj_ast": 0.7629740012115251,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Omer Yurtseven",
-            "team": "GSW",
-            "proj_pts": 1.0144980173947569,
-            "proj_reb": 2.034597336564067,
-            "proj_ast": 0.5086493341410168,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Pat Spencer",
-            "team": "GSW",
-            "proj_pts": 8.623233147855434,
-            "proj_reb": 2.44151680387688,
-            "proj_ast": 4.170924539956337,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Quinten Post",
-            "team": "GSW",
-            "proj_pts": 9.029032354813337,
-            "proj_reb": 5.391682941894778,
-            "proj_ast": 1.7294077360794569,
-            "status": "Questionable",
-            "injury": "Foot",
-            "market_line": null
-          },
-          {
-            "player": "Seth Curry",
-            "team": "GSW",
-            "proj_pts": 6.847861617414609,
-            "proj_reb": 1.5259480024230503,
-            "proj_ast": 1.7802726694935587,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Stephen Curry",
-            "team": "GSW",
-            "proj_pts": 23.130554796600457,
-            "proj_reb": 2.7467064043614906,
-            "proj_ast": 5.493412808722981,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Trayce Jackson-Davis",
-            "team": "GSW",
-            "proj_pts": 2.6376948452263678,
-            "proj_reb": 1.0172986682820335,
-            "proj_ast": 0.5086493341410168,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Will Richard",
-            "team": "GSW",
-            "proj_pts": 7.000036320023823,
-            "proj_reb": 3.3570856053307105,
-            "proj_ast": 1.5259480024230503,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Aaron Gordon",
-            "team": "DEN",
-            "proj_pts": 14.618408527676822,
-            "proj_reb": 5.900332276035794,
-            "proj_ast": 3.8657349394717273,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Bruce Brown",
-            "team": "DEN",
-            "proj_pts": 7.515097341693014,
-            "proj_reb": 3.0518960048461006,
-            "proj_ast": 1.7294077360794569,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Cameron Johnson",
-            "team": "DEN",
-            "proj_pts": 11.427065820930473,
-            "proj_reb": 3.9674648062999305,
-            "proj_ast": 2.44151680387688,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Christian Braun",
-            "team": "DEN",
-            "proj_pts": 14.30956891089492,
-            "proj_reb": 5.798602409207591,
-            "proj_ast": 2.950166138017897,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Curtis Jones",
-            "team": "DEN",
-            "proj_pts": 1.5441980839095235,
-            "proj_reb": 0.847748890235028,
-            "proj_ast": 0.5086493341410168,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "DaRon Holmes II",
-            "team": "DEN",
-            "proj_pts": 4.323754634946666,
-            "proj_reb": 1.424218135594847,
-            "proj_ast": 0.30518960048461,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "David Roddy",
-            "team": "DEN",
-            "proj_pts": 1.0294653892730157,
-            "proj_reb": 2.034597336564067,
-            "proj_ast": 1.0172986682820335,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Hunter Tyson",
-            "team": "DEN",
-            "proj_pts": 3.500182323528253,
-            "proj_reb": 2.238057070220474,
-            "proj_ast": 1.424218135594847,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Jalen Pickett",
-            "team": "DEN",
-            "proj_pts": 3.2942892456736503,
-            "proj_reb": 0.9155688014538302,
-            "proj_ast": 0.7121090677974234,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Jamal Murray",
-            "team": "DEN",
-            "proj_pts": 26.354313965389203,
-            "proj_reb": 4.476114140440948,
-            "proj_ast": 5.595142675551184,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Jonas Valan\u010di\u016bnas",
-            "team": "DEN",
-            "proj_pts": 5.662059641001586,
-            "proj_reb": 3.662275205815321,
-            "proj_ast": 0.8138389346256268,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Julian Strawther",
-            "team": "DEN",
-            "proj_pts": 7.20625772491111,
-            "proj_reb": 1.5259480024230503,
-            "proj_ast": 0.7121090677974234,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "KJ Simpson",
-            "team": "DEN",
-            "proj_pts": 5.662059641001586,
-            "proj_reb": 2.034597336564067,
-            "proj_ast": 2.543246670705084,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Nikola Joki\u0107",
-            "team": "DEN",
-            "proj_pts": 26.4572605043165,
-            "proj_reb": 13.32661255449464,
-            "proj_ast": 11.393745084758775,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Peyton Watson",
-            "team": "DEN",
-            "proj_pts": 19.9716285518965,
-            "proj_reb": 4.476114140440948,
-            "proj_ast": 2.44151680387688,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Spencer Jones",
-            "team": "DEN",
-            "proj_pts": 5.8679527188561895,
-            "proj_reb": 4.170924539956337,
-            "proj_ast": 0.7121090677974234,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Tim Hardaway Jr.",
-            "team": "DEN",
-            "proj_pts": 13.588943138403806,
-            "proj_reb": 2.6449765375332874,
-            "proj_ast": 1.5259480024230503,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Tyus Jones",
-            "team": "DEN",
-            "proj_pts": 3.2942892456736503,
-            "proj_reb": 1.0172986682820335,
-            "proj_ast": 2.238057070220474,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          },
-          {
-            "player": "Zeke Nnaji",
-            "team": "DEN",
-            "proj_pts": 1.5441980839095235,
-            "proj_reb": 1.9328674697358637,
-            "proj_ast": 0.30518960048461,
-            "status": "Active",
-            "injury": "",
-            "market_line": null
-          }
-        ],
-        "factors": {
-          "teamA": {
-            "efg": 0.5309610017743458,
-            "tov": 0.12095294231821625,
-            "orb": 0.2981287556929685,
-            "ftr": 0.19842393388600962,
-            "sos": -1.1071306320688743,
-            "rest": 285,
-            "is_b2b": 0,
-            "ml_influence": {
-              "roll_efg_pct_10": -0.004541413091318134,
-              "roll_tov_pct_10": 0.008741677046999569,
-              "roll_orb_pct_10": 0.0067008586371726155,
-              "roll_ft_rate_10": -0.0007596178696468314,
-              "p_tov": -0.015277920077710262
-            }
-          },
-          "teamB": {
-            "efg": 0.568796185515523,
-            "tov": 0.12154140010866335,
-            "orb": 0.21350215174165066,
-            "ftr": 0.3351645557303077,
-            "sos": 3.453082192613934,
-            "rest": 284,
-            "is_b2b": 0
-          }
-        },
-        "margins": {
-          "1-5": 0.12604400281455025,
-          "6-10": 0.05347859722706205,
-          "11+": 0.08245931585370767
-        },
-        "formA": [
-          {
-            "date": "2026-02-25",
-            "opponent": "MEM",
-            "result": "W",
-            "score": "133-112",
-            "quarters": [
-              33,
-              33,
-              33,
-              33
-            ],
-            "halves": [
-              66,
-              66
-            ]
-          },
-          {
-            "date": "2026-02-28",
-            "opponent": "LAL",
-            "result": "L",
-            "score": "101-129",
-            "quarters": [
-              25,
-              25,
-              25,
-              25
-            ],
-            "halves": [
-              50,
-              50
-            ]
-          },
-          {
-            "date": "2026-03-02",
-            "opponent": "LAC",
-            "result": "L",
-            "score": "101-114",
-            "quarters": [
-              25,
-              25,
-              25,
-              25
-            ],
-            "halves": [
-              50,
-              50
-            ]
-          },
-          {
-            "date": "2026-03-05",
-            "opponent": "HOU",
-            "result": "W",
-            "score": "115-113",
-            "quarters": [
-              28,
-              28,
-              28,
-              28
-            ],
-            "halves": [
-              56,
-              56
-            ]
-          },
-          {
-            "date": "2026-03-07",
-            "opponent": "OKC",
-            "result": "L",
-            "score": "97-104",
-            "quarters": [
-              24,
-              24,
-              24,
-              24
-            ],
-            "halves": [
-              48,
-              48
-            ]
-          },
-          {
-            "date": "2026-03-09",
-            "opponent": "UTA",
-            "result": "L",
-            "score": "116-119",
-            "quarters": [
-              29,
-              29,
-              29,
-              29
-            ],
-            "halves": [
-              58,
-              58
-            ]
-          },
-          {
-            "date": "2026-03-10",
-            "opponent": "CHI",
-            "result": "L",
-            "score": "124-130",
-            "quarters": [
-              31,
-              31,
-              31,
-              31
-            ],
-            "halves": [
-              62,
-              62
-            ]
-          },
-          {
-            "date": "2026-03-13",
-            "opponent": "MIN",
-            "result": "L",
-            "score": "117-127",
-            "quarters": [
-              29,
-              29,
-              29,
-              29
-            ],
-            "halves": [
-              58,
-              58
-            ]
-          },
-          {
-            "date": "2026-03-15",
-            "opponent": "NYK",
-            "result": "L",
-            "score": "107-110",
-            "quarters": [
-              26,
-              26,
-              26,
-              26
-            ],
-            "halves": [
-              52,
-              52
-            ]
-          },
-          {
-            "date": "2026-03-16",
-            "opponent": "WAS",
-            "result": "W",
-            "score": "125-117",
-            "quarters": [
-              31,
-              31,
-              31,
-              31
-            ],
-            "halves": [
-              62,
-              62
-            ]
-          }
-        ],
-        "formB": [
-          {
-            "date": "2026-02-27",
-            "opponent": "OKC",
-            "result": "L",
-            "score": "121-127",
-            "quarters": [
-              30,
-              30,
-              30,
-              30
-            ],
-            "halves": [
-              60,
-              60
-            ]
-          },
-          {
-            "date": "2026-03-01",
-            "opponent": "MIN",
-            "result": "L",
-            "score": "108-117",
-            "quarters": [
-              27,
-              27,
-              27,
-              27
-            ],
-            "halves": [
-              54,
-              54
-            ]
-          },
-          {
-            "date": "2026-03-02",
-            "opponent": "UTA",
-            "result": "W",
-            "score": "128-125",
-            "quarters": [
-              32,
-              32,
-              32,
-              32
-            ],
-            "halves": [
-              64,
-              64
-            ]
-          },
-          {
-            "date": "2026-03-05",
-            "opponent": "LAL",
-            "result": "W",
-            "score": "120-113",
-            "quarters": [
-              30,
-              30,
-              30,
-              30
-            ],
-            "halves": [
-              60,
-              60
-            ]
-          },
-          {
-            "date": "2026-03-06",
-            "opponent": "NYK",
-            "result": "L",
-            "score": "103-142",
-            "quarters": [
-              25,
-              25,
-              25,
-              25
-            ],
-            "halves": [
-              50,
-              50
-            ]
-          },
-          {
-            "date": "2026-03-09",
-            "opponent": "OKC",
-            "result": "L",
-            "score": "126-129",
-            "quarters": [
-              31,
-              31,
-              31,
-              31
-            ],
-            "halves": [
-              62,
-              62
-            ]
-          },
-          {
-            "date": "2026-03-11",
-            "opponent": "HOU",
-            "result": "W",
-            "score": "129-93",
-            "quarters": [
-              32,
-              32,
-              32,
-              32
-            ],
-            "halves": [
-              64,
-              64
-            ]
-          },
-          {
-            "date": "2026-03-12",
-            "opponent": "SAS",
-            "result": "W",
-            "score": "136-131",
-            "quarters": [
-              34,
-              34,
-              34,
-              34
-            ],
-            "halves": [
-              68,
-              68
-            ]
-          },
-          {
-            "date": "2026-03-14",
-            "opponent": "LAL",
-            "result": "L",
-            "score": "125-127",
-            "quarters": [
-              31,
-              31,
-              31,
-              31
-            ],
-            "halves": [
-              62,
-              62
-            ]
-          },
-          {
-            "date": "2026-03-17",
-            "opponent": "PHI",
-            "result": "W",
-            "score": "124-96",
-            "quarters": [
-              31,
-              31,
-              31,
-              31
-            ],
-            "halves": [
-              62,
-              62
-            ]
-          }
-        ],
-        "shap_explanation": {
-          "adj_ortg_10": 9.128281802446736e-05,
-          "adj_drtg_10": -0.04197284070881224,
-          "adj_pace_10": 8.020098048149294e-06,
-          "net_rating": -0.009208210429577833,
-          "roll_efg_pct_10": -0.004541413091318134,
-          "roll_tov_pct_10": 0.008741677046999569,
-          "roll_orb_pct_10": 0.0067008586371726155,
-          "roll_ft_rate_10": -0.0007596178696468314,
-          "sos_10": -0.008938686361537834,
-          "is_b2b": 0.0004555868392421303,
-          "p_pts": 0.010080093486707681,
-          "p_reb": 0.011580535609407291,
-          "p_ast": 0.005327272222572361,
-          "p_stl": 0.013432100200889608,
-          "p_blk": 0.003107327284309065,
-          "p_tov": -0.015277920077710262,
-          "p_pf": -0.015450234260525306,
-          "p_pm": -0.006142470400407092,
-          "p_usage": -0.004301771504162062,
-          "p_eff": -0.0038354512572730927,
-          "opp_adj_ortg_10": -0.04222586973571566,
-          "opp_adj_drtg_10": 0.02198409871639356,
-          "opp_sos_10": 6.290902455276637e-05,
-          "opp_is_b2b": -0.0023081506174659695
-        },
-        "match_id": "odds_73682668",
-        "time": "TBD"
-      },
-      "ml_prob_A": 0.45054902747068565,
-      "mc_win_A": 0.4278,
-      "shap_explanation": {
-        "adj_ortg_10": 9.128281802446736e-05,
-        "adj_drtg_10": -0.04197284070881224,
-        "adj_pace_10": 8.020098048149294e-06,
-        "net_rating": -0.009208210429577833,
-        "roll_efg_pct_10": -0.004541413091318134,
-        "roll_tov_pct_10": 0.008741677046999569,
-        "roll_orb_pct_10": 0.0067008586371726155,
-        "roll_ft_rate_10": -0.0007596178696468314,
-        "sos_10": -0.008938686361537834,
-        "is_b2b": 0.0004555868392421303,
-        "p_pts": 0.010080093486707681,
-        "p_reb": 0.011580535609407291,
-        "p_ast": 0.005327272222572361,
-        "p_stl": 0.013432100200889608,
-        "p_blk": 0.003107327284309065,
-        "p_tov": -0.015277920077710262,
-        "p_pf": -0.015450234260525306,
-        "p_pm": -0.006142470400407092,
-        "p_usage": -0.004301771504162062,
-        "p_eff": -0.0038354512572730927,
-        "opp_adj_ortg_10": -0.04222586973571566,
-        "opp_adj_drtg_10": 0.02198409871639356,
-        "opp_sos_10": 6.290902455276637e-05,
-        "opp_is_b2b": -0.0023081506174659695
-      },
-      "is_b2b_home": 0,
-      "is_b2b_away": 0,
-      "rest_home": 285,
-      "rest_away": 284
-    },
-    {
       "matchId": "odds_73720058",
       "matchTime": 1798308000,
       "gameStatus": "06:00 PM ET",
@@ -27324,14 +22859,14 @@ const analyticsData = {
       "is_odds_fallback": true,
       "prediction": {
         "main": {
-          "ptsA": 115.56146131584761,
-          "ptsB": 123.22324606260125,
+          "ptsA": 115.2114613158476,
+          "ptsB": 123.57324606260124,
           "total": 238.78470737844884,
-          "spread": 7.661784746753639,
-          "win_prob_A": 40.84375596445632,
+          "spread": 8.361784746753642,
+          "win_prob_A": 40.237105572497235,
           "ml_prob_A": 0.512210255692722,
-          "mc_win_A": 0.354,
-          "base_win_prob_A": 0.2717747726606739,
+          "mc_win_A": 0.3494,
+          "base_win_prob_A": 0.2546197595953711,
           "market_prob_A": null,
           "market": {
             "ml": {
@@ -27357,7 +22892,7 @@ const analyticsData = {
           "latent_strength_A": -11.538579090957425,
           "latent_strength_B": 1.2594966904526308,
           "form_state_A": 2,
-          "form_state_B": 0,
+          "form_state_B": 1,
           "entropy_A": 3.321928094887362
         },
         "halves": {
@@ -27868,9 +23403,9 @@ const analyticsData = {
           }
         },
         "margins": {
-          "1-5": 0.08376192359912553,
-          "6-10": 0.03586386011752933,
-          "11+": 0.058142564413244856
+          "1-5": 0.0781454892666473,
+          "6-10": 0.03350431634649489,
+          "11+": 0.05473281881786701
         },
         "formA": [
           {
@@ -28226,7 +23761,7 @@ const analyticsData = {
         "time": "TBD"
       },
       "ml_prob_A": 0.512210255692722,
-      "mc_win_A": 0.354,
+      "mc_win_A": 0.3494,
       "shap_explanation": {
         "adj_ortg_10": 0.0011289368201528305,
         "adj_drtg_10": -0.04230270423061413,
@@ -28269,14 +23804,14 @@ const analyticsData = {
       "is_odds_fallback": true,
       "prediction": {
         "main": {
-          "ptsA": 117.03852004553974,
-          "ptsB": 112.89366088803031,
+          "ptsA": 116.68852004553975,
+          "ptsB": 113.2436608880303,
           "total": 229.93218093357007,
-          "spread": -4.14485915750943,
-          "win_prob_A": 60.962909058540006,
+          "spread": -3.444859157509441,
+          "win_prob_A": 60.18569641251106,
           "ml_prob_A": 0.6114929262301183,
-          "mc_win_A": 0.572,
-          "base_win_prob_A": 0.6316087582344696,
+          "mc_win_A": 0.5648,
+          "base_win_prob_A": 0.6105016700335046,
           "market_prob_A": null,
           "market": {
             "ml": {
@@ -28301,8 +23836,8 @@ const analyticsData = {
           "market_edge": null,
           "latent_strength_A": 11.188497712009733,
           "latent_strength_B": 8.583838975026982,
-          "form_state_A": 2,
-          "form_state_B": 2,
+          "form_state_A": 0,
+          "form_state_B": 1,
           "entropy_A": 3.321928094887362
         },
         "halves": {
@@ -28803,9 +24338,9 @@ const analyticsData = {
           }
         },
         "margins": {
-          "1-5": 0.19886998409626003,
-          "6-10": 0.08454997254656162,
-          "11+": 0.1318194145225432
+          "1-5": 0.19305373726944705,
+          "6-10": 0.08195724320790175,
+          "11+": 0.12676672317412704
         },
         "formA": [
           {
@@ -29161,7 +24696,7 @@ const analyticsData = {
         "time": "TBD"
       },
       "ml_prob_A": 0.6114929262301183,
-      "mc_win_A": 0.572,
+      "mc_win_A": 0.5648,
       "shap_explanation": {
         "adj_ortg_10": 0.028989495673663015,
         "adj_drtg_10": 0.04664164769111629,
@@ -29208,9 +24743,9 @@ const analyticsData = {
           "ptsB": 114.61266088206906,
           "total": 238.45027476874543,
           "spread": -9.2249530046073,
-          "win_prob_A": 61.567991992923574,
+          "win_prob_A": 61.77599199292357,
           "ml_prob_A": 0.5322013377355291,
-          "mc_win_A": 0.5996,
+          "mc_win_A": 0.61,
           "base_win_prob_A": 0.7655308368715706,
           "market_prob_A": null,
           "market": {
@@ -30156,7 +25691,7 @@ const analyticsData = {
         "time": "TBD"
       },
       "ml_prob_A": 0.5322013377355291,
-      "mc_win_A": 0.5996,
+      "mc_win_A": 0.61,
       "shap_explanation": {
         "adj_ortg_10": -0.0007188928294036145,
         "adj_drtg_10": -0.03393346420634259,
@@ -30199,14 +25734,14 @@ const analyticsData = {
       "is_odds_fallback": true,
       "prediction": {
         "main": {
-          "ptsA": 110.81459882501865,
-          "ptsB": 123.99094063248258,
+          "ptsA": 111.16459882501864,
+          "ptsB": 123.64094063248258,
           "total": 234.80553945750123,
-          "spread": 13.176341807463928,
-          "win_prob_A": 30.935824243827653,
+          "spread": 12.476341807463939,
+          "win_prob_A": 31.044718172541845,
           "ml_prob_A": 0.4121564095501953,
-          "mc_win_A": 0.2818,
-          "base_win_prob_A": 0.15640012554392962,
+          "mc_win_A": 0.269,
+          "base_win_prob_A": 0.16856325650106935,
           "market_prob_A": null,
           "market": {
             "ml": {
@@ -30231,7 +25766,7 @@ const analyticsData = {
           "market_edge": null,
           "latent_strength_A": -13.547446377571957,
           "latent_strength_B": 4.366050665867785,
-          "form_state_A": 1,
+          "form_state_A": 2,
           "form_state_B": 1,
           "entropy_A": 3.321928094887362
         },
@@ -30683,9 +26218,9 @@ const analyticsData = {
           }
         },
         "margins": {
-          "1-5": 0.046653526020460113,
-          "6-10": 0.020179758925553095,
-          "11+": 0.03469354083618166
+          "1-5": 0.05048791560025693,
+          "6-10": 0.021811330784836828,
+          "11+": 0.03722633966556939
         },
         "formA": [
           {
@@ -31041,7 +26576,7 @@ const analyticsData = {
         "time": "TBD"
       },
       "ml_prob_A": 0.4121564095501953,
-      "mc_win_A": 0.2818,
+      "mc_win_A": 0.269,
       "shap_explanation": {
         "adj_ortg_10": -0.030328639518734803,
         "adj_drtg_10": -0.043444596536222735,
@@ -31084,14 +26619,14 @@ const analyticsData = {
       "is_odds_fallback": true,
       "prediction": {
         "main": {
-          "ptsA": 118.39446006386208,
-          "ptsB": 114.7788686989022,
+          "ptsA": 117.6944600638621,
+          "ptsB": 115.4788686989022,
           "total": 233.1733287627643,
-          "spread": -3.615591364959883,
-          "win_prob_A": 58.52148204382368,
+          "spread": -2.2155913649598915,
+          "win_prob_A": 57.564083532721774,
           "ml_prob_A": 0.579089396674969,
-          "mc_win_A": 0.5548,
-          "base_win_prob_A": 0.6157004070025078,
+          "mc_win_A": 0.5722,
+          "base_win_prob_A": 0.5721871232991109,
           "market_prob_A": null,
           "market": {
             "ml": {
@@ -31116,8 +26651,8 @@ const analyticsData = {
           "market_edge": null,
           "latent_strength_A": 3.8521453438927282,
           "latent_strength_B": 1.9461049922231322,
-          "form_state_A": 1,
-          "form_state_B": 0,
+          "form_state_A": 0,
+          "form_state_B": 1,
           "entropy_A": 3.321928094887362
         },
         "halves": {
@@ -31538,9 +27073,9 @@ const analyticsData = {
           }
         },
         "margins": {
-          "1-5": 0.19449298290968678,
-          "6-10": 0.08259785232488222,
-          "11+": 0.12800585972152828
+          "1-5": 0.18231911673879722,
+          "6-10": 0.07719784121096329,
+          "11+": 0.11773616206919357
         },
         "formA": [
           {
@@ -31896,7 +27431,7 @@ const analyticsData = {
         "time": "TBD"
       },
       "ml_prob_A": 0.579089396674969,
-      "mc_win_A": 0.5548,
+      "mc_win_A": 0.5722,
       "shap_explanation": {
         "adj_ortg_10": 0.01978828314910629,
         "adj_drtg_10": 0.032380697056108826,
@@ -31943,9 +27478,9 @@ const analyticsData = {
           "ptsB": 119.20784199603017,
           "total": 235.9408050857609,
           "spread": 2.4748789062994376,
-          "win_prob_A": 44.94754872199374,
+          "win_prob_A": 45.015548721993746,
           "ml_prob_A": 0.49206522205730624,
-          "mc_win_A": 0.3878,
+          "mc_win_A": 0.3912,
           "base_win_prob_A": 0.419609587304281,
           "market_prob_A": null,
           "market": {
@@ -31971,8 +27506,8 @@ const analyticsData = {
           "market_edge": null,
           "latent_strength_A": -2.9535234490350355,
           "latent_strength_B": 7.5024314190974115,
-          "form_state_A": 2,
-          "form_state_B": 2,
+          "form_state_A": 1,
+          "form_state_B": 1,
           "entropy_A": 3.321928094887362
         },
         "halves": {
@@ -32861,7 +28396,7 @@ const analyticsData = {
         "time": "TBD"
       },
       "ml_prob_A": 0.49206522205730624,
-      "mc_win_A": 0.3878,
+      "mc_win_A": 0.3912,
       "shap_explanation": {
         "adj_ortg_10": -0.022474300275264553,
         "adj_drtg_10": 0.0014146521450646788,
@@ -32904,14 +28439,14 @@ const analyticsData = {
       "is_odds_fallback": true,
       "prediction": {
         "main": {
-          "ptsA": 111.46180026087995,
-          "ptsB": 119.87883893082741,
-          "total": 231.34063919170737,
-          "spread": 8.417038669947459,
-          "win_prob_A": 35.785989216245845,
+          "ptsA": 112.16180026087996,
+          "ptsB": 119.17883893082742,
+          "total": 231.3406391917074,
+          "spread": 7.017038669947468,
+          "win_prob_A": 36.39340130583915,
           "ml_prob_A": 0.4358218631733443,
-          "mc_win_A": 0.3198,
-          "base_win_prob_A": 0.2532965352526211,
+          "mc_win_A": 0.2978,
+          "base_win_prob_A": 0.2882102715723977,
           "market_prob_A": null,
           "market": {
             "ml": {
@@ -32936,7 +28471,7 @@ const analyticsData = {
           "market_edge": null,
           "latent_strength_A": -10.618255735009239,
           "latent_strength_B": -1.164924748401413,
-          "form_state_A": 0,
+          "form_state_A": 2,
           "form_state_B": 2,
           "entropy_A": 3.321928094887362
         },
@@ -33418,9 +28953,9 @@ const analyticsData = {
           }
         },
         "margins": {
-          "1-5": 0.0777136412995411,
-          "6-10": 0.033322691380783226,
-          "11+": 0.054468755595756764
+          "1-5": 0.08917332504986811,
+          "6-10": 0.03813277004388654,
+          "11+": 0.06138570321737827
         },
         "formA": [
           {
@@ -33776,7 +29311,7 @@ const analyticsData = {
         "time": "TBD"
       },
       "ml_prob_A": 0.4358218631733443,
-      "mc_win_A": 0.3198,
+      "mc_win_A": 0.2978,
       "shap_explanation": {
         "adj_ortg_10": -0.02496266389730444,
         "adj_drtg_10": -0.031819986040538734,
@@ -33819,14 +29354,14 @@ const analyticsData = {
       "is_odds_fallback": true,
       "prediction": {
         "main": {
-          "ptsA": 127.15091431572466,
-          "ptsB": 115.30997113266918,
-          "total": 242.46088544839384,
-          "spread": -11.840943183055487,
-          "win_prob_A": 65.34910317436086,
+          "ptsA": 127.50091431572466,
+          "ptsB": 114.95997113266917,
+          "total": 242.4608854483938,
+          "spread": -12.54094318305549,
+          "win_prob_A": 65.65717085904846,
           "ml_prob_A": 0.5587902877038261,
-          "mc_win_A": 0.6408,
-          "base_win_prob_A": 0.8197862929723185,
+          "mc_win_A": 0.637,
+          "base_win_prob_A": 0.8325885491285718,
           "market_prob_A": null,
           "market": {
             "ml": {
@@ -33852,7 +29387,7 @@ const analyticsData = {
           "latent_strength_A": 4.390603830960883,
           "latent_strength_B": -8.587878479366402,
           "form_state_A": 2,
-          "form_state_B": 2,
+          "form_state_B": 1,
           "entropy_A": 3.321928094887362
         },
         "halves": {
@@ -34463,9 +29998,9 @@ const analyticsData = {
           }
         },
         "margins": {
-          "1-5": 0.24645878517290354,
-          "6-10": 0.10635204482609865,
-          "11+": 0.1803117090736088
+          "1-5": 0.24928185285215748,
+          "6-10": 0.10770483775997602,
+          "11+": 0.18394851037823115
         },
         "formA": [
           {
@@ -34821,7 +30356,7 @@ const analyticsData = {
         "time": "TBD"
       },
       "ml_prob_A": 0.5587902877038261,
-      "mc_win_A": 0.6408,
+      "mc_win_A": 0.637,
       "shap_explanation": {
         "adj_ortg_10": 0.0086320238532916,
         "adj_drtg_10": -0.0031041448071681545,
@@ -34864,14 +30399,14 @@ const analyticsData = {
       "is_odds_fallback": true,
       "prediction": {
         "main": {
-          "ptsA": 110.37877248878559,
-          "ptsB": 116.73708019945857,
+          "ptsA": 111.07877248878559,
+          "ptsB": 116.03708019945857,
           "total": 227.11585268824416,
-          "spread": 6.358307710672989,
-          "win_prob_A": 37.134536866277735,
+          "spread": 4.958307710672983,
+          "win_prob_A": 38.1436883031399,
           "ml_prob_A": 0.4086804274611702,
-          "mc_win_A": 0.3766,
-          "base_win_prob_A": 0.3056171831073074,
+          "mc_win_A": 0.3686,
+          "base_win_prob_A": 0.34458889766937983,
           "market_prob_A": null,
           "market": {
             "ml": {
@@ -34896,7 +30431,7 @@ const analyticsData = {
           "market_edge": null,
           "latent_strength_A": -3.0522040387036955,
           "latent_strength_B": 6.1475816204586655,
-          "form_state_A": 0,
+          "form_state_A": 2,
           "form_state_B": 2,
           "entropy_A": 3.321928094887362
         },
@@ -35298,9 +30833,9 @@ const analyticsData = {
           }
         },
         "margins": {
-          "1-5": 0.09493673671399844,
-          "6-10": 0.04054450054812362,
-          "11+": 0.06479572264853085
+          "1-5": 0.10795890400281544,
+          "6-10": 0.045975890005189375,
+          "11+": 0.07233910682809284
         },
         "formA": [
           {
@@ -35656,7 +31191,7 @@ const analyticsData = {
         "time": "TBD"
       },
       "ml_prob_A": 0.4086804274611702,
-      "mc_win_A": 0.3766,
+      "mc_win_A": 0.3686,
       "shap_explanation": {
         "adj_ortg_10": -0.02237753321382243,
         "adj_drtg_10": -0.04160776158772421,
@@ -35703,9 +31238,9 @@ const analyticsData = {
           "ptsB": 115.32574426873136,
           "total": 242.96309596756288,
           "spread": -12.311607430100153,
-          "win_prob_A": 66.45610469395046,
+          "win_prob_A": 66.58010469395047,
           "ml_prob_A": 0.5723586417890052,
-          "mc_win_A": 0.6492,
+          "mc_win_A": 0.6554,
           "base_win_prob_A": 0.8284724201500071,
           "market_prob_A": null,
           "market": {
@@ -36641,7 +32176,7 @@ const analyticsData = {
         "time": "TBD"
       },
       "ml_prob_A": 0.5723586417890052,
-      "mc_win_A": 0.6492,
+      "mc_win_A": 0.6554,
       "shap_explanation": {
         "adj_ortg_10": 0.02793970142185401,
         "adj_drtg_10": -0.02622172088201921,
@@ -36688,9 +32223,9 @@ const analyticsData = {
           "ptsB": 119.92134881139548,
           "total": 233.94231343544973,
           "spread": 5.900384187341217,
-          "win_prob_A": 42.05834164946988,
+          "win_prob_A": 42.27834164946988,
           "ml_prob_A": 0.47968199014895785,
-          "mc_win_A": 0.4266,
+          "mc_win_A": 0.4376,
           "base_win_prob_A": 0.3180747380673997,
           "market_prob_A": null,
           "market": {
@@ -36716,8 +32251,8 @@ const analyticsData = {
           "market_edge": null,
           "latent_strength_A": 3.346266748432738,
           "latent_strength_B": 8.583838975026982,
-          "form_state_A": 1,
-          "form_state_B": 2,
+          "form_state_A": 0,
+          "form_state_B": 1,
           "entropy_A": 3.321928094887362
         },
         "halves": {
@@ -37516,7 +33051,7 @@ const analyticsData = {
         "time": "TBD"
       },
       "ml_prob_A": 0.47968199014895785,
-      "mc_win_A": 0.4266,
+      "mc_win_A": 0.4376,
       "shap_explanation": {
         "adj_ortg_10": 0.03199855244349067,
         "adj_drtg_10": 0.009084077825899328,
@@ -37563,9 +33098,9 @@ const analyticsData = {
           "ptsB": 104.15612129468325,
           "total": 228.2778284372501,
           "spread": -19.965585847883617,
-          "win_prob_A": 74.48772909291168,
+          "win_prob_A": 74.73972909291169,
           "ml_prob_A": 0.6282769248166766,
-          "mc_win_A": 0.7602,
+          "mc_win_A": 0.7728,
           "base_win_prob_A": 0.9289960950692617,
           "market_prob_A": null,
           "market": {
@@ -37591,8 +33126,8 @@ const analyticsData = {
           "market_edge": null,
           "latent_strength_A": 10.342643187752282,
           "latent_strength_B": -13.547446377571957,
-          "form_state_A": 0,
-          "form_state_B": 1,
+          "form_state_A": 1,
+          "form_state_B": 2,
           "entropy_A": 3.321928094887362
         },
         "halves": {
@@ -38421,7 +33956,7 @@ const analyticsData = {
         "time": "TBD"
       },
       "ml_prob_A": 0.6282769248166766,
-      "mc_win_A": 0.7602,
+      "mc_win_A": 0.7728,
       "shap_explanation": {
         "adj_ortg_10": 0.02066051373424955,
         "adj_drtg_10": 0.030561273251409914,
@@ -38464,14 +33999,14 @@ const analyticsData = {
       "is_odds_fallback": true,
       "prediction": {
         "main": {
-          "ptsA": 123.81576924277854,
-          "ptsB": 109.8493841103417,
+          "ptsA": 123.11576924277854,
+          "ptsB": 110.5493841103417,
           "total": 233.66515335312025,
-          "spread": -13.96638513243684,
-          "win_prob_A": 75.30005571915717,
+          "spread": -12.566385132436835,
+          "win_prob_A": 74.7722480083742,
           "ml_prob_A": 0.7077806487280545,
-          "mc_win_A": 0.7108,
-          "base_win_prob_A": 0.8565007760918146,
+          "mc_win_A": 0.7196,
+          "base_win_prob_A": 0.8330405190657162,
           "market_prob_A": null,
           "market": {
             "ml": {
@@ -38496,8 +34031,8 @@ const analyticsData = {
           "market_edge": null,
           "latent_strength_A": 3.8521453438927282,
           "latent_strength_B": -9.425415769640134,
-          "form_state_A": 1,
-          "form_state_B": 0,
+          "form_state_A": 0,
+          "form_state_B": 1,
           "entropy_A": 3.321928094887362
         },
         "halves": {
@@ -38918,9 +34453,9 @@ const analyticsData = {
           }
         },
         "margins": {
-          "1-5": 0.2543183032256785,
-          "6-10": 0.11015566558637739,
-          "11+": 0.19093557084669066
+          "1-5": 0.24938002672681137,
+          "6-10": 0.10775211913489374,
+          "11+": 0.18407812703455867
         },
         "formA": [
           {
@@ -39276,7 +34811,7 @@ const analyticsData = {
         "time": "TBD"
       },
       "ml_prob_A": 0.7077806487280545,
-      "mc_win_A": 0.7108,
+      "mc_win_A": 0.7196,
       "shap_explanation": {
         "adj_ortg_10": 0.018507047316041535,
         "adj_drtg_10": 0.03611288047485488,
@@ -39323,9 +34858,9 @@ const analyticsData = {
           "ptsB": 118.70902039111591,
           "total": 237.61978677401277,
           "spread": -0.2017459917809532,
-          "win_prob_A": 53.95399286509248,
+          "win_prob_A": 53.86599286509248,
           "ml_prob_A": 0.5688212010440747,
-          "mc_win_A": 0.5156,
+          "mc_win_A": 0.5112,
           "base_win_prob_A": 0.5066977604296249,
           "market_prob_A": null,
           "market": {
@@ -40221,7 +35756,7 @@ const analyticsData = {
         "time": "TBD"
       },
       "ml_prob_A": 0.5688212010440747,
-      "mc_win_A": 0.5156,
+      "mc_win_A": 0.5112,
       "shap_explanation": {
         "adj_ortg_10": -0.002495305283689646,
         "adj_drtg_10": -0.02027919309876225,
@@ -40264,14 +35799,14 @@ const analyticsData = {
       "is_odds_fallback": true,
       "prediction": {
         "main": {
-          "ptsA": 118.11025009438008,
-          "ptsB": 112.32800022078999,
+          "ptsA": 117.41025009438007,
+          "ptsB": 113.02800022078999,
           "total": 230.43825031517008,
-          "spread": -5.782249873590089,
-          "win_prob_A": 58.575142000650835,
+          "spread": -4.382249873590084,
+          "win_prob_A": 57.75034099704086,
           "ml_prob_A": 0.547583842337191,
-          "mc_win_A": 0.5418,
-          "base_win_prob_A": 0.6786649961263762,
+          "mc_win_A": 0.5606,
+          "base_win_prob_A": 0.6386382960060435,
           "market_prob_A": null,
           "market": {
             "ml": {
@@ -40296,8 +35831,8 @@ const analyticsData = {
           "market_edge": null,
           "latent_strength_A": 7.5024314190974115,
           "latent_strength_B": 1.2594966904526308,
-          "form_state_A": 2,
-          "form_state_B": 0,
+          "form_state_A": 1,
+          "form_state_B": 1,
           "entropy_A": 3.321928094887362
         },
         "halves": {
@@ -40748,9 +36283,9 @@ const analyticsData = {
           }
         },
         "margins": {
-          "1-5": 0.21155880166504287,
-          "6-10": 0.09024605575392303,
-          "11+": 0.14330704147674367
+          "1-5": 0.20079065946856295,
+          "6-10": 0.08540852020355477,
+          "11+": 0.13351529806518547
         },
         "formA": [
           {
@@ -41106,7 +36641,7 @@ const analyticsData = {
         "time": "TBD"
       },
       "ml_prob_A": 0.547583842337191,
-      "mc_win_A": 0.5418,
+      "mc_win_A": 0.5606,
       "shap_explanation": {
         "adj_ortg_10": 0.030534971230433854,
         "adj_drtg_10": 0.012967710533800983,
@@ -41153,9 +36688,9 @@ const analyticsData = {
           "ptsB": 117.91716218486853,
           "total": 235.88418056360626,
           "spread": -0.04985619386921769,
-          "win_prob_A": 51.70568456247824,
+          "win_prob_A": 51.66568456247824,
           "ml_prob_A": 0.571039537356507,
-          "mc_win_A": 0.4052,
+          "mc_win_A": 0.4032,
           "base_win_prob_A": 0.5016569231550964,
           "market_prob_A": null,
           "market": {
@@ -41181,8 +36716,8 @@ const analyticsData = {
           "market_edge": null,
           "latent_strength_A": 11.701044463567804,
           "latent_strength_B": 11.188497712009733,
-          "form_state_A": 2,
-          "form_state_B": 2,
+          "form_state_A": 0,
+          "form_state_B": 0,
           "entropy_A": 3.321928094887362
         },
         "halves": {
@@ -42031,7 +37566,7 @@ const analyticsData = {
         "time": "TBD"
       },
       "ml_prob_A": 0.571039537356507,
-      "mc_win_A": 0.4052,
+      "mc_win_A": 0.4032,
       "shap_explanation": {
         "adj_ortg_10": 0.026435070121185334,
         "adj_drtg_10": 0.01028215276210659,
@@ -42074,14 +37609,14 @@ const analyticsData = {
       "is_odds_fallback": true,
       "prediction": {
         "main": {
-          "ptsA": 129.61485286856563,
-          "ptsB": 113.06791181880416,
+          "ptsA": 129.26485286856564,
+          "ptsB": 113.41791181880417,
           "total": 242.6827646873698,
-          "spread": -16.54694104976147,
-          "win_prob_A": 70.19663915019581,
+          "spread": -15.846941049761469,
+          "win_prob_A": 70.15381852896707,
           "ml_prob_A": 0.5918934138901178,
-          "mc_win_A": 0.6908,
-          "base_win_prob_A": 0.8928656151896639,
+          "mc_win_A": 0.7022,
+          "base_win_prob_A": 0.883838261148706,
           "market_prob_A": null,
           "market": {
             "ml": {
@@ -42106,7 +37641,7 @@ const analyticsData = {
           "market_edge": null,
           "latent_strength_A": 5.837411202872655,
           "latent_strength_B": -13.733185111787689,
-          "form_state_A": 1,
+          "form_state_A": 0,
           "form_state_B": 2,
           "entropy_A": 3.321928094887362
         },
@@ -42628,9 +38163,9 @@ const analyticsData = {
           }
         },
         "margins": {
-          "1-5": 0.2611989158554138,
-          "6-10": 0.11363051474490574,
-          "11+": 0.2022028349222193
+          "1-5": 0.2595987817470417,
+          "6-10": 0.1128030846683158,
+          "11+": 0.19931665503251633
         },
         "formA": [
           {
@@ -42986,7 +38521,7 @@ const analyticsData = {
         "time": "TBD"
       },
       "ml_prob_A": 0.5918934138901178,
-      "mc_win_A": 0.6908,
+      "mc_win_A": 0.7022,
       "shap_explanation": {
         "adj_ortg_10": 0.02494699414540861,
         "adj_drtg_10": -0.03577717738188653,
@@ -43029,14 +38564,14 @@ const analyticsData = {
       "is_odds_fallback": true,
       "prediction": {
         "main": {
-          "ptsA": 117.26291174033217,
-          "ptsB": 116.24475738849564,
-          "total": 233.5076691288278,
-          "spread": -1.0181543518365288,
-          "win_prob_A": 48.948738955957914,
+          "ptsA": 116.56291174033218,
+          "ptsB": 116.94475738849565,
+          "total": 233.50766912882784,
+          "spread": 0.38184564816346267,
+          "win_prob_A": 47.8535105485251,
           "ml_prob_A": 0.47362631406390093,
-          "mc_win_A": 0.463,
-          "base_win_prob_A": 0.5335807750920956,
+          "mc_win_A": 0.4776,
+          "base_win_prob_A": 0.48733982817766835,
           "market_prob_A": null,
           "market": {
             "ml": {
@@ -43061,7 +38596,7 @@ const analyticsData = {
           "market_edge": null,
           "latent_strength_A": -2.8732842108687136,
           "latent_strength_B": -1.9556884864469732,
-          "form_state_A": 2,
+          "form_state_A": 0,
           "form_state_B": 2,
           "entropy_A": 3.321928094887362
         },
@@ -43533,9 +39068,9 @@ const analyticsData = {
           }
         },
         "margins": {
-          "1-5": 0.171290927332035,
-          "6-10": 0.07233929568525843,
-          "11+": 0.10880562819477185
+          "1-5": 0.15707139281518268,
+          "6-10": 0.0662405753756314,
+          "11+": 0.09889364230561144
         },
         "formA": [
           {
@@ -43891,7 +39426,7 @@ const analyticsData = {
         "time": "TBD"
       },
       "ml_prob_A": 0.47362631406390093,
-      "mc_win_A": 0.463,
+      "mc_win_A": 0.4776,
       "shap_explanation": {
         "adj_ortg_10": 0.0012862167787349678,
         "adj_drtg_10": -0.04171129783105698,
@@ -43938,9 +39473,9 @@ const analyticsData = {
           "ptsB": 110.59015723044124,
           "total": 236.26509967950466,
           "spread": -15.084785218622201,
-          "win_prob_A": 67.43891868182563,
+          "win_prob_A": 67.22691868182562,
           "ml_prob_A": 0.546549662402702,
-          "mc_win_A": 0.6956,
+          "mc_win_A": 0.685,
           "base_win_prob_A": 0.8733145187230174,
           "market_prob_A": null,
           "market": {
@@ -44876,7 +40411,7 @@ const analyticsData = {
         "time": "TBD"
       },
       "ml_prob_A": 0.546549662402702,
-      "mc_win_A": 0.6956,
+      "mc_win_A": 0.685,
       "shap_explanation": {
         "adj_ortg_10": 0.01013792508093701,
         "adj_drtg_10": -0.0027006450431905195,
@@ -44919,14 +40454,14 @@ const analyticsData = {
       "is_odds_fallback": true,
       "prediction": {
         "main": {
-          "ptsA": 125.97872524213528,
-          "ptsB": 112.53281740121376,
+          "ptsA": 127.02872524213528,
+          "ptsB": 111.48281740121377,
           "total": 238.51154264334906,
-          "spread": -13.445907840921521,
-          "win_prob_A": 71.03633319525345,
+          "spread": -15.545907840921515,
+          "win_prob_A": 72.02645255451282,
           "ml_prob_A": 0.6412271936255284,
-          "mc_win_A": 0.6766,
-          "base_win_prob_A": 0.8480991171325678,
+          "mc_win_A": 0.6786,
+          "base_win_prob_A": 0.8797697624412133,
           "market_prob_A": null,
           "market": {
             "ml": {
@@ -44951,8 +40486,8 @@ const analyticsData = {
           "market_edge": null,
           "latent_strength_A": 6.870047814537148,
           "latent_strength_B": -8.587878479366402,
-          "form_state_A": 0,
-          "form_state_B": 2,
+          "form_state_A": 2,
+          "form_state_B": 1,
           "entropy_A": 3.321928094887362
         },
         "halves": {
@@ -45503,9 +41038,9 @@ const analyticsData = {
           }
         },
         "margins": {
-          "1-5": 0.25258726283429983,
-          "6-10": 0.10930696874787452,
-          "11+": 0.18844895840125947
+          "1-5": 0.25885179708074046,
+          "6-10": 0.11242173268999517,
+          "11+": 0.19803724999024125
         },
         "formA": [
           {
@@ -45861,7 +41396,7 @@ const analyticsData = {
         "time": "TBD"
       },
       "ml_prob_A": 0.6412271936255284,
-      "mc_win_A": 0.6766,
+      "mc_win_A": 0.6786,
       "shap_explanation": {
         "adj_ortg_10": 0.02584091531231252,
         "adj_drtg_10": 0.028028566509339187,
@@ -45887,6 +41422,3576 @@ const analyticsData = {
         "opp_adj_drtg_10": 0.05978105005392628,
         "opp_sos_10": -0.008003884571402083,
         "opp_is_b2b": -0.001701771333372335
+      },
+      "is_b2b_home": 0,
+      "is_b2b_away": 0,
+      "rest_home": 287,
+      "rest_away": 287
+    },
+    {
+      "matchId": "odds_73720100",
+      "matchTime": 1798504200,
+      "gameStatus": "12:30 AM ET",
+      "homeTeam": "TOR",
+      "awayTeam": "NOP",
+      "homeName": "Toronto Raptors",
+      "awayName": "New Orleans Pelicans",
+      "is_odds_fallback": true,
+      "prediction": {
+        "main": {
+          "ptsA": 117.40707730607589,
+          "ptsB": 118.23983338555033,
+          "total": 235.6469106916262,
+          "spread": 0.8327560794744358,
+          "win_prob_A": 47.636699940544666,
+          "ml_prob_A": 0.4982802648028516,
+          "mc_win_A": 0.4274,
+          "base_win_prob_A": 0.4724895566800695,
+          "market_prob_A": null,
+          "market": {
+            "ml": {
+              "home": null,
+              "away": null
+            },
+            "spread": {
+              "hdp": null,
+              "home": null,
+              "away": null
+            },
+            "total": {
+              "hdp": null,
+              "over": null,
+              "under": null
+            }
+          }
+        },
+        "advanced": {
+          "blowout_risk": 0.11853559847642359,
+          "recommended_bet": 0.0,
+          "market_edge": null,
+          "latent_strength_A": 1.9461049922231322,
+          "latent_strength_B": 4.366050665867785,
+          "form_state_A": 1,
+          "form_state_B": 1,
+          "entropy_A": 3.321928094887362
+        },
+        "halves": {
+          "h1_ptsA": 57.92605962967506,
+          "h1_ptsB": 58.99739571613805,
+          "h2_ptsA": 57.92605962967506,
+          "h2_ptsB": 58.99739571613805
+        },
+        "quarters": [
+          {
+            "q": 1,
+            "ptsA": 28.96302981483753,
+            "ptsB": 29.498697858069026
+          },
+          {
+            "q": 2,
+            "ptsA": 28.96302981483753,
+            "ptsB": 29.498697858069026
+          },
+          {
+            "q": 3,
+            "ptsA": 28.96302981483753,
+            "ptsB": 29.498697858069026
+          },
+          {
+            "q": 4,
+            "ptsA": 28.96302981483753,
+            "ptsB": 29.498697858069026
+          }
+        ],
+        "players": [
+          {
+            "player": "A.J. Lawson",
+            "team": "TOR",
+            "proj_pts": 3.1599396298889664,
+            "proj_reb": 1.6277190371237755,
+            "proj_ast": 0.3051973194607079,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Alijah Martin",
+            "team": "TOR",
+            "proj_pts": 1.7774660418125434,
+            "proj_reb": 0.3051973194607079,
+            "proj_ast": 0.20346487964047194,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Brandon Ingram",
+            "team": "TOR",
+            "proj_pts": 21.329592501750522,
+            "proj_reb": 5.391819310472506,
+            "proj_ast": 3.8658327131689663,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Chucky Hepburn",
+            "team": "TOR",
+            "proj_pts": 0.0,
+            "proj_reb": 0.5086621991011798,
+            "proj_ast": 1.0173243982023596,
+            "status": "Out",
+            "injury": "Knee",
+            "market_line": null
+          },
+          {
+            "player": "Collin Murray-Boyles",
+            "team": "TOR",
+            "proj_pts": 7.801100961288386,
+            "proj_reb": 4.476227352090383,
+            "proj_ast": 2.0346487964047193,
+            "status": "Doubtful",
+            "injury": "Thumb",
+            "market_line": null
+          },
+          {
+            "player": "Garrett Temple",
+            "team": "TOR",
+            "proj_pts": 0.29624434030209057,
+            "proj_reb": 0.20346487964047194,
+            "proj_ast": 0.3051973194607079,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Gradey Dick",
+            "team": "TOR",
+            "proj_pts": 5.036153785135539,
+            "proj_reb": 1.6277190371237755,
+            "proj_ast": 0.5086621991011798,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Immanuel Quickley",
+            "team": "TOR",
+            "proj_pts": 16.293438716614983,
+            "proj_reb": 3.255438074247551,
+            "proj_ast": 6.002213949393922,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Ja'Kobe Walter",
+            "team": "TOR",
+            "proj_pts": 6.122383032909872,
+            "proj_reb": 2.543310995505899,
+            "proj_ast": 1.2207892778428315,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Jakob Poeltl",
+            "team": "TOR",
+            "proj_pts": 10.86229247774332,
+            "proj_reb": 7.935130305978405,
+            "proj_ast": 2.2381136760451916,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Jamal Shead",
+            "team": "TOR",
+            "proj_pts": 5.826138692607782,
+            "proj_reb": 1.7294514769440112,
+            "proj_ast": 3.560635393708259,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Jamison Battle",
+            "team": "TOR",
+            "proj_pts": 2.2712066089826943,
+            "proj_reb": 1.7294514769440112,
+            "proj_ast": 0.3051973194607079,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Jonathan Mogbo",
+            "team": "TOR",
+            "proj_pts": 0.6912367940382114,
+            "proj_reb": 1.6277190371237755,
+            "proj_ast": 0.3051973194607079,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Mo Bamba",
+            "team": "TOR",
+            "proj_pts": 0.0,
+            "proj_reb": 1.0173243982023596,
+            "proj_ast": 0.0,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Ochai Agbaji",
+            "team": "TOR",
+            "proj_pts": 4.739909444833449,
+            "proj_reb": 1.8311839167642474,
+            "proj_ast": 0.5086621991011798,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "RJ Barrett",
+            "team": "TOR",
+            "proj_pts": 21.72458495548664,
+            "proj_reb": 6.205678829034394,
+            "proj_ast": 2.543310995505899,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Sandro Mamukelashvili",
+            "team": "TOR",
+            "proj_pts": 7.208612280684204,
+            "proj_reb": 4.374494912270146,
+            "proj_ast": 1.2207892778428315,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Scottie Barnes",
+            "team": "TOR",
+            "proj_pts": 15.40470569570871,
+            "proj_reb": 4.883157111371326,
+            "proj_ast": 4.069297592809439,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Trayce Jackson-Davis",
+            "team": "TOR",
+            "proj_pts": 1.5799698149444832,
+            "proj_reb": 2.441578555685663,
+            "proj_ast": 0.5086621991011798,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Bryce McGowens",
+            "team": "NOP",
+            "proj_pts": 8.78113233403504,
+            "proj_reb": 2.6450434353261354,
+            "proj_ast": 1.4242541574833034,
+            "status": "Questionable",
+            "injury": "Toe",
+            "market_line": null
+          },
+          {
+            "player": "DeAndre Jordan",
+            "team": "NOP",
+            "proj_pts": 4.091209382902688,
+            "proj_reb": 6.510876148495102,
+            "proj_ast": 0.8138595185618878,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Dejounte Murray",
+            "team": "NOP",
+            "proj_pts": 19.707654954226367,
+            "proj_reb": 5.595284190112978,
+            "proj_ast": 5.3409530905623885,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Derik Queen",
+            "team": "NOP",
+            "proj_pts": 7.583705197575715,
+            "proj_reb": 5.290086870652271,
+            "proj_ast": 2.7467758751463713,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Herbert Jones",
+            "team": "NOP",
+            "proj_pts": 9.280060307559758,
+            "proj_reb": 4.069297592809439,
+            "proj_ast": 3.255438074247551,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Hunter Dickinson",
+            "team": "NOP",
+            "proj_pts": 1.9957118940988725,
+            "proj_reb": 0.0,
+            "proj_ast": 0.0,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Jeremiah Fears",
+            "team": "NOP",
+            "proj_pts": 13.47105528516739,
+            "proj_reb": 3.662367833528495,
+            "proj_ast": 3.662367833528495,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Jordan Hawkins",
+            "team": "NOP",
+            "proj_pts": 1.8959262993939288,
+            "proj_reb": 0.8138595185618878,
+            "proj_ast": 0.3051973194607079,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Jordan Poole",
+            "team": "NOP",
+            "proj_pts": 9.679202686379531,
+            "proj_reb": 3.153705634427315,
+            "proj_ast": 2.543310995505899,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Jose Alvarado",
+            "team": "NOP",
+            "proj_pts": 6.486063655821336,
+            "proj_reb": 2.950240754786843,
+            "proj_ast": 3.051973194607079,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Karlo Matkovi\u0107",
+            "team": "NOP",
+            "proj_pts": 7.7832763869856025,
+            "proj_reb": 5.493551750292743,
+            "proj_ast": 1.4242541574833034,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Kevon Looney",
+            "team": "NOP",
+            "proj_pts": 3.1931390305581964,
+            "proj_reb": 6.612608588315338,
+            "proj_ast": 1.3225217176630677,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Micah Peavy",
+            "team": "NOP",
+            "proj_pts": 1.09764154175438,
+            "proj_reb": 0.5086621991011798,
+            "proj_ast": 0.20346487964047194,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Saddiq Bey",
+            "team": "NOP",
+            "proj_pts": 19.657762156873893,
+            "proj_reb": 5.391819310472506,
+            "proj_ast": 2.848508314966607,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Trey Alexander",
+            "team": "NOP",
+            "proj_pts": 2.7939966517384214,
+            "proj_reb": 0.8138595185618878,
+            "proj_ast": 1.0173243982023596,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Trey Murphy III",
+            "team": "NOP",
+            "proj_pts": 20.256475725103556,
+            "proj_reb": 5.086621991011798,
+            "proj_ast": 4.9848895511915625,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Yves Missi",
+            "team": "NOP",
+            "proj_pts": 5.089065329952125,
+            "proj_reb": 5.697016629933214,
+            "proj_ast": 1.0173243982023596,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Zion Williamson",
+            "team": "NOP",
+            "proj_pts": 20.256475725103556,
+            "proj_reb": 5.1883544308320335,
+            "proj_ast": 2.1363812362249552,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          }
+        ],
+        "factors": {
+          "teamA": {
+            "efg": 0.5427073718696395,
+            "tov": 0.11476880066085389,
+            "orb": 0.23069259181487606,
+            "ftr": 0.27086597908029403,
+            "sos": 3.047519908876628,
+            "rest": 289,
+            "is_b2b": 0,
+            "ml_influence": {
+              "roll_efg_pct_10": 0.001255100374840481,
+              "roll_tov_pct_10": 0.026502990627091664,
+              "roll_orb_pct_10": -0.006455425959908041,
+              "roll_ft_rate_10": -0.00291178956739401,
+              "p_tov": -0.0028003237543686053
+            }
+          },
+          "teamB": {
+            "efg": 0.5433758776892872,
+            "tov": 0.12901185455829864,
+            "orb": 0.3013053082330207,
+            "ftr": 0.3385713458548311,
+            "sos": -4.924666327714091,
+            "rest": 288,
+            "is_b2b": 0
+          }
+        },
+        "margins": {
+          "1-5": 0.15185534682130913,
+          "6-10": 0.06410504461167038,
+          "11+": 0.09621206031770979
+        },
+        "formA": [
+          {
+            "date": "2026-02-24",
+            "opponent": "OKC",
+            "result": "L",
+            "score": "107-116",
+            "quarters": [
+              26,
+              26,
+              26,
+              26
+            ],
+            "halves": [
+              52,
+              52
+            ]
+          },
+          {
+            "date": "2026-02-25",
+            "opponent": "SAS",
+            "result": "L",
+            "score": "107-110",
+            "quarters": [
+              26,
+              26,
+              26,
+              26
+            ],
+            "halves": [
+              52,
+              52
+            ]
+          },
+          {
+            "date": "2026-02-28",
+            "opponent": "WAS",
+            "result": "W",
+            "score": "134-125",
+            "quarters": [
+              33,
+              33,
+              33,
+              33
+            ],
+            "halves": [
+              66,
+              66
+            ]
+          },
+          {
+            "date": "2026-03-03",
+            "opponent": "NYK",
+            "result": "L",
+            "score": "95-111",
+            "quarters": [
+              23,
+              23,
+              23,
+              23
+            ],
+            "halves": [
+              46,
+              46
+            ]
+          },
+          {
+            "date": "2026-03-05",
+            "opponent": "MIN",
+            "result": "L",
+            "score": "107-115",
+            "quarters": [
+              26,
+              26,
+              26,
+              26
+            ],
+            "halves": [
+              52,
+              52
+            ]
+          },
+          {
+            "date": "2026-03-08",
+            "opponent": "DAL",
+            "result": "W",
+            "score": "122-92",
+            "quarters": [
+              30,
+              30,
+              30,
+              30
+            ],
+            "halves": [
+              60,
+              60
+            ]
+          },
+          {
+            "date": "2026-03-10",
+            "opponent": "HOU",
+            "result": "L",
+            "score": "99-113",
+            "quarters": [
+              24,
+              24,
+              24,
+              24
+            ],
+            "halves": [
+              48,
+              48
+            ]
+          },
+          {
+            "date": "2026-03-11",
+            "opponent": "NOP",
+            "result": "L",
+            "score": "111-122",
+            "quarters": [
+              27,
+              27,
+              27,
+              27
+            ],
+            "halves": [
+              54,
+              54
+            ]
+          },
+          {
+            "date": "2026-03-13",
+            "opponent": "PHX",
+            "result": "W",
+            "score": "122-115",
+            "quarters": [
+              30,
+              30,
+              30,
+              30
+            ],
+            "halves": [
+              60,
+              60
+            ]
+          },
+          {
+            "date": "2026-03-15",
+            "opponent": "DET",
+            "result": "W",
+            "score": "119-108",
+            "quarters": [
+              29,
+              29,
+              29,
+              29
+            ],
+            "halves": [
+              58,
+              58
+            ]
+          }
+        ],
+        "formB": [
+          {
+            "date": "2026-02-26",
+            "opponent": "UTA",
+            "result": "W",
+            "score": "129-118",
+            "quarters": [
+              32,
+              32,
+              32,
+              32
+            ],
+            "halves": [
+              64,
+              64
+            ]
+          },
+          {
+            "date": "2026-02-28",
+            "opponent": "UTA",
+            "result": "W",
+            "score": "115-105",
+            "quarters": [
+              28,
+              28,
+              28,
+              28
+            ],
+            "halves": [
+              56,
+              56
+            ]
+          },
+          {
+            "date": "2026-03-01",
+            "opponent": "LAC",
+            "result": "L",
+            "score": "117-137",
+            "quarters": [
+              29,
+              29,
+              29,
+              29
+            ],
+            "halves": [
+              58,
+              58
+            ]
+          },
+          {
+            "date": "2026-03-03",
+            "opponent": "LAL",
+            "result": "L",
+            "score": "101-110",
+            "quarters": [
+              25,
+              25,
+              25,
+              25
+            ],
+            "halves": [
+              50,
+              50
+            ]
+          },
+          {
+            "date": "2026-03-05",
+            "opponent": "SAC",
+            "result": "W",
+            "score": "133-123",
+            "quarters": [
+              33,
+              33,
+              33,
+              33
+            ],
+            "halves": [
+              66,
+              66
+            ]
+          },
+          {
+            "date": "2026-03-06",
+            "opponent": "PHX",
+            "result": "L",
+            "score": "116-118",
+            "quarters": [
+              29,
+              29,
+              29,
+              29
+            ],
+            "halves": [
+              58,
+              58
+            ]
+          },
+          {
+            "date": "2026-03-08",
+            "opponent": "WAS",
+            "result": "W",
+            "score": "138-118",
+            "quarters": [
+              34,
+              34,
+              34,
+              34
+            ],
+            "halves": [
+              68,
+              68
+            ]
+          },
+          {
+            "date": "2026-03-11",
+            "opponent": "TOR",
+            "result": "W",
+            "score": "122-111",
+            "quarters": [
+              30,
+              30,
+              30,
+              30
+            ],
+            "halves": [
+              60,
+              60
+            ]
+          },
+          {
+            "date": "2026-03-13",
+            "opponent": "HOU",
+            "result": "L",
+            "score": "105-107",
+            "quarters": [
+              26,
+              26,
+              26,
+              26
+            ],
+            "halves": [
+              52,
+              52
+            ]
+          },
+          {
+            "date": "2026-03-16",
+            "opponent": "DAL",
+            "result": "W",
+            "score": "129-111",
+            "quarters": [
+              32,
+              32,
+              32,
+              32
+            ],
+            "halves": [
+              64,
+              64
+            ]
+          }
+        ],
+        "shap_explanation": {
+          "adj_ortg_10": -0.001373306976206834,
+          "adj_drtg_10": 0.008358013255183892,
+          "adj_pace_10": 0.011182332902244383,
+          "net_rating": -0.007352074973150309,
+          "roll_efg_pct_10": 0.001255100374840481,
+          "roll_tov_pct_10": 0.026502990627091664,
+          "roll_orb_pct_10": -0.006455425959908041,
+          "roll_ft_rate_10": -0.00291178956739401,
+          "sos_10": 0.002395651621700807,
+          "is_b2b": 4.1103928716665904e-05,
+          "p_pts": 0.0050528568942549154,
+          "p_reb": 0.010573315060668165,
+          "p_ast": -0.0013343865323560066,
+          "p_stl": 0.006621250063745805,
+          "p_blk": 0.007747592117526097,
+          "p_tov": -0.0028003237543686053,
+          "p_pf": -0.013311266086533208,
+          "p_pm": -0.0023248196052830395,
+          "p_usage": 0.016017123225717852,
+          "p_eff": 0.006371154692758409,
+          "opp_adj_ortg_10": -0.04187959389553114,
+          "opp_adj_drtg_10": -0.03136219778280207,
+          "opp_sos_10": -0.015685477510348704,
+          "opp_is_b2b": -0.0009874575176291955
+        },
+        "match_id": "odds_73720100",
+        "time": "TBD"
+      },
+      "ml_prob_A": 0.4982802648028516,
+      "mc_win_A": 0.4274,
+      "shap_explanation": {
+        "adj_ortg_10": -0.001373306976206834,
+        "adj_drtg_10": 0.008358013255183892,
+        "adj_pace_10": 0.011182332902244383,
+        "net_rating": -0.007352074973150309,
+        "roll_efg_pct_10": 0.001255100374840481,
+        "roll_tov_pct_10": 0.026502990627091664,
+        "roll_orb_pct_10": -0.006455425959908041,
+        "roll_ft_rate_10": -0.00291178956739401,
+        "sos_10": 0.002395651621700807,
+        "is_b2b": 4.1103928716665904e-05,
+        "p_pts": 0.0050528568942549154,
+        "p_reb": 0.010573315060668165,
+        "p_ast": -0.0013343865323560066,
+        "p_stl": 0.006621250063745805,
+        "p_blk": 0.007747592117526097,
+        "p_tov": -0.0028003237543686053,
+        "p_pf": -0.013311266086533208,
+        "p_pm": -0.0023248196052830395,
+        "p_usage": 0.016017123225717852,
+        "p_eff": 0.006371154692758409,
+        "opp_adj_ortg_10": -0.04187959389553114,
+        "opp_adj_drtg_10": -0.03136219778280207,
+        "opp_sos_10": -0.015685477510348704,
+        "opp_is_b2b": -0.0009874575176291955
+      },
+      "is_b2b_home": 0,
+      "is_b2b_away": 0,
+      "rest_home": 289,
+      "rest_away": 288
+    },
+    {
+      "matchId": "odds_73720102",
+      "matchTime": 1798506000,
+      "gameStatus": "01:00 AM ET",
+      "homeTeam": "BOS",
+      "awayTeam": "CLE",
+      "homeName": "Boston Celtics",
+      "awayName": "Cleveland Cavaliers",
+      "is_odds_fallback": true,
+      "prediction": {
+        "main": {
+          "ptsA": 117.74303589515664,
+          "ptsB": 112.44403939651332,
+          "total": 230.18707529166994,
+          "spread": -5.298996498643319,
+          "win_prob_A": 58.782560198156766,
+          "ml_prob_A": 0.5531308426410158,
+          "mc_win_A": 0.5586,
+          "base_win_prob_A": 0.665133935536866,
+          "market_prob_A": null,
+          "market": {
+            "ml": {
+              "home": null,
+              "away": null
+            },
+            "spread": {
+              "hdp": null,
+              "home": null,
+              "away": null
+            },
+            "total": {
+              "hdp": null,
+              "over": null,
+              "under": null
+            }
+          }
+        },
+        "advanced": {
+          "blowout_risk": 0.11853559847642359,
+          "recommended_bet": 0.0,
+          "market_edge": null,
+          "latent_strength_A": 7.091850752870968,
+          "latent_strength_B": 5.505910660887272,
+          "form_state_A": 1,
+          "form_state_B": 1,
+          "entropy_A": 3.321928094887362
+        },
+        "halves": {
+          "h1_ptsA": 57.78202381226158,
+          "h1_ptsB": 56.4115138335734,
+          "h2_ptsA": 57.78202381226158,
+          "h2_ptsB": 56.4115138335734
+        },
+        "quarters": [
+          {
+            "q": 1,
+            "ptsA": 28.89101190613079,
+            "ptsB": 28.2057569167867
+          },
+          {
+            "q": 2,
+            "ptsA": 28.89101190613079,
+            "ptsB": 28.2057569167867
+          },
+          {
+            "q": 3,
+            "ptsA": 28.89101190613079,
+            "ptsB": 28.2057569167867
+          },
+          {
+            "q": 4,
+            "ptsA": 28.89101190613079,
+            "ptsB": 28.2057569167867
+          }
+        ],
+        "players": [
+          {
+            "player": "Amari Williams",
+            "team": "BOS",
+            "proj_pts": 1.5168972145015183,
+            "proj_reb": 2.0282485526268905,
+            "proj_ast": 0.5070621381567226,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Anfernee Simons",
+            "team": "BOS",
+            "proj_pts": 17.09037528338377,
+            "proj_reb": 2.7381355460463026,
+            "proj_ast": 1.8254236973642015,
+            "status": "Out",
+            "injury": "Wrist",
+            "market_line": null
+          },
+          {
+            "player": "Baylor Scheierman",
+            "team": "BOS",
+            "proj_pts": 9.10138328700911,
+            "proj_reb": 5.679095947355293,
+            "proj_ast": 2.8395479736776466,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Chris Boucher",
+            "team": "BOS",
+            "proj_pts": 2.3596178892245843,
+            "proj_reb": 2.0282485526268905,
+            "proj_ast": 0.33804142543781507,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Dalano Banton",
+            "team": "BOS",
+            "proj_pts": 2.0225296193353577,
+            "proj_reb": 0.20282485526268906,
+            "proj_ast": 0.8112994210507563,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Derrick White",
+            "team": "BOS",
+            "proj_pts": 19.82079026948651,
+            "proj_reb": 4.4621468157791595,
+            "proj_ast": 5.679095947355293,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Hugo Gonz\u00e1lez",
+            "team": "BOS",
+            "proj_pts": 5.561956453172233,
+            "proj_reb": 4.259321960516471,
+            "proj_ast": 0.7098869934194116,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Jaylen Brown",
+            "team": "BOS",
+            "proj_pts": 24.674861355891363,
+            "proj_reb": 7.301694789456806,
+            "proj_ast": 6.591807796037394,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Jayson Tatum",
+            "team": "BOS",
+            "proj_pts": 20.22529619335358,
+            "proj_reb": 8.31581906577025,
+            "proj_ast": 4.4621468157791595,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "John Tonje",
+            "team": "BOS",
+            "proj_pts": 0.6741765397784525,
+            "proj_reb": 0.6760828508756301,
+            "proj_ast": 0.33804142543781507,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Jordan Walsh",
+            "team": "BOS",
+            "proj_pts": 3.7416797957704118,
+            "proj_reb": 2.940960401308991,
+            "proj_ast": 0.20282485526268906,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Josh Minott",
+            "team": "BOS",
+            "proj_pts": 2.4270355432024293,
+            "proj_reb": 1.1155367039447899,
+            "proj_ast": 0.20282485526268906,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Luka Garza",
+            "team": "BOS",
+            "proj_pts": 6.573221262839913,
+            "proj_reb": 2.940960401308991,
+            "proj_ast": 0.9127118486821008,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Max Shulga",
+            "team": "BOS",
+            "proj_pts": 0.0,
+            "proj_reb": 0.0,
+            "proj_ast": 0.0,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Neemias Queta",
+            "team": "BOS",
+            "proj_pts": 10.618280501510627,
+            "proj_reb": 7.910169355244872,
+            "proj_ast": 1.521186414470168,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Nikola Vu\u010devi\u0107",
+            "team": "BOS",
+            "proj_pts": 10.416027539577092,
+            "proj_reb": 6.896045078931428,
+            "proj_ast": 1.8254236973642015,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Payton Pritchard",
+            "team": "BOS",
+            "proj_pts": 12.43855715891245,
+            "proj_reb": 3.448022539465714,
+            "proj_ast": 5.070621381567227,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Ron Harper Jr.",
+            "team": "BOS",
+            "proj_pts": 4.955197567371627,
+            "proj_reb": 1.2169491315761343,
+            "proj_ast": 0.6084745657880671,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Sam Hauser",
+            "team": "BOS",
+            "proj_pts": 9.303636248942645,
+            "proj_reb": 4.867796526304537,
+            "proj_ast": 1.4197739868388233,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Xavier Tillman",
+            "team": "BOS",
+            "proj_pts": 1.6180236954682863,
+            "proj_reb": 1.4197739868388233,
+            "proj_ast": 0.30423728289403357,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Chris Livingston",
+            "team": "CLE",
+            "proj_pts": 2.8930391510046762,
+            "proj_reb": 1.0141242763134453,
+            "proj_ast": 0.33804142543781507,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Craig Porter Jr.",
+            "team": "CLE",
+            "proj_pts": 2.8930391510046762,
+            "proj_reb": 2.940960401308991,
+            "proj_ast": 3.650847394728403,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Darius Brown",
+            "team": "CLE",
+            "proj_pts": 0.0,
+            "proj_reb": 1.0141242763134453,
+            "proj_ast": 0.0,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Darius Garland",
+            "team": "CLE",
+            "proj_pts": 18.32258128969628,
+            "proj_reb": 1.8254236973642015,
+            "proj_ast": 6.794632651300083,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "De'Andre Hunter",
+            "team": "CLE",
+            "proj_pts": 11.37928732728506,
+            "proj_reb": 3.549434967097058,
+            "proj_ast": 2.1296609802582354,
+            "status": "Out For Season",
+            "injury": "Eye",
+            "market_line": null
+          },
+          {
+            "player": "Dean Wade",
+            "team": "CLE",
+            "proj_pts": 6.075382217109819,
+            "proj_reb": 4.4621468157791595,
+            "proj_ast": 1.3183615592074789,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Dennis Schr\u00f6der",
+            "team": "CLE",
+            "proj_pts": 8.679117453014028,
+            "proj_reb": 2.0282485526268905,
+            "proj_ast": 4.766384098673193,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Donovan Mitchell",
+            "team": "CLE",
+            "proj_pts": 22.46927073946965,
+            "proj_reb": 4.4621468157791595,
+            "proj_ast": 5.679095947355293,
+            "status": "Questionable",
+            "injury": "Eye",
+            "market_line": null
+          },
+          {
+            "player": "Evan Mobley",
+            "team": "CLE",
+            "proj_pts": 19.383362311731332,
+            "proj_reb": 10.039830335503108,
+            "proj_ast": 2.2310734078895798,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "James Harden",
+            "team": "CLE",
+            "proj_pts": 19.961970141932262,
+            "proj_reb": 5.2734462368299155,
+            "proj_ast": 7.200282361825461,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Jarrett Allen",
+            "team": "CLE",
+            "proj_pts": 18.70831984316357,
+            "proj_reb": 9.938417907871765,
+            "proj_ast": 1.4197739868388233,
+            "status": "Out",
+            "injury": "Knee",
+            "market_line": null
+          },
+          {
+            "player": "Jaylon Tyson",
+            "team": "CLE",
+            "proj_pts": 10.125637028516365,
+            "proj_reb": 3.752259822359748,
+            "proj_ast": 2.1296609802582354,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Keon Ellis",
+            "team": "CLE",
+            "proj_pts": 9.06485600648132,
+            "proj_reb": 3.1437852565716806,
+            "proj_ast": 1.4197739868388233,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Larry Nance Jr.",
+            "team": "CLE",
+            "proj_pts": 2.700169874271031,
+            "proj_reb": 2.4338982631522685,
+            "proj_ast": 0.6084745657880671,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Lonzo Ball",
+            "team": "CLE",
+            "proj_pts": 2.8930391510046762,
+            "proj_reb": 3.549434967097058,
+            "proj_ast": 2.2310734078895798,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Luke Travers",
+            "team": "CLE",
+            "proj_pts": 2.700169874271031,
+            "proj_reb": 2.4338982631522685,
+            "proj_ast": 0.9127118486821008,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Max Strus",
+            "team": "CLE",
+            "proj_pts": 14.46519575502338,
+            "proj_reb": 7.098869934194116,
+            "proj_ast": 2.5353106907836134,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Nae'Qwan Tomlin",
+            "team": "CLE",
+            "proj_pts": 2.9894737893714987,
+            "proj_reb": 1.6225988421015125,
+            "proj_ast": 0.20282485526268906,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Riley Minix",
+            "team": "CLE",
+            "proj_pts": 2.507300597537386,
+            "proj_reb": 1.0141242763134453,
+            "proj_ast": 0.6084745657880671,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Sam Merrill",
+            "team": "CLE",
+            "proj_pts": 11.08998341218459,
+            "proj_reb": 2.940960401308991,
+            "proj_ast": 2.3324858355209237,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Thomas Bryant",
+            "team": "CLE",
+            "proj_pts": 8.293378899546738,
+            "proj_reb": 3.549434967097058,
+            "proj_ast": 0.30423728289403357,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Tristan Enaruna",
+            "team": "CLE",
+            "proj_pts": 2.089417164614488,
+            "proj_reb": 1.521186414470168,
+            "proj_ast": 0.5070621381567226,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Tyrese Proctor",
+            "team": "CLE",
+            "proj_pts": 4.7252972799743045,
+            "proj_reb": 0.4056497105253781,
+            "proj_ast": 1.724011269732857,
+            "status": "Out",
+            "injury": "Quadriceps",
+            "market_line": null
+          }
+        ],
+        "factors": {
+          "teamA": {
+            "efg": 0.5555151899161151,
+            "tov": 0.1159373669197821,
+            "orb": 0.2848773247368937,
+            "ftr": 0.23009417581054165,
+            "sos": -1.1461543075564808,
+            "rest": 288,
+            "is_b2b": 0,
+            "ml_influence": {
+              "roll_efg_pct_10": 0.004922484808212459,
+              "roll_tov_pct_10": 0.01066646712499761,
+              "roll_orb_pct_10": 0.005025268620615151,
+              "roll_ft_rate_10": 0.0023039918713485008,
+              "p_tov": -0.004112939559029201
+            }
+          },
+          "teamB": {
+            "efg": 0.569235178964745,
+            "tov": 0.11077883653280803,
+            "orb": 0.2456939360510789,
+            "ftr": 0.30392581494003346,
+            "sos": -1.5848900060583127,
+            "rest": 287,
+            "is_b2b": 0
+          }
+        },
+        "margins": {
+          "1-5": 0.20795195443106917,
+          "6-10": 0.08862087313021641,
+          "11+": 0.13997011742268198
+        },
+        "formA": [
+          {
+            "date": "2026-02-27",
+            "opponent": "BKN",
+            "result": "W",
+            "score": "148-111",
+            "quarters": [
+              37,
+              37,
+              37,
+              37
+            ],
+            "halves": [
+              74,
+              74
+            ]
+          },
+          {
+            "date": "2026-03-01",
+            "opponent": "PHI",
+            "result": "W",
+            "score": "114-98",
+            "quarters": [
+              28,
+              28,
+              28,
+              28
+            ],
+            "halves": [
+              56,
+              56
+            ]
+          },
+          {
+            "date": "2026-03-02",
+            "opponent": "MIL",
+            "result": "W",
+            "score": "108-81",
+            "quarters": [
+              27,
+              27,
+              27,
+              27
+            ],
+            "halves": [
+              54,
+              54
+            ]
+          },
+          {
+            "date": "2026-03-04",
+            "opponent": "CHA",
+            "result": "L",
+            "score": "89-118",
+            "quarters": [
+              22,
+              22,
+              22,
+              22
+            ],
+            "halves": [
+              44,
+              44
+            ]
+          },
+          {
+            "date": "2026-03-06",
+            "opponent": "DAL",
+            "result": "W",
+            "score": "120-100",
+            "quarters": [
+              30,
+              30,
+              30,
+              30
+            ],
+            "halves": [
+              60,
+              60
+            ]
+          },
+          {
+            "date": "2026-03-08",
+            "opponent": "CLE",
+            "result": "W",
+            "score": "109-98",
+            "quarters": [
+              27,
+              27,
+              27,
+              27
+            ],
+            "halves": [
+              54,
+              54
+            ]
+          },
+          {
+            "date": "2026-03-10",
+            "opponent": "SAS",
+            "result": "L",
+            "score": "116-125",
+            "quarters": [
+              29,
+              29,
+              29,
+              29
+            ],
+            "halves": [
+              58,
+              58
+            ]
+          },
+          {
+            "date": "2026-03-12",
+            "opponent": "OKC",
+            "result": "L",
+            "score": "102-104",
+            "quarters": [
+              25,
+              25,
+              25,
+              25
+            ],
+            "halves": [
+              50,
+              50
+            ]
+          },
+          {
+            "date": "2026-03-14",
+            "opponent": "WAS",
+            "result": "W",
+            "score": "111-100",
+            "quarters": [
+              27,
+              27,
+              27,
+              27
+            ],
+            "halves": [
+              54,
+              54
+            ]
+          },
+          {
+            "date": "2026-03-16",
+            "opponent": "PHX",
+            "result": "W",
+            "score": "120-112",
+            "quarters": [
+              30,
+              30,
+              30,
+              30
+            ],
+            "halves": [
+              60,
+              60
+            ]
+          }
+        ],
+        "formB": [
+          {
+            "date": "2026-02-25",
+            "opponent": "MIL",
+            "result": "L",
+            "score": "116-118",
+            "quarters": [
+              29,
+              29,
+              29,
+              29
+            ],
+            "halves": [
+              58,
+              58
+            ]
+          },
+          {
+            "date": "2026-02-27",
+            "opponent": "DET",
+            "result": "L",
+            "score": "119-122",
+            "quarters": [
+              29,
+              29,
+              29,
+              29
+            ],
+            "halves": [
+              58,
+              58
+            ]
+          },
+          {
+            "date": "2026-03-01",
+            "opponent": "BKN",
+            "result": "W",
+            "score": "106-102",
+            "quarters": [
+              26,
+              26,
+              26,
+              26
+            ],
+            "halves": [
+              52,
+              52
+            ]
+          },
+          {
+            "date": "2026-03-03",
+            "opponent": "DET",
+            "result": "W",
+            "score": "113-109",
+            "quarters": [
+              28,
+              28,
+              28,
+              28
+            ],
+            "halves": [
+              56,
+              56
+            ]
+          },
+          {
+            "date": "2026-03-08",
+            "opponent": "BOS",
+            "result": "L",
+            "score": "98-109",
+            "quarters": [
+              24,
+              24,
+              24,
+              24
+            ],
+            "halves": [
+              48,
+              48
+            ]
+          },
+          {
+            "date": "2026-03-09",
+            "opponent": "PHI",
+            "result": "W",
+            "score": "115-101",
+            "quarters": [
+              28,
+              28,
+              28,
+              28
+            ],
+            "halves": [
+              56,
+              56
+            ]
+          },
+          {
+            "date": "2026-03-11",
+            "opponent": "ORL",
+            "result": "L",
+            "score": "122-128",
+            "quarters": [
+              30,
+              30,
+              30,
+              30
+            ],
+            "halves": [
+              60,
+              60
+            ]
+          },
+          {
+            "date": "2026-03-13",
+            "opponent": "DAL",
+            "result": "W",
+            "score": "138-105",
+            "quarters": [
+              34,
+              34,
+              34,
+              34
+            ],
+            "halves": [
+              68,
+              68
+            ]
+          },
+          {
+            "date": "2026-03-15",
+            "opponent": "DAL",
+            "result": "L",
+            "score": "120-130",
+            "quarters": [
+              30,
+              30,
+              30,
+              30
+            ],
+            "halves": [
+              60,
+              60
+            ]
+          },
+          {
+            "date": "2026-03-17",
+            "opponent": "MIL",
+            "result": "W",
+            "score": "123-116",
+            "quarters": [
+              30,
+              30,
+              30,
+              30
+            ],
+            "halves": [
+              60,
+              60
+            ]
+          }
+        ],
+        "shap_explanation": {
+          "adj_ortg_10": 0.027557337789373124,
+          "adj_drtg_10": 0.022537780677975548,
+          "adj_pace_10": 0.00623454429719601,
+          "net_rating": -0.010385158551933386,
+          "roll_efg_pct_10": 0.004922484808212459,
+          "roll_tov_pct_10": 0.01066646712499761,
+          "roll_orb_pct_10": 0.005025268620615151,
+          "roll_ft_rate_10": 0.0023039918713485008,
+          "sos_10": -0.003581383013947601,
+          "is_b2b": 0.0004360233769779143,
+          "p_pts": 0.011506494067401007,
+          "p_reb": -0.008640460792075401,
+          "p_ast": -0.005522179247556594,
+          "p_stl": 0.0031727613067579342,
+          "p_blk": 0.0021414563471609683,
+          "p_tov": -0.004112939559029201,
+          "p_pf": -0.015262978769842022,
+          "p_pm": -0.00636669869040361,
+          "p_usage": 0.025655981724622592,
+          "p_eff": 0.007820538972560414,
+          "opp_adj_ortg_10": -0.08167685969894813,
+          "opp_adj_drtg_10": 0.03364489966096876,
+          "opp_sos_10": 0.002711263840668039,
+          "opp_is_b2b": -0.0015976900199106581
+        },
+        "match_id": "odds_73720102",
+        "time": "TBD"
+      },
+      "ml_prob_A": 0.5531308426410158,
+      "mc_win_A": 0.5586,
+      "shap_explanation": {
+        "adj_ortg_10": 0.027557337789373124,
+        "adj_drtg_10": 0.022537780677975548,
+        "adj_pace_10": 0.00623454429719601,
+        "net_rating": -0.010385158551933386,
+        "roll_efg_pct_10": 0.004922484808212459,
+        "roll_tov_pct_10": 0.01066646712499761,
+        "roll_orb_pct_10": 0.005025268620615151,
+        "roll_ft_rate_10": 0.0023039918713485008,
+        "sos_10": -0.003581383013947601,
+        "is_b2b": 0.0004360233769779143,
+        "p_pts": 0.011506494067401007,
+        "p_reb": -0.008640460792075401,
+        "p_ast": -0.005522179247556594,
+        "p_stl": 0.0031727613067579342,
+        "p_blk": 0.0021414563471609683,
+        "p_tov": -0.004112939559029201,
+        "p_pf": -0.015262978769842022,
+        "p_pm": -0.00636669869040361,
+        "p_usage": 0.025655981724622592,
+        "p_eff": 0.007820538972560414,
+        "opp_adj_ortg_10": -0.08167685969894813,
+        "opp_adj_drtg_10": 0.03364489966096876,
+        "opp_sos_10": 0.002711263840668039,
+        "opp_is_b2b": -0.0015976900199106581
+      },
+      "is_b2b_home": 0,
+      "is_b2b_away": 0,
+      "rest_home": 288,
+      "rest_away": 287
+    },
+    {
+      "matchId": "odds_73720104",
+      "matchTime": 1798509600,
+      "gameStatus": "02:00 AM ET",
+      "homeTeam": "PHX",
+      "awayTeam": "GSW",
+      "homeName": "Phoenix Suns",
+      "awayName": "Golden State Warriors",
+      "is_odds_fallback": true,
+      "prediction": {
+        "main": {
+          "ptsA": 118.8956434166386,
+          "ptsB": 114.65614354852212,
+          "total": 233.55178696516072,
+          "spread": -4.239499868116482,
+          "win_prob_A": 61.884212679460425,
+          "ml_prob_A": 0.6320726976493883,
+          "mc_win_A": 0.5624,
+          "base_win_prob_A": 0.6344192598997004,
+          "market_prob_A": null,
+          "market": {
+            "ml": {
+              "home": null,
+              "away": null
+            },
+            "spread": {
+              "hdp": null,
+              "home": null,
+              "away": null
+            },
+            "total": {
+              "hdp": null,
+              "over": null,
+              "under": null
+            }
+          }
+        },
+        "advanced": {
+          "blowout_risk": 0.11853559847642359,
+          "recommended_bet": 0.0,
+          "market_edge": null,
+          "latent_strength_A": -1.164924748401413,
+          "latent_strength_B": -2.8732842108687136,
+          "form_state_A": 2,
+          "form_state_B": 0,
+          "entropy_A": 3.321928094887362
+        },
+        "halves": {
+          "h1_ptsA": 58.712245152763266,
+          "h1_ptsB": 57.1636483298171,
+          "h2_ptsA": 58.712245152763266,
+          "h2_ptsB": 57.1636483298171
+        },
+        "quarters": [
+          {
+            "q": 1,
+            "ptsA": 29.356122576381633,
+            "ptsB": 28.58182416490855
+          },
+          {
+            "q": 2,
+            "ptsA": 29.356122576381633,
+            "ptsB": 28.58182416490855
+          },
+          {
+            "q": 3,
+            "ptsA": 29.356122576381633,
+            "ptsB": 28.58182416490855
+          },
+          {
+            "q": 4,
+            "ptsA": 29.356122576381633,
+            "ptsB": 28.58182416490855
+          }
+        ],
+        "players": [
+          {
+            "player": "Amir Coffey",
+            "team": "PHX",
+            "proj_pts": 3.8880238604211494,
+            "proj_reb": 1.8199294625214215,
+            "proj_ast": 0.8088575388984096,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Collin Gillespie",
+            "team": "PHX",
+            "proj_pts": 11.254805911745434,
+            "proj_reb": 4.752038041028156,
+            "proj_ast": 5.156466810477361,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Devin Booker",
+            "team": "PHX",
+            "proj_pts": 29.26249537053813,
+            "proj_reb": 4.246502079216651,
+            "proj_ast": 4.347609271578951,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Dillon Brooks",
+            "team": "PHX",
+            "proj_pts": 23.4304595799064,
+            "proj_reb": 4.246502079216651,
+            "proj_ast": 2.022143847246024,
+            "status": "Out",
+            "injury": "Hand",
+            "market_line": null
+          },
+          {
+            "player": "Grayson Allen",
+            "team": "PHX",
+            "proj_pts": 18.519271545690216,
+            "proj_reb": 2.9321085785067345,
+            "proj_ast": 4.650930848665855,
+            "status": "Questionable",
+            "injury": "Knee",
+            "market_line": null
+          },
+          {
+            "player": "Haywood Highsmith",
+            "team": "PHX",
+            "proj_pts": 5.627402955872717,
+            "proj_reb": 2.1906558345165257,
+            "proj_ast": 1.179583910893514,
+            "status": "Questionable",
+            "injury": "Knee",
+            "market_line": null
+          },
+          {
+            "player": "Isaiah Livers",
+            "team": "PHX",
+            "proj_pts": 0.9208477564155355,
+            "proj_reb": 1.2132863083476142,
+            "proj_ast": 0.6066431541738071,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Jalen Green",
+            "team": "PHX",
+            "proj_pts": 21.99802973659335,
+            "proj_reb": 3.943180502129746,
+            "proj_ast": 2.9321085785067345,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Jamaree Bouyea",
+            "team": "PHX",
+            "proj_pts": 3.8880238604211494,
+            "proj_reb": 1.6177150777968192,
+            "proj_ast": 2.022143847246024,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Jordan Goodwin",
+            "team": "PHX",
+            "proj_pts": 8.492262642498828,
+            "proj_reb": 4.246502079216651,
+            "proj_ast": 1.8199294625214215,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Khaman Maluach",
+            "team": "PHX",
+            "proj_pts": 4.092656695180158,
+            "proj_reb": 3.5387517326805416,
+            "proj_ast": 0.2022143847246024,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Koby Brea",
+            "team": "PHX",
+            "proj_pts": 3.2741253561441264,
+            "proj_reb": 0.4044287694492048,
+            "proj_ast": 0.6066431541738071,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Mark Williams",
+            "team": "PHX",
+            "proj_pts": 8.492262642498828,
+            "proj_reb": 7.987468196621794,
+            "proj_ast": 0.505535961811506,
+            "status": "Out",
+            "injury": "Foot",
+            "market_line": null
+          },
+          {
+            "player": "Nick Richards",
+            "team": "PHX",
+            "proj_pts": 1.5347462606925593,
+            "proj_reb": 2.3254654243329274,
+            "proj_ast": 0.30332157708690355,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Nigel Hayes-Davis",
+            "team": "PHX",
+            "proj_pts": 0.8185313390360316,
+            "proj_reb": 1.1121791159853132,
+            "proj_ast": 0.1011071923623012,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Oso Ighodaro",
+            "team": "PHX",
+            "proj_pts": 8.799211894637338,
+            "proj_reb": 6.673074695911878,
+            "proj_ast": 3.4376445403182405,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Rasheer Fleming",
+            "team": "PHX",
+            "proj_pts": 6.9575163818062675,
+            "proj_reb": 4.044287694492048,
+            "proj_ast": 0.30332157708690355,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Royce O'Neale",
+            "team": "PHX",
+            "proj_pts": 9.515426816293868,
+            "proj_reb": 4.549823656303554,
+            "proj_ast": 2.628787001419831,
+            "status": "Questionable",
+            "injury": "Knee",
+            "market_line": null
+          },
+          {
+            "player": "Ryan Dunn",
+            "team": "PHX",
+            "proj_pts": 4.911188034216189,
+            "proj_reb": 3.639858925042843,
+            "proj_ast": 0.9099647312607108,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Al Horford",
+            "team": "GSW",
+            "proj_pts": 10.477050016401153,
+            "proj_reb": 5.257574002839662,
+            "proj_ast": 3.4376445403182405,
+            "status": "Out",
+            "injury": "Calf",
+            "market_line": null
+          },
+          {
+            "player": "Brandin Podziemski",
+            "team": "GSW",
+            "proj_pts": 17.561531456062884,
+            "proj_reb": 6.673074695911878,
+            "proj_ast": 4.448716463941253,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Buddy Hield",
+            "team": "GSW",
+            "proj_pts": 10.477050016401153,
+            "proj_reb": 2.4265726166952284,
+            "proj_ast": 1.8199294625214215,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "De'Anthony Melton",
+            "team": "GSW",
+            "proj_pts": 18.35978288588392,
+            "proj_reb": 3.943180502129746,
+            "proj_ast": 3.0332157708690355,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Draymond Green",
+            "team": "GSW",
+            "proj_pts": 8.780765728031442,
+            "proj_reb": 5.560895579926566,
+            "proj_ast": 6.470860311187277,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Gary Payton II",
+            "team": "GSW",
+            "proj_pts": 12.772022877136642,
+            "proj_reb": 5.156466810477361,
+            "proj_ast": 2.022143847246024,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Gui Santos",
+            "team": "GSW",
+            "proj_pts": 15.865247167693173,
+            "proj_reb": 6.167538734100372,
+            "proj_ast": 4.448716463941253,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Jimmy Butler III",
+            "team": "GSW",
+            "proj_pts": 20.954100032802305,
+            "proj_reb": 5.459788387564265,
+            "proj_ast": 4.853145233390457,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Jonathan Kuminga",
+            "team": "GSW",
+            "proj_pts": 8.082295726938032,
+            "proj_reb": 4.650930848665855,
+            "proj_ast": 1.9210366548837225,
+            "status": "Out",
+            "injury": "Knee",
+            "market_line": null
+          },
+          {
+            "player": "Kristaps Porzi\u0146\u0123is",
+            "team": "GSW",
+            "proj_pts": 15.466121452782653,
+            "proj_reb": 3.5387517326805416,
+            "proj_ast": 2.1232510396083253,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "LJ Cryer",
+            "team": "GSW",
+            "proj_pts": 6.984700010934101,
+            "proj_reb": 1.6851198727050198,
+            "proj_ast": 0.5617066242350066,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Malevy Leons",
+            "team": "GSW",
+            "proj_pts": 3.3925685767394205,
+            "proj_reb": 2.4265726166952284,
+            "proj_ast": 0.8088575388984096,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Moses Moody",
+            "team": "GSW",
+            "proj_pts": 15.665684310237912,
+            "proj_reb": 4.044287694492048,
+            "proj_ast": 2.52767980905753,
+            "status": "Out",
+            "injury": "Wrist",
+            "market_line": null
+          },
+          {
+            "player": "Nate Williams",
+            "team": "GSW",
+            "proj_pts": 5.862158937748264,
+            "proj_reb": 1.6429918758873943,
+            "proj_ast": 0.7583039427172589,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Omer Yurtseven",
+            "team": "GSW",
+            "proj_pts": 0.9978142872763002,
+            "proj_reb": 2.022143847246024,
+            "proj_ast": 0.505535961811506,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Pat Spencer",
+            "team": "GSW",
+            "proj_pts": 8.481421441848552,
+            "proj_reb": 2.4265726166952284,
+            "proj_ast": 4.145394886854349,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Quinten Post",
+            "team": "GSW",
+            "proj_pts": 8.880547156759071,
+            "proj_reb": 5.358681195201963,
+            "proj_ast": 1.7188222701591203,
+            "status": "Questionable",
+            "injury": "Foot",
+            "market_line": null
+          },
+          {
+            "player": "Seth Curry",
+            "team": "GSW",
+            "proj_pts": 6.735246439115026,
+            "proj_reb": 1.5166078854345177,
+            "proj_ast": 1.7693758663402708,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Stephen Curry",
+            "team": "GSW",
+            "proj_pts": 22.750165749899644,
+            "proj_reb": 2.7298941937821324,
+            "proj_ast": 5.459788387564265,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Trayce Jackson-Davis",
+            "team": "GSW",
+            "proj_pts": 2.5943171469183803,
+            "proj_reb": 1.011071923623012,
+            "proj_ast": 0.505535961811506,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Will Richard",
+            "team": "GSW",
+            "proj_pts": 6.884918582206471,
+            "proj_reb": 3.336537347955939,
+            "proj_ast": 1.5166078854345177,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          }
+        ],
+        "factors": {
+          "teamA": {
+            "efg": 0.5551261814109806,
+            "tov": 0.117369043964513,
+            "orb": 0.2864210667884307,
+            "ftr": 0.2592289720775903,
+            "sos": -3.7340221396635775,
+            "rest": 287,
+            "is_b2b": 0,
+            "ml_influence": {
+              "roll_efg_pct_10": 0.0044930414204999635,
+              "roll_tov_pct_10": 0.010697102433893803,
+              "roll_orb_pct_10": 0.004396063589899484,
+              "roll_ft_rate_10": 0.00010673554857305589,
+              "p_tov": -0.0010386391483004332
+            }
+          },
+          "teamB": {
+            "efg": 0.5309610017743458,
+            "tov": 0.12095294231821625,
+            "orb": 0.2981287556929685,
+            "ftr": 0.19842393388600962,
+            "sos": -1.1071306320688743,
+            "rest": 288,
+            "is_b2b": 0
+          }
+        },
+        "margins": {
+          "1-5": 0.1996389020761651,
+          "6-10": 0.08489353548196414,
+          "11+": 0.1324966434298035
+        },
+        "formA": [
+          {
+            "date": "2026-02-26",
+            "opponent": "LAL",
+            "result": "W",
+            "score": "113-110",
+            "quarters": [
+              28,
+              28,
+              28,
+              28
+            ],
+            "halves": [
+              56,
+              56
+            ]
+          },
+          {
+            "date": "2026-03-03",
+            "opponent": "SAC",
+            "result": "W",
+            "score": "114-103",
+            "quarters": [
+              28,
+              28,
+              28,
+              28
+            ],
+            "halves": [
+              56,
+              56
+            ]
+          },
+          {
+            "date": "2026-03-05",
+            "opponent": "CHI",
+            "result": "L",
+            "score": "103-105",
+            "quarters": [
+              25,
+              25,
+              25,
+              25
+            ],
+            "halves": [
+              50,
+              50
+            ]
+          },
+          {
+            "date": "2026-03-06",
+            "opponent": "NOP",
+            "result": "W",
+            "score": "118-116",
+            "quarters": [
+              29,
+              29,
+              29,
+              29
+            ],
+            "halves": [
+              58,
+              58
+            ]
+          },
+          {
+            "date": "2026-03-08",
+            "opponent": "CHA",
+            "result": "W",
+            "score": "111-99",
+            "quarters": [
+              27,
+              27,
+              27,
+              27
+            ],
+            "halves": [
+              54,
+              54
+            ]
+          },
+          {
+            "date": "2026-03-10",
+            "opponent": "MIL",
+            "result": "W",
+            "score": "129-114",
+            "quarters": [
+              32,
+              32,
+              32,
+              32
+            ],
+            "halves": [
+              64,
+              64
+            ]
+          },
+          {
+            "date": "2026-03-12",
+            "opponent": "IND",
+            "result": "W",
+            "score": "123-108",
+            "quarters": [
+              30,
+              30,
+              30,
+              30
+            ],
+            "halves": [
+              60,
+              60
+            ]
+          },
+          {
+            "date": "2026-03-13",
+            "opponent": "TOR",
+            "result": "L",
+            "score": "115-122",
+            "quarters": [
+              28,
+              28,
+              28,
+              28
+            ],
+            "halves": [
+              56,
+              56
+            ]
+          },
+          {
+            "date": "2026-03-16",
+            "opponent": "BOS",
+            "result": "L",
+            "score": "112-120",
+            "quarters": [
+              28,
+              28,
+              28,
+              28
+            ],
+            "halves": [
+              56,
+              56
+            ]
+          },
+          {
+            "date": "2026-03-17",
+            "opponent": "MIN",
+            "result": "L",
+            "score": "104-116",
+            "quarters": [
+              26,
+              26,
+              26,
+              26
+            ],
+            "halves": [
+              52,
+              52
+            ]
+          }
+        ],
+        "formB": [
+          {
+            "date": "2026-02-25",
+            "opponent": "MEM",
+            "result": "W",
+            "score": "133-112",
+            "quarters": [
+              33,
+              33,
+              33,
+              33
+            ],
+            "halves": [
+              66,
+              66
+            ]
+          },
+          {
+            "date": "2026-02-28",
+            "opponent": "LAL",
+            "result": "L",
+            "score": "101-129",
+            "quarters": [
+              25,
+              25,
+              25,
+              25
+            ],
+            "halves": [
+              50,
+              50
+            ]
+          },
+          {
+            "date": "2026-03-02",
+            "opponent": "LAC",
+            "result": "L",
+            "score": "101-114",
+            "quarters": [
+              25,
+              25,
+              25,
+              25
+            ],
+            "halves": [
+              50,
+              50
+            ]
+          },
+          {
+            "date": "2026-03-05",
+            "opponent": "HOU",
+            "result": "W",
+            "score": "115-113",
+            "quarters": [
+              28,
+              28,
+              28,
+              28
+            ],
+            "halves": [
+              56,
+              56
+            ]
+          },
+          {
+            "date": "2026-03-07",
+            "opponent": "OKC",
+            "result": "L",
+            "score": "97-104",
+            "quarters": [
+              24,
+              24,
+              24,
+              24
+            ],
+            "halves": [
+              48,
+              48
+            ]
+          },
+          {
+            "date": "2026-03-09",
+            "opponent": "UTA",
+            "result": "L",
+            "score": "116-119",
+            "quarters": [
+              29,
+              29,
+              29,
+              29
+            ],
+            "halves": [
+              58,
+              58
+            ]
+          },
+          {
+            "date": "2026-03-10",
+            "opponent": "CHI",
+            "result": "L",
+            "score": "124-130",
+            "quarters": [
+              31,
+              31,
+              31,
+              31
+            ],
+            "halves": [
+              62,
+              62
+            ]
+          },
+          {
+            "date": "2026-03-13",
+            "opponent": "MIN",
+            "result": "L",
+            "score": "117-127",
+            "quarters": [
+              29,
+              29,
+              29,
+              29
+            ],
+            "halves": [
+              58,
+              58
+            ]
+          },
+          {
+            "date": "2026-03-15",
+            "opponent": "NYK",
+            "result": "L",
+            "score": "107-110",
+            "quarters": [
+              26,
+              26,
+              26,
+              26
+            ],
+            "halves": [
+              52,
+              52
+            ]
+          },
+          {
+            "date": "2026-03-16",
+            "opponent": "WAS",
+            "result": "W",
+            "score": "125-117",
+            "quarters": [
+              31,
+              31,
+              31,
+              31
+            ],
+            "halves": [
+              62,
+              62
+            ]
+          }
+        ],
+        "shap_explanation": {
+          "adj_ortg_10": 0.03087614585425186,
+          "adj_drtg_10": -0.0022262064755769017,
+          "adj_pace_10": 0.009671644734772541,
+          "net_rating": 0.0027333838789520824,
+          "roll_efg_pct_10": 0.0044930414204999635,
+          "roll_tov_pct_10": 0.010697102433893803,
+          "roll_orb_pct_10": 0.004396063589899484,
+          "roll_ft_rate_10": 0.00010673554857305589,
+          "sos_10": -0.0022329481217938964,
+          "is_b2b": 0.0006668703230880623,
+          "p_pts": 0.0010746393279019628,
+          "p_reb": -0.008524429909982274,
+          "p_ast": -0.0071448470342053835,
+          "p_stl": 0.005161693027934717,
+          "p_blk": 0.004764338581179501,
+          "p_tov": -0.0010386391483004332,
+          "p_pf": -0.024487613073165163,
+          "p_pm": -0.0018906114450885525,
+          "p_usage": 0.02725431252493351,
+          "p_eff": 0.010736335348309325,
+          "opp_adj_ortg_10": -0.009342007129128901,
+          "opp_adj_drtg_10": 0.048350594727754055,
+          "opp_sos_10": 0.006184408252505449,
+          "opp_is_b2b": -0.0021472028313314693
+        },
+        "match_id": "odds_73720104",
+        "time": "TBD"
+      },
+      "ml_prob_A": 0.6320726976493883,
+      "mc_win_A": 0.5624,
+      "shap_explanation": {
+        "adj_ortg_10": 0.03087614585425186,
+        "adj_drtg_10": -0.0022262064755769017,
+        "adj_pace_10": 0.009671644734772541,
+        "net_rating": 0.0027333838789520824,
+        "roll_efg_pct_10": 0.0044930414204999635,
+        "roll_tov_pct_10": 0.010697102433893803,
+        "roll_orb_pct_10": 0.004396063589899484,
+        "roll_ft_rate_10": 0.00010673554857305589,
+        "sos_10": -0.0022329481217938964,
+        "is_b2b": 0.0006668703230880623,
+        "p_pts": 0.0010746393279019628,
+        "p_reb": -0.008524429909982274,
+        "p_ast": -0.0071448470342053835,
+        "p_stl": 0.005161693027934717,
+        "p_blk": 0.004764338581179501,
+        "p_tov": -0.0010386391483004332,
+        "p_pf": -0.024487613073165163,
+        "p_pm": -0.0018906114450885525,
+        "p_usage": 0.02725431252493351,
+        "p_eff": 0.010736335348309325,
+        "opp_adj_ortg_10": -0.009342007129128901,
+        "opp_adj_drtg_10": 0.048350594727754055,
+        "opp_sos_10": 0.006184408252505449,
+        "opp_is_b2b": -0.0021472028313314693
+      },
+      "is_b2b_home": 0,
+      "is_b2b_away": 0,
+      "rest_home": 287,
+      "rest_away": 288
+    },
+    {
+      "matchId": "odds_73720106",
+      "matchTime": 1798515000,
+      "gameStatus": "03:30 AM ET",
+      "homeTeam": "DEN",
+      "awayTeam": "MIN",
+      "homeName": "Denver Nuggets",
+      "awayName": "Minnesota Timberwolves",
+      "is_odds_fallback": true,
+      "prediction": {
+        "main": {
+          "ptsA": 121.88315692470516,
+          "ptsB": 116.60275070194552,
+          "total": 238.4859076266507,
+          "spread": -5.280406222759638,
+          "win_prob_A": 58.3764006402372,
+          "ml_prob_A": 0.549723656783711,
+          "mc_win_A": 0.5476,
+          "base_win_prob_A": 0.6646072600350549,
+          "market_prob_A": null,
+          "market": {
+            "ml": {
+              "home": null,
+              "away": null
+            },
+            "spread": {
+              "hdp": null,
+              "home": null,
+              "away": null
+            },
+            "total": {
+              "hdp": null,
+              "over": null,
+              "under": null
+            }
+          }
+        },
+        "advanced": {
+          "blowout_risk": 0.11853559847642359,
+          "recommended_bet": 0.0,
+          "market_edge": null,
+          "latent_strength_A": 5.837411202872655,
+          "latent_strength_B": -1.9556884864469732,
+          "form_state_A": 0,
+          "form_state_B": 2,
+          "entropy_A": 3.321928094887362
+        },
+        "halves": {
+          "h1_ptsA": 59.692068606102836,
+          "h1_ptsB": 58.65088520722251,
+          "h2_ptsA": 59.692068606102836,
+          "h2_ptsB": 58.65088520722251
+        },
+        "quarters": [
+          {
+            "q": 1,
+            "ptsA": 29.846034303051418,
+            "ptsB": 29.325442603611254
+          },
+          {
+            "q": 2,
+            "ptsA": 29.846034303051418,
+            "ptsB": 29.325442603611254
+          },
+          {
+            "q": 3,
+            "ptsA": 29.846034303051418,
+            "ptsB": 29.325442603611254
+          },
+          {
+            "q": 4,
+            "ptsA": 29.846034303051418,
+            "ptsB": 29.325442603611254
+          }
+        ],
+        "players": [
+          {
+            "player": "Aaron Gordon",
+            "team": "DEN",
+            "proj_pts": 13.758042005840451,
+            "proj_reb": 5.708225704800302,
+            "proj_ast": 3.7398720134898533,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Bruce Brown",
+            "team": "DEN",
+            "proj_pts": 7.0727962424391055,
+            "proj_reb": 2.9525305369656736,
+            "proj_ast": 1.6731006376138817,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Cameron Johnson",
+            "team": "DEN",
+            "proj_pts": 10.754525793297818,
+            "proj_reb": 3.838289698055376,
+            "proj_ast": 2.3620244295725388,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Christian Braun",
+            "team": "DEN",
+            "proj_pts": 13.467379146562132,
+            "proj_reb": 5.60980802023478,
+            "proj_ast": 2.854112852400151,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Curtis Jones",
+            "team": "DEN",
+            "proj_pts": 1.453314296391597,
+            "proj_reb": 0.8201473713793538,
+            "proj_ast": 0.4920884228276123,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "DaRon Holmes II",
+            "team": "DEN",
+            "proj_pts": 4.069280029896472,
+            "proj_reb": 1.3778475839173143,
+            "proj_ast": 0.29525305369656735,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "David Roddy",
+            "team": "DEN",
+            "proj_pts": 0.968876197594398,
+            "proj_reb": 1.9683536913104491,
+            "proj_ast": 0.9841768456552246,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Hunter Tyson",
+            "team": "DEN",
+            "proj_pts": 3.2941790718209534,
+            "proj_reb": 2.1651890604414943,
+            "proj_ast": 1.3778475839173143,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Jalen Pickett",
+            "team": "DEN",
+            "proj_pts": 3.100403832302074,
+            "proj_reb": 0.8857591610897021,
+            "proj_ast": 0.6889237919586572,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Jamal Murray",
+            "team": "DEN",
+            "proj_pts": 24.80323065841659,
+            "proj_reb": 4.330378120882989,
+            "proj_ast": 5.412972651103735,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Jonas Valan\u010di\u016bnas",
+            "team": "DEN",
+            "proj_pts": 5.328819086769189,
+            "proj_reb": 3.5430366443588084,
+            "proj_ast": 0.7873414765241797,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Julian Strawther",
+            "team": "DEN",
+            "proj_pts": 6.782133383160787,
+            "proj_reb": 1.4762652684828368,
+            "proj_ast": 0.6889237919586572,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "KJ Simpson",
+            "team": "DEN",
+            "proj_pts": 5.328819086769189,
+            "proj_reb": 1.9683536913104491,
+            "proj_ast": 2.4604421141380612,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Nikola Joki\u0107",
+            "team": "DEN",
+            "proj_pts": 24.900118278176027,
+            "proj_reb": 12.892716678083442,
+            "proj_ast": 11.022780671338515,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Peyton Watson",
+            "team": "DEN",
+            "proj_pts": 18.79619823333132,
+            "proj_reb": 4.330378120882989,
+            "proj_ast": 2.3620244295725388,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Spencer Jones",
+            "team": "DEN",
+            "proj_pts": 5.522594326288069,
+            "proj_reb": 4.035125067186421,
+            "proj_ast": 0.6889237919586572,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Tim Hardaway Jr.",
+            "team": "DEN",
+            "proj_pts": 12.789165808246054,
+            "proj_reb": 2.558859798703584,
+            "proj_ast": 1.4762652684828368,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Tyus Jones",
+            "team": "DEN",
+            "proj_pts": 3.100403832302074,
+            "proj_reb": 0.9841768456552246,
+            "proj_ast": 2.1651890604414943,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Zeke Nnaji",
+            "team": "DEN",
+            "proj_pts": 1.453314296391597,
+            "proj_reb": 1.8699360067449267,
+            "proj_ast": 0.29525305369656735,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Anthony Edwards",
+            "team": "MIN",
+            "proj_pts": 28.855140973352356,
+            "proj_reb": 4.035125067186421,
+            "proj_ast": 4.035125067186421,
+            "status": "Out",
+            "injury": "Knee",
+            "market_line": null
+          },
+          {
+            "player": "Ayo Dosunmu",
+            "team": "MIN",
+            "proj_pts": 11.777608560551982,
+            "proj_reb": 2.9525305369656736,
+            "proj_ast": 2.3620244295725388,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Bones Hyland",
+            "team": "MIN",
+            "proj_pts": 9.422086848441586,
+            "proj_reb": 0.9841768456552246,
+            "proj_ast": 2.4604421141380612,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Donte DiVincenzo",
+            "team": "MIN",
+            "proj_pts": 9.323940110436986,
+            "proj_reb": 4.133542751751944,
+            "proj_ast": 2.9525305369656736,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Enrique Freeman",
+            "team": "MIN",
+            "proj_pts": 0.0,
+            "proj_reb": 1.4762652684828368,
+            "proj_ast": 0.0,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Jaden McDaniels",
+            "team": "MIN",
+            "proj_pts": 10.697994442501384,
+            "proj_reb": 3.3462012752277634,
+            "proj_ast": 2.1651890604414943,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Jaylen Clark",
+            "team": "MIN",
+            "proj_pts": 3.336989092156395,
+            "proj_reb": 0.9841768456552246,
+            "proj_ast": 0.19683536913104493,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Joan Beringer",
+            "team": "MIN",
+            "proj_pts": 2.7481086641287957,
+            "proj_reb": 1.1810122147862694,
+            "proj_ast": 0.29525305369656735,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Joe Ingles",
+            "team": "MIN",
+            "proj_pts": 0.49073369002299927,
+            "proj_reb": 0.29525305369656735,
+            "proj_ast": 0.8857591610897021,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Johnny Juzang",
+            "team": "MIN",
+            "proj_pts": 2.8462554021333957,
+            "proj_reb": 1.1810122147862694,
+            "proj_ast": 0.29525305369656735,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Julian Phillips",
+            "team": "MIN",
+            "proj_pts": 3.238842354151795,
+            "proj_reb": 0.5905061073931347,
+            "proj_ast": 0.09841768456552247,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Julius Randle",
+            "team": "MIN",
+            "proj_pts": 16.783092198786576,
+            "proj_reb": 6.987655604152094,
+            "proj_ast": 3.641454328924331,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Kyle Anderson",
+            "team": "MIN",
+            "proj_pts": 4.809190162225393,
+            "proj_reb": 3.3462012752277634,
+            "proj_ast": 1.8699360067449267,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Leonard Miller",
+            "team": "MIN",
+            "proj_pts": 2.8462554021333957,
+            "proj_reb": 1.3778475839173143,
+            "proj_ast": 0.09841768456552247,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Mike Conley",
+            "team": "MIN",
+            "proj_pts": 1.2759075940597981,
+            "proj_reb": 1.7715183221794042,
+            "proj_ast": 2.2636067450070163,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Naz Reid",
+            "team": "MIN",
+            "proj_pts": 10.796141180505984,
+            "proj_reb": 5.117719597407168,
+            "proj_ast": 1.4762652684828368,
+            "status": "Questionable",
+            "injury": "Ankle",
+            "market_line": null
+          },
+          {
+            "player": "Rob Dillingham",
+            "team": "MIN",
+            "proj_pts": 2.7481086641287957,
+            "proj_reb": 0.8857591610897021,
+            "proj_ast": 0.8857591610897021,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Rocco Zikarsky",
+            "team": "MIN",
+            "proj_pts": 1.4722010700689978,
+            "proj_reb": 1.2302210570690306,
+            "proj_ast": 0.0,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Rudy Gobert",
+            "team": "MIN",
+            "proj_pts": 8.440619468395587,
+            "proj_reb": 11.022780671338515,
+            "proj_ast": 2.1651890604414943,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          },
+          {
+            "player": "Terrence Shannon Jr.",
+            "team": "MIN",
+            "proj_pts": 2.6499619261241962,
+            "proj_reb": 0.09841768456552247,
+            "proj_ast": 0.5905061073931347,
+            "status": "Active",
+            "injury": "",
+            "market_line": null
+          }
+        ],
+        "factors": {
+          "teamA": {
+            "efg": 0.568796185515523,
+            "tov": 0.12154140010866335,
+            "orb": 0.21350215174165066,
+            "ftr": 0.3351645557303077,
+            "sos": 3.453082192613934,
+            "rest": 287,
+            "is_b2b": 0,
+            "ml_influence": {
+              "roll_efg_pct_10": 0.0021396012383860354,
+              "roll_tov_pct_10": 0.004363100159131363,
+              "roll_orb_pct_10": -0.011760576841168414,
+              "roll_ft_rate_10": 0.009152693119144857,
+              "p_tov": -0.018171879328152018
+            }
+          },
+          "teamB": {
+            "efg": 0.5609039891841255,
+            "tov": 0.14738721590019405,
+            "orb": 0.23528362287469246,
+            "ftr": 0.3184854143816248,
+            "sos": 2.600767743972654,
+            "rest": 287,
+            "is_b2b": 0
+          }
+        },
+        "margins": {
+          "1-5": 0.20781085299688457,
+          "6-10": 0.0885573985371294,
+          "11+": 0.13984080498195575
+        },
+        "formA": [
+          {
+            "date": "2026-02-27",
+            "opponent": "OKC",
+            "result": "L",
+            "score": "121-127",
+            "quarters": [
+              30,
+              30,
+              30,
+              30
+            ],
+            "halves": [
+              60,
+              60
+            ]
+          },
+          {
+            "date": "2026-03-01",
+            "opponent": "MIN",
+            "result": "L",
+            "score": "108-117",
+            "quarters": [
+              27,
+              27,
+              27,
+              27
+            ],
+            "halves": [
+              54,
+              54
+            ]
+          },
+          {
+            "date": "2026-03-02",
+            "opponent": "UTA",
+            "result": "W",
+            "score": "128-125",
+            "quarters": [
+              32,
+              32,
+              32,
+              32
+            ],
+            "halves": [
+              64,
+              64
+            ]
+          },
+          {
+            "date": "2026-03-05",
+            "opponent": "LAL",
+            "result": "W",
+            "score": "120-113",
+            "quarters": [
+              30,
+              30,
+              30,
+              30
+            ],
+            "halves": [
+              60,
+              60
+            ]
+          },
+          {
+            "date": "2026-03-06",
+            "opponent": "NYK",
+            "result": "L",
+            "score": "103-142",
+            "quarters": [
+              25,
+              25,
+              25,
+              25
+            ],
+            "halves": [
+              50,
+              50
+            ]
+          },
+          {
+            "date": "2026-03-09",
+            "opponent": "OKC",
+            "result": "L",
+            "score": "126-129",
+            "quarters": [
+              31,
+              31,
+              31,
+              31
+            ],
+            "halves": [
+              62,
+              62
+            ]
+          },
+          {
+            "date": "2026-03-11",
+            "opponent": "HOU",
+            "result": "W",
+            "score": "129-93",
+            "quarters": [
+              32,
+              32,
+              32,
+              32
+            ],
+            "halves": [
+              64,
+              64
+            ]
+          },
+          {
+            "date": "2026-03-12",
+            "opponent": "SAS",
+            "result": "W",
+            "score": "136-131",
+            "quarters": [
+              34,
+              34,
+              34,
+              34
+            ],
+            "halves": [
+              68,
+              68
+            ]
+          },
+          {
+            "date": "2026-03-14",
+            "opponent": "LAL",
+            "result": "L",
+            "score": "125-127",
+            "quarters": [
+              31,
+              31,
+              31,
+              31
+            ],
+            "halves": [
+              62,
+              62
+            ]
+          },
+          {
+            "date": "2026-03-17",
+            "opponent": "PHI",
+            "result": "W",
+            "score": "124-96",
+            "quarters": [
+              31,
+              31,
+              31,
+              31
+            ],
+            "halves": [
+              62,
+              62
+            ]
+          }
+        ],
+        "formB": [
+          {
+            "date": "2026-02-26",
+            "opponent": "LAC",
+            "result": "W",
+            "score": "94-88",
+            "quarters": [
+              23,
+              23,
+              23,
+              23
+            ],
+            "halves": [
+              46,
+              46
+            ]
+          },
+          {
+            "date": "2026-03-01",
+            "opponent": "DEN",
+            "result": "W",
+            "score": "117-108",
+            "quarters": [
+              29,
+              29,
+              29,
+              29
+            ],
+            "halves": [
+              58,
+              58
+            ]
+          },
+          {
+            "date": "2026-03-03",
+            "opponent": "MEM",
+            "result": "W",
+            "score": "117-110",
+            "quarters": [
+              29,
+              29,
+              29,
+              29
+            ],
+            "halves": [
+              58,
+              58
+            ]
+          },
+          {
+            "date": "2026-03-05",
+            "opponent": "TOR",
+            "result": "W",
+            "score": "115-107",
+            "quarters": [
+              28,
+              28,
+              28,
+              28
+            ],
+            "halves": [
+              56,
+              56
+            ]
+          },
+          {
+            "date": "2026-03-07",
+            "opponent": "ORL",
+            "result": "L",
+            "score": "92-119",
+            "quarters": [
+              23,
+              23,
+              23,
+              23
+            ],
+            "halves": [
+              46,
+              46
+            ]
+          },
+          {
+            "date": "2026-03-10",
+            "opponent": "LAL",
+            "result": "L",
+            "score": "106-120",
+            "quarters": [
+              26,
+              26,
+              26,
+              26
+            ],
+            "halves": [
+              52,
+              52
+            ]
+          },
+          {
+            "date": "2026-03-11",
+            "opponent": "LAC",
+            "result": "L",
+            "score": "128-153",
+            "quarters": [
+              32,
+              32,
+              32,
+              32
+            ],
+            "halves": [
+              64,
+              64
+            ]
+          },
+          {
+            "date": "2026-03-13",
+            "opponent": "GSW",
+            "result": "W",
+            "score": "127-117",
+            "quarters": [
+              31,
+              31,
+              31,
+              31
+            ],
+            "halves": [
+              62,
+              62
+            ]
+          },
+          {
+            "date": "2026-03-15",
+            "opponent": "OKC",
+            "result": "L",
+            "score": "103-116",
+            "quarters": [
+              25,
+              25,
+              25,
+              25
+            ],
+            "halves": [
+              50,
+              50
+            ]
+          },
+          {
+            "date": "2026-03-17",
+            "opponent": "PHX",
+            "result": "W",
+            "score": "116-104",
+            "quarters": [
+              29,
+              29,
+              29,
+              29
+            ],
+            "halves": [
+              58,
+              58
+            ]
+          }
+        ],
+        "shap_explanation": {
+          "adj_ortg_10": 0.028187179106293456,
+          "adj_drtg_10": -0.03847476903426511,
+          "adj_pace_10": -0.008308974314142858,
+          "net_rating": 0.015250557906044121,
+          "roll_efg_pct_10": 0.0021396012383860354,
+          "roll_tov_pct_10": 0.004363100159131363,
+          "roll_orb_pct_10": -0.011760576841168414,
+          "roll_ft_rate_10": 0.009152693119144857,
+          "sos_10": -0.005446021228107156,
+          "is_b2b": 0.0005247621118103041,
+          "p_pts": 0.002538184672398316,
+          "p_reb": 0.025268333154063356,
+          "p_ast": -0.0055985069892138025,
+          "p_stl": 0.0002632493172308159,
+          "p_blk": 0.004748063716448953,
+          "p_tov": -0.018171879328152018,
+          "p_pf": -0.007262928551631092,
+          "p_pm": -0.004458671282200583,
+          "p_usage": 0.026537127100164495,
+          "p_eff": 0.0008811130246571963,
+          "opp_adj_ortg_10": 0.015761174819833884,
+          "opp_adj_drtg_10": -0.0050864237800390556,
+          "opp_sos_10": -0.004228177317788351,
+          "opp_is_b2b": -0.0010344498667930679
+        },
+        "match_id": "odds_73720106",
+        "time": "TBD"
+      },
+      "ml_prob_A": 0.549723656783711,
+      "mc_win_A": 0.5476,
+      "shap_explanation": {
+        "adj_ortg_10": 0.028187179106293456,
+        "adj_drtg_10": -0.03847476903426511,
+        "adj_pace_10": -0.008308974314142858,
+        "net_rating": 0.015250557906044121,
+        "roll_efg_pct_10": 0.0021396012383860354,
+        "roll_tov_pct_10": 0.004363100159131363,
+        "roll_orb_pct_10": -0.011760576841168414,
+        "roll_ft_rate_10": 0.009152693119144857,
+        "sos_10": -0.005446021228107156,
+        "is_b2b": 0.0005247621118103041,
+        "p_pts": 0.002538184672398316,
+        "p_reb": 0.025268333154063356,
+        "p_ast": -0.0055985069892138025,
+        "p_stl": 0.0002632493172308159,
+        "p_blk": 0.004748063716448953,
+        "p_tov": -0.018171879328152018,
+        "p_pf": -0.007262928551631092,
+        "p_pm": -0.004458671282200583,
+        "p_usage": 0.026537127100164495,
+        "p_eff": 0.0008811130246571963,
+        "opp_adj_ortg_10": 0.015761174819833884,
+        "opp_adj_drtg_10": -0.0050864237800390556,
+        "opp_sos_10": -0.004228177317788351,
+        "opp_is_b2b": -0.0010344498667930679
       },
       "is_b2b_home": 0,
       "is_b2b_away": 0,
